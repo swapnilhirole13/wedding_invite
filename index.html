@@ -878,7 +878,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
 .reply-help.offline{color:#812036}
 #saved .textlink{min-height:44px;margin-top:8px;font-size:16px}
 #review[aria-busy=true]{cursor:progress}
-</style></head>
+</style><meta name="referrer" content="no-referrer"></head>
 <body>
 <svg class="sr" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
       <symbol id="ganapati" viewBox="0 0 110 99" fill="currentColor">
@@ -1157,7 +1157,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
      </div>
      <label for="wish"><span class="en">A note for us</span><span class="mr" lang="mr">आमच्यासाठी संदेश</span> <small><span class="en">(optional)</span><span class="mr" lang="mr">(ऐच्छिक)</span></small></label>
      <textarea id="wish" rows="2" maxlength="400" dir="auto"></textarea>
-     <div class="reply-error" id="reply-error" role="alert"></div>
+     <input id="reply-website" class="sr" type="text" tabindex="-1" aria-hidden="true" autocomplete="off" hidden><div class="reply-error" id="reply-error" role="alert"></div>
      <button class="send-reply" type="submit"><span class="en">Review reply</span><span class="mr" lang="mr">उत्तर तपासा</span></button>
      <p class="reply-help offline" hidden><span class="en">Preview only. Open the hosted invitation to send your reply.</span><span class="mr" lang="mr">ही फक्त झलक आहे. उत्तर पाठवण्यासाठी ऑनलाइन पत्रिका उघडा.</span></p>
     </form>
@@ -1238,6 +1238,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
 <button class="turn prev"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Previous</span><span class="mr" lang="mr">मागे</span></span></button>
 <button class="turn next"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Next</span><span class="mr" lang="mr">पुढे</span></span></button></div></div>
 </dialog>
+<script src="rsvp-config.js"></script>
 <script>(function(){const data={"artwork":{"river":"media/river.webp?v=c8c0f373ce7c","relief":"media/relief.webp?v=9350d815790d","memory4":"media/memory4.webp?v=85537ccfe37f","memory0":"media/memory0.webp?v=66072511fe4b","memory5":"media/memory5.webp?v=8ffd31ffd2fb","memory1":"media/memory1.webp?v=208bbe9db6d8","memory7":"media/memory7.webp?v=be7e18db2d7b","panel0":"media/panel0.webp?v=403c7b0c26d9","panel1":"media/panel1.webp?v=f93315c71d9f","panel2":"media/panel2.webp?v=4cc3115a1ae7","panel3":"media/panel3.webp?v=608053ad649e","walk":"media/walk.webp?v=e1b21a6d5b4a","garden":"media/garden.webp?v=0ecae8bb29b5","courtyard":"media/courtyard.webp?v=8bb16f79f50b","monochrome":"media/monochrome.webp?v=851c122d1c78"},"photos":[["walk","Walking together in silver and ivory","रुपेरी लेहंग्यात मैत्रेयी आणि शुभ्र शेरवानीत स्वप्निल"],["memory4","Holding hands in the garden","बागेत हातात हात धरून"],["courtyard","Maitreyee in the courtyard with Swapnil looking on","अंगणातल्या मैत्रेयीकडे पाहताना स्वप्निल"],["memory7","Sharing a laugh under the garden arches","बागेतील कमानींपाशी मनमोकळं हसताना"],["monochrome","A close-up of our smiles in black and white","कृष्णधवल छायाचित्रात आमचं हसू"],["garden","Holding hands beside a garden urn","बागेतल्या मोठ्या रांजणाजवळ हातात हात धरून"],["memory0","A shared smile","एकमेकांकडे पाहून हसताना"],["memory5","A kiss on the forehead","कपाळावरचं चुंबन"],["memory1","Together by the brick arch","कमानीजवळ दोघं"]],"programme":[{"day":0,"start":"15:00","id":"haldi","name":["Haldi Ceremony","हळदीचा समारंभ"],"time":["3:00 p.m. onwards","दुपारी ३:०० वाजल्यापासून"],"style":["Marwadi Bandhani","मारवाडी बांधणी"],"women":["Bandhani sarees in Marwadi style","मारवाडी पद्धतीने नेसलेली बांधणीची साडी"],"men":["Kurta-dhoti with a Bandhani odhani","कुर्ता, धोतर आणि बांधणीची ओढणी"]},{"day":0,"start":"18:30","id":"sangeet","name":["Grand Sangeet Night","संगीत संध्या"],"time":["6:30 p.m. onwards","सायंकाळी ६:३० वाजल्यापासून"],"style":["Glamour & Grandeur","झगमगाट आणि थाटमाट"],"women":["Lehengas","लेहेंगा"],"men":["Blazers or tuxedos","ब्लेझर किंवा टक्सिडो"]},{"day":1,"start":"07:15","id":"vaidik","sequence":1,"name":["Vaidik Vivah","वैदिक विवाह"],"time":["7:15 a.m. · Early morning","सकाळी ७:१५ वाजता"],"style":["Traditional Maharashtrian Royalty","पारंपरिक मराठमोळा राजेशाही थाट"],"women":["Paithani sarees","पैठणी साडी"],"men":["Silk kurtas","रेशमी कुर्ता"]},{"day":1,"start":"12:38","id":"lagna","sequence":1,"name":["Lagna Ceremony","शुभविवाह"],"time":["12:38 p.m.","दुपारी १२:३८ वाजता"],"main":["Main wedding","लग्नाचा मुहूर्त"],"style":["Timeless Traditional Elegance","पारंपरिक साजशृंगार"],"women":["Silk sarees","रेशमी साडी"],"men":["Jodhpuri suits","जोधपुरी सूट"]}],"details":{"date":["1–2 February 2027","१–२ फेब्रुवारी २०२७"],"venue":["Birla Mandir, Nashik Road","बिर्ला मंदिर, नाशिक रोड"],"mapLabel":["Find Birla Mandir on Maps","नकाशावर बिर्ला मंदिर शोधा"],"mapUrl":"https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India"},"calendar":["data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1NNLy9OYXNoaWsgMjAyNy8vRU4NCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1oYWxkaUBpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KRFRTVEFSVDoyMDI3MDIwMVQwOTMwMDBaDQpTVU1NQVJZOlN3YXBuaWwgJiBNYWl0cmV5ZWUgwrcgSGFsZGkgQ2VyZW1vbnkNCkxPQ0FUSU9OOkJpcmxhIE1hbmRpclwsIE5hc2hpayBSb2FkXCwgTWFoYXJhc2h0cmFcLCBJbmRpYQ0KREVTQ1JJUFRJT046MzowMCBwLm0uIG9ud2FyZHNcbk1hcndhZGkgQmFuZGhhbmlcbldvbWVuIOKAlCBCYW5kaGFuaSBzYXJlZXMNCiAgaW4gTWFyd2FkaSBzdHlsZVxuTWVuIOKAlCBLdXJ0YS1kaG90aSB3aXRoIGEgQmFuZGhhbmkgb2RoYW5pDQpVUkw6aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9QmlybGElMjBNYW5kaXIlMkMlMjBOYQ0KIHNoaWslMjBSb2FkJTJDJTIwTmFzaGlrJTJDJTIwTWFoYXJhc2h0cmElMkMlMjBJbmRpYQ0KRU5EOlZFVkVOVA0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1zYW5nZWV0QGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpEVFNUQVJUOjIwMjcwMjAxVDEzMDAwMFoNClNVTU1BUlk6U3dhcG5pbCAmIE1haXRyZXllZSDCtyBHcmFuZCBTYW5nZWV0IE5pZ2h0DQpMT0NBVElPTjpCaXJsYSBNYW5kaXJcLCBOYXNoaWsgUm9hZFwsIE1haGFyYXNodHJhXCwgSW5kaWENCkRFU0NSSVBUSU9OOjY6MzAgcC5tLiBvbndhcmRzXG5HbGFtb3VyICYgR3JhbmRldXJcbldvbWVuIOKAlCBMZWhlbmdhc1xuTWVuDQogIOKAlCBCbGF6ZXJzIG9yIHR1eGVkb3MNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXZhaWRpa0BpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KU0VRVUVOQ0U6MQ0KRFRTVEFSVDoyMDI3MDIwMlQwMTQ1MDBaDQpTVU1NQVJZOlN3YXBuaWwgJiBNYWl0cmV5ZWUgwrcgVmFpZGlrIFZpdmFoDQpMT0NBVElPTjpCaXJsYSBNYW5kaXJcLCBOYXNoaWsgUm9hZFwsIE1haGFyYXNodHJhXCwgSW5kaWENCkRFU0NSSVBUSU9OOjc6MTUgYS5tLiDCtyBFYXJseSBtb3JuaW5nXG5UcmFkaXRpb25hbCBNYWhhcmFzaHRyaWFuIFJveWFsdHlcDQogbldvbWVuIOKAlCBQYWl0aGFuaSBzYXJlZXNcbk1lbiDigJQgU2lsayBrdXJ0YXMNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LWxhZ25hQGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMjAyVDA3MDgwMFoNClNVTU1BUlk6U3dhcG5pbCAmIE1haXRyZXllZSDCtyBMYWduYSBDZXJlbW9ueSDCtyBNYWluIHdlZGRpbmcNCkxPQ0FUSU9OOkJpcmxhIE1hbmRpclwsIE5hc2hpayBSb2FkXCwgTWFoYXJhc2h0cmFcLCBJbmRpYQ0KREVTQ1JJUFRJT046MTI6MzggcC5tLlxuVGltZWxlc3MgVHJhZGl0aW9uYWwgRWxlZ2FuY2VcbldvbWVuIOKAlCBTaWxrIHNhcmUNCiBlc1xuTWVuIOKAlCBKb2RocHVyaSBzdWl0cw0KVVJMOmh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy9zZWFyY2gvP2FwaT0xJnF1ZXJ5PUJpcmxhJTIwTWFuZGlyJTJDJTIwTmENCiBzaGlrJTIwUm9hZCUyQyUyME5hc2hpayUyQyUyME1haGFyYXNodHJhJTJDJTIwSW5kaWENCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVINCg==","data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1NNLy9OYXNoaWsgMjAyNy8vRU4NCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1oYWxkaUBpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KRFRTVEFSVDoyMDI3MDIwMVQwOTMwMDBaDQpTVU1NQVJZOuCkuOCljeCkteCkquCljeCkqOCkv+CksiDgpIbgpKPgpL8g4KSu4KWI4KSk4KWN4KSw4KWH4KSv4KWAIMK3IOCkuQ0KIOCks+CkpuClgOCkmuCkviDgpLjgpK7gpL7gpLDgpILgpK0NCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpKbgpYHgpKrgpL7gpLDgpYAg4KWpOuClpuClpiDgpLXgpL7gpJzgpLLgpY3gpK/gpL7gpKrgpL7gpLgNCiDgpYLgpKhcbuCkruCkvuCksOCkteCkvuCkoeClgCDgpKzgpL7gpILgpKfgpKPgpYBcbuCkruCkueCkv+CksuCkviDigJQg4KSuDQog4KS+4KSw4KS14KS+4KSh4KWAIOCkquCkpuCljeCkp+CkpOClgOCkqOClhyDgpKjgpYfgpLjgpLLgpYfgpLLgpYAg4KSs4KS+DQog4KSC4KSn4KSj4KWA4KSa4KWAIOCkuOCkvuCkoeClgFxu4KSq4KWB4KSw4KWB4KS3IOKAlCDgpJXgpYHgpLDgpY3gpKTgpL5cLA0KICDgpKfgpYvgpKTgpLAg4KSG4KSj4KS/IOCkrOCkvuCkguCkp+Cko+ClgOCkmuClgCDgpJPgpKLgpKPgpYANClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXNhbmdlZXRAaW52aXRhdGlvbi5pbnZhbGlkDQpEVFNUQU1QOjIwMjYxMjIzVDIwMDAwMFoNCkRUU1RBUlQ6MjAyNzAyMDFUMTMwMDAwWg0KU1VNTUFSWTrgpLjgpY3gpLXgpKrgpY3gpKjgpL/gpLIg4KSG4KSj4KS/IOCkruCliOCkpOCljeCksOClh+Ckr+ClgCDCtyDgpLgNCiDgpILgpJfgpYDgpKQg4KS44KSC4KSn4KWN4KSv4KS+DQpMT0NBVElPTjrgpKzgpL/gpLDgpY3gpLLgpL4g4KSu4KSC4KSm4KS/4KSwXCwg4KSo4KS+4KS24KS/4KSVIOCksOCli+CkoVwsIA0KIOCkruCkueCkvuCksOCkvuCkt+CljeCkn+CljeCksFwsIOCkreCkvuCksOCkpA0KREVTQ1JJUFRJT0464KS44KS+4KSv4KSC4KSV4KS+4KSz4KWAIOClrDrgpangpaYg4KS14KS+4KSc4KSy4KWN4KSv4KS+4KSqDQog4KS+4KS44KWC4KSoXG7gpJ3gpJfgpK7gpJfgpL7gpJ8g4KSG4KSj4KS/IOCkpeCkvuCkn+CkruCkvuCkn1xu4KSu4KS54KS/DQog4KSy4KS+IOKAlCDgpLLgpYfgpLngpYfgpILgpJfgpL5cbuCkquClgeCksOClgeCktyDigJQg4KSs4KWN4KSy4KWH4KSd4KSwIA0KIOCkleCkv+CkguCkteCkviDgpJ/gpJXgpY3gpLjgpL/gpKHgpYsNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXZhaWRpa0BpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KU0VRVUVOQ0U6MQ0KRFRTVEFSVDoyMDI3MDIwMlQwMTQ1MDBaDQpTVU1NQVJZOuCkuOCljeCkteCkquCljeCkqOCkv+CksiDgpIbgpKPgpL8g4KSu4KWI4KSk4KWN4KSw4KWH4KSv4KWAIMK3IOCktQ0KIOCliOCkpuCkv+CklSDgpLXgpL/gpLXgpL7gpLkNCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpLjgpJXgpL7gpLPgpYAg4KWtOuClp+ClqyDgpLXgpL7gpJzgpKTgpL5cbuCkquCkvuCksOCkguCkquCksA0KIOCkv+CklSDgpK7gpLDgpL7gpKDgpK7gpYvgpLPgpL4g4KSw4KS+4KSc4KWH4KS24KS+4KS54KWAIOCkpeCkvuCkn1xu4KSuDQog4KS54KS/4KSy4KS+IOKAlCDgpKrgpYjgpKDgpKPgpYAg4KS44KS+4KSh4KWAXG7gpKrgpYHgpLDgpYHgpLcg4oCUIOCksOClhw0KIOCktuCkruClgCDgpJXgpYHgpLDgpY3gpKTgpL4NClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LWxhZ25hQGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMjAyVDA3MDgwMFoNClNVTU1BUlk64KS44KWN4KS14KSq4KWN4KSo4KS/4KSyIOCkhuCko+CkvyDgpK7gpYjgpKTgpY3gpLDgpYfgpK/gpYAgwrcg4KS2DQog4KWB4KSt4KS14KS/4KS14KS+4KS5IMK3IOCksuCkl+CljeCkqOCkvuCkmuCkviDgpK7gpYHgpLngpYLgpLDgpY3gpKQNCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpKbgpYHgpKrgpL7gpLDgpYAg4KWn4KWoOuClqeClriDgpLXgpL7gpJzgpKTgpL5cbuCkquCkvuCksOCkgg0KIOCkquCksOCkv+CklSDgpLjgpL7gpJzgpLbgpYPgpILgpJfgpL7gpLBcbuCkruCkueCkv+CksuCkviDigJQg4KSw4KWH4KS2DQog4KSu4KWAIOCkuOCkvuCkoeClgFxu4KSq4KWB4KSw4KWB4KS3IOKAlCDgpJzgpYvgpKfgpKrgpYHgpLDgpYAg4KS44KWC4KSfDQpVUkw6aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9QmlybGElMjBNYW5kaXIlMkMlMjBOYQ0KIHNoaWslMjBSb2FkJTJDJTIwTmFzaGlrJTJDJTIwTWFoYXJhc2h0cmElMkMlMjBJbmRpYQ0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg0K"]};
 'use strict'
 const $=q=>document.querySelector(q), all=q=>Array.prototype.slice.call(document.querySelectorAll(q))
@@ -1977,6 +1978,80 @@ function setupSound(){
 }
 
 // One random edit token per open page. Retrying a request updates the same party.
+// GitHub Pages has no server. When configured, post the existing RSVP through
+// an invisible form to Apps Script. An iframe load does not imply a saved reply.
+function createSheetSender(){
+ const address=String(window.RSVP_WEB_APP||'').trim()
+ const mode=window.RSVP_MODE
+ const configured=/^https:\/\/script\.google\.com\/macros\/s\/[a-zA-Z0-9_-]+\/exec$/.test(address)
+ const enabled=configured&&(mode==='test'||mode==='live')&&location.origin==='https://swapnilhirole13.github.io'
+ const preview=!enabled,testing=enabled&&mode==='test'
+ const guide=$('.reply-guide'),privacy=$('#privacy'),saved=$('#saved p')
+ function bilingual(el,en,mrText){
+  el.querySelector('.en').textContent=en
+  el.querySelector('.mr').textContent=mrText
+ }
+ if(preview){
+  bilingual(guide,'Preview only · Try a sample name. Nothing will be sent.','ही फक्त झलक आहे. नमुन्यासाठी एखादं नाव लिहा. उत्तर पाठवलं जाणार नाही.')
+  bilingual(privacy,'Your test reply will stay on this page.','हे नमुना उत्तर फक्त या पानावर दिसेल.')
+  bilingual(saved,'This was a preview. Your reply was neither sent nor saved.','ही फक्त झलक होती. तुमचं उत्तर पाठवलेलं किंवा नोंदवलेलं नाही.')
+ }else if(testing){
+  bilingual(guide,'Test mode · Please use a fictional name and note.','चाचणीसाठी काल्पनिक नाव आणि संदेश वापरा.')
+  bilingual(privacy,'This reply goes to the RSVP Test tab in Google Sheets.','हे उत्तर गुगल शीटमधील RSVP Test या टॅबमध्ये नोंदवलं जाईल.')
+  bilingual(saved,'Saved to RSVP Test. You can edit this sample here.','नमुना उत्तर RSVP Test मध्ये नोंदवलं. तुम्ही ते इथे बदलू शकता.')
+ }else{
+  bilingual(privacy,'Your reply goes to the family’s private Google Sheet.','तुमचं उत्तर कुटुंबाच्या खासगी गुगल शीटमध्ये नोंदवलं जाईल.')
+ }
+ if(!enabled||testing)$('#guest').autocomplete='off'
+ function submit(payload,finish){
+  if(!enabled)return finish(false)
+  const receipt=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>('0'+b.toString(16)).slice(-2)).join('')
+  const frame=document.createElement('iframe')
+  frame.name='rsvp_'+receipt
+  frame.hidden=true
+  frame.title='RSVP'
+  frame.setAttribute('aria-hidden','true')
+  const post=document.createElement('form')
+  post.method='post'
+  post.action=address
+  post.target=frame.name
+  post.hidden=true
+  const fields={reply:JSON.stringify(payload),mode,receipt,website:$('#reply-website').value}
+  Object.keys(fields).forEach(key=>{
+   const field=document.createElement('input')
+   field.type='hidden'
+   field.name=key
+   field.value=fields[key]
+   post.appendChild(field)
+  })
+  let ended=false
+  function done(ok){
+   if(ended)return
+   ended=true
+   clearTimeout(timer)
+   window.removeEventListener('message',onMessage)
+   if(frame.parentNode)frame.parentNode.removeChild(frame)
+   if(post.parentNode)post.parentNode.removeChild(post)
+   finish(ok)
+  }
+  function onMessage(event){
+   // Apps Script runs the acknowledgement in a nested sandbox on a Google origin.
+   if(!/^https:\/\/(?:script\.google\.com|(?:[a-z0-9-]+\.)*googleusercontent\.com)$/.test(event.origin))return
+   const response=event.data
+   if(!response||response.kind!=='wada-rsvp'||response.receipt!==receipt)return
+   done(response.saved===true)
+  }
+  const timer=setTimeout(()=>done(false),40000)
+  window.addEventListener('message',onMessage)
+  try{
+   document.body.appendChild(frame)
+   document.body.appendChild(post)
+   post.submit()
+  }catch(e){done(false)}
+ }
+ return {preview,testing,submit}
+}
+
 function setupReply(){
  const form=$('#reply'), review=$('#review'), message=$('#reply-text')
  const name=$('#guest'),count=$('#party'),note=$('#wish'),yes=$('#coming'),no=$('#away')
@@ -1985,7 +2060,7 @@ function setupReply(){
  const error=$('#reply-error'), status=$('#reply-status'), send=$('#save-reply')
  const local=(en,mar)=>mr?mar:en
  const number=n=>mr?String(n).replace(/[0-9]/g,x=>'०१२३४५६७८९'[Number(x)]):String(n)
- const online=/^https?:$/.test(location.protocol)
+ const sheet=createSheetSender(),online=true
  let invalid=null,complaint=null,token='',state='review',hasReply=false
  all('.offline').forEach(el=>el.hidden=online)
  function renderState(){
@@ -1998,6 +2073,13 @@ function setupReply(){
   $('#privacy').hidden=!online||done
   review.setAttribute('aria-busy',String(busy))
   send.textContent=busy?local('Saving…','नोंद करत आहोत…'):hasReply?local('Update RSVP','उत्तर बदला'):local('Send RSVP','उत्तर पाठवा')
+  if(sheet.preview){
+   if(done)$('#review h3').textContent=local('Preview complete','झलक पूर्ण झाली')
+   send.textContent=local('Finish preview','झलक पूर्ण करा')
+  }else if(sheet.testing){
+   if(done)$('#review h3').textContent=local('Test reply saved','नमुना उत्तर नोंदवलं')
+   if(!busy)send.textContent=local(hasReply?'Update test reply':'Send test reply',hasReply?'नमुना उत्तर बदला':'नमुना उत्तर पाठवा')
+  }
   status.textContent=state==='error'?local('We couldn’t confirm your reply. Please try again on this page.','उत्तराची नोंद झाल्याची खात्री करता आली नाही. कृपया याच पानावर पुन्हा प्रयत्न करा.'):''
  }
  function guests(){
@@ -2098,7 +2180,8 @@ function setupReply(){
   }
  }
  send.onclick=()=>{
-  if(!online||state==='busy'||state==='saved')return
+  if(review.hidden||state==='busy'||state==='saved')return
+  if(sheet.preview)return finish(true)
   state='busy'
   renderState()
   try{
@@ -2109,17 +2192,7 @@ function setupReply(){
    const payload={token,name:name.value.trim(),attending:yes.checked,
     count:yes.checked?guests():0,note:note.value.trim(),
     events:yes.checked?events.filter(e=>e.checked).map(e=>e.value):[]}
-   const request=new XMLHttpRequest()
-   request.open('POST','/api/rsvp')
-   request.setRequestHeader('Content-Type','application/json')
-   request.timeout=15000
-   request.onload=()=>{
-    let result=null
-    try{result=JSON.parse(request.responseText)}catch(e){}
-    finish(!!(request.status===200&&result&&result.saved===true))
-   }
-   request.ontimeout=request.onerror=request.onabort=()=>finish(false)
-   request.send(JSON.stringify(payload))
+   sheet.submit(payload,finish)
   }catch(e){finish(false)}
  }
  window.addEventListener('pageshow',update)
