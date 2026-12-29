@@ -896,9 +896,20 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
 #tally-card.ready #open-tally:hover{color:#41081d}
 #tally-card.ready #open-tally svg{width:13px;height:13px}
 #after-tally{font-size:17px}
+#tally-receipt .reply-wax{margin-bottom:20px}
+#tally-receipt .rule{margin:18px auto;color:#a86a29}
+#tally-receipt .rule svg{width:37px;height:24px}
+#tally-receipt .sign-off{color:#7d452e;font:400 16px/1.5 var(--sans)}
+#tally-receipt .sig{margin:6px auto 16px;font-size:39px;font-size:min(39px,8.5vw,7.4vh)}
+#tally-receipt .sig:lang(mr){font-size:29px;font-size:min(29px,6.6vw,5.6vh);line-height:1.55}
+#tally-receipt .textlink svg{width:17px;height:17px}
 @media(max-width:930px){
  #rsvp .reply-page{padding:26px 6% 25px}
  #tally-card .reply-title{margin-bottom:10px}
+ #tally-receipt .reply-wax{height:60px;margin-bottom:12px}
+ #tally-receipt .rule{margin:12px auto}
+ #tally-receipt .sig{font-size:8vw;font-size:min(39px,8vw);margin-bottom:4px}
+ #tally-receipt .sig:lang(mr){font-size:6.4vw;font-size:min(29px,6.4vw)}
 }
 @media(max-width:390px){
  #rsvp{padding-left:2.5vw;padding-right:2.5vw}
@@ -1138,7 +1149,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
    </div>
    <div class="reply-page">
 <div id="tally-card">
-     <h3 class="reply-title"><span class="en">Your reply</span><span class="mr" lang="mr">तुमचं उत्तर</span></h3>
+     <h3 class="reply-title" id="tally-title"><span class="en">Your reply</span><span class="mr" lang="mr">तुमचं उत्तर</span></h3>
      <div class="tally-body">
       <div class="tally-intro">
        <div class="reply-wax" aria-hidden="true"></div>
@@ -1153,7 +1164,14 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
      <a id="open-tally" href="https://tally.so/r/o9oBDO" target="_blank" rel="noopener noreferrer"><span class="en">Open RSVP in a new tab</span><span class="mr" lang="mr">नवीन टॅबमध्ये उत्तर द्या</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13" /></svg>
      </a>
-     <a class="textlink" id="after-tally" href="#families" hidden><span class="en">Meet our families</span><span class="mr" lang="mr">आमचे कुटुंबीय</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#down"/></svg></a>
+     <div id="tally-receipt" hidden>
+      <div class="reply-wax" aria-hidden="true"></div>
+      <h3 class="reply-title" id="receipt-title" tabindex="-1"><span class="en">RSVP received</span><span class="mr" lang="mr">तुमचं उत्तर मिळालं!</span></h3>
+      <div class="rule" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg></div>
+      <p class="sign-off"><span class="en">With love,</span><span class="mr" lang="mr">सप्रेम,</span></p>
+      <p class="sig"><span class="en">Swapnil <i>&amp;</i> Maitreyee</span><span class="mr" lang="mr">स्वप्निल <i>आणि</i> मैत्रेयी</span></p>
+      <a class="textlink" id="after-tally" href="#families"><span class="en">Meet our families</span><span class="mr" lang="mr">आमचे कुटुंबीय</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#down"/></svg></a>
+     </div>
     </div>
    </div>
   </div>
@@ -1969,7 +1987,7 @@ function setupSound(){
  return {speakers,showSound,startMusic}
 }
 
-// Tally owns the form, validation and receipt. The invitation never copies guest answers.
+// Only Tally can confirm a submission. The invitation never copies guest answers.
 function setupReply(){
  const card=$('#tally-card'), frame=$('#tally-rsvp')
  const wait=$('#tally-wait'), slow=$('#tally-slow')
@@ -1990,13 +2008,37 @@ function setupReply(){
   frame.removeAttribute('aria-hidden')
   getLayout()
  }
+ function confirmReply(){
+  submitted=true
+  const receipt=$('#tally-receipt')
+  const bounds=rsvp.getBoundingClientRect()
+  const inView=bounds.top<innerHeight&&bounds.bottom>0
+  $('#tally-title').hidden=true
+  $('.tally-body').hidden=true
+  $('#open-tally').hidden=true
+  $('#reply-heading .en').textContent='Thank you!'
+  $('#reply-heading .mr').textContent='मनापासून धन्यवाद!'
+  receipt.hidden=false
+  getLayout()
+  // A long form can collapse to a short card while the guest is at its bottom.
+  // Keep the receipt visible, without pulling someone back from another section.
+  if(!inView||agenda.open||box.open||document.hidden)return
+  stopTravel()
+  $('#receipt-title').focus({preventScroll:true})
+  const postcard=$('.postcard')
+  const y=topOf(postcard)+postcard.offsetHeight-layout.rsvp<=innerHeight-12
+   ?layout.rsvp
+   :topOf(receipt)-Math.max(72,(innerHeight-receipt.offsetHeight)/2)
+  seek(Math.max(layout.rsvp,y))
+  if(motion)scatter(30,false)
+ }
  // Some webviews render the form before delivering its ready message.
  // A frame load can reveal the form but never counts as a submitted reply.
  frame.addEventListener('load',()=>{
   if((frame.getAttribute('src')||'').split('?')[0]==='https://tally.so/embed/'+formId)showForm()
  })
  window.addEventListener('message',event=>{
-  if(event.origin!=='https://tally.so'||event.source!==frame.contentWindow)return
+  if(submitted||event.origin!=='https://tally.so'||event.source!==frame.contentWindow)return
   let data=event.data
   if(typeof data==='string'){
    try{data=JSON.parse(data)}catch(error){return}
@@ -2004,14 +2046,7 @@ function setupReply(){
   if(!data||!data.payload||data.payload.formId!==formId)return
   if(['Tally.FormLoaded','Tally.FormPageView','Tally.FormSubmitted'].indexOf(data.event)<0)return
   showForm()
-  if(data.event==='Tally.FormSubmitted'&&!submitted){
-   submitted=true
-   $('#open-tally').hidden=true
-   $('#after-tally').hidden=false
-   stopTravel()
-   getLayout()
-   if(motion)scatter(30,false)
-  }
+  if(data.event==='Tally.FormSubmitted')confirmReply()
  })
  // Stop the guided scroll when a guest interacts inside the cross-origin frame.
  window.addEventListener('blur',()=>setTimeout(()=>{
