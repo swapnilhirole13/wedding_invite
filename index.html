@@ -1,0 +1,2536 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#301019"><meta name="robots" content="noindex,nofollow">
+<title>Invitation preview · Swapnil &amp; Maitreyee</title>
+<link rel="preload" as="image" href="media/entrance.webp?v=f9dd8580f5a2" fetchpriority="high">
+<style>:root{--gate:url(media/entrance.webp?v=f9dd8580f5a2);--portrait:url(media/poster.webp?v=368787d77750);--court:url(media/court.webp?v=8ff73b9566ce);--courtTall:url(media/courtTall.webp?v=4470884e277b);--river:none;--velvet:url(media/velvet.webp?v=f1f4d757b9c8);--brocade:url(media/brocade.webp?v=8b5104c38318);--relief:none;--memory4:none;--memory0:none;--memory5:none;--memory1:none;--memory7:none;--panel0:none;--panel1:none;--panel2:none;--panel3:none;--walk:none;--garden:none;--courtyard:none;--monochrome:none;}
+@font-face{font-family:Book;src:url(media/Cormorant-Medium.woff2?v=7377cc0b5242);font-display:swap}
+@font-face{font-family:Pen;src:url(media/GreatVibes.woff2?v=50d4813db7a8);font-display:swap}
+@font-face{font-family:Jost;src:url(media/Jost.woff2?v=4b5d88c69746);font-display:swap}
+@font-face{font-family:Marathi;src:url(media/Devanagari.woff2?v=32934d7a2142);font-display:swap}
+:root{--h:1vh;--ink:#42101d;--gold:#ffdf9a;--ivory:#fff6e2;--book:Book,Marathi,serif;--pen:Pen,Marathi,cursive;--sans:Jost,Marathi,system-ui,sans-serif;--nav:calc(52px + env(safe-area-inset-top,0px));color-scheme:light}
+@supports(height:1svh){:root{--h:1svh}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:0;background:#280b14}
+html.reduced{scroll-behavior:auto}
+body{margin:0;color:var(--ivory);font:18px/1.53 var(--sans);text-rendering:optimizeLegibility}
+body:has(dialog[open]){overflow:hidden}
+html[lang=en] span.mr,html[lang=mr] span.en{display:none}
+html[lang=mr] .en[lang=mr]{display:none}
+html[lang=mr] .mr[lang=en]{display:inline}
+html[lang=mr] body{font-family:Marathi,Jost,serif}
+h1,h2,h3,p,dl,dd{margin:0;font-weight:400}
+h1,h2,h3{font-family:var(--book);font-weight:400;line-height:1.04;letter-spacing:-.036em}
+h2{font-size:clamp(43px,5.8vw,102px)}
+h2:lang(mr),h3:lang(mr){line-height:1.38;letter-spacing:normal}
+a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{border:none;background:none;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #ee9e43;outline-offset:4px}
+button:disabled{cursor:default}
+svg{display:block;width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+.eyebrow{font:400 clamp(11px,1vw,15px)/1.45 var(--sans);letter-spacing:.195em;text-transform:uppercase}
+.eyebrow:lang(mr){font-size:1em;letter-spacing:0;line-height:1.6}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;color:#ae7029}
+.rule:before,.rule:after{content:"";width:min(76px,15%);height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+.rule:after{transform:rotate(180deg)}
+.rule svg{width:44px;height:29px}
+header{position:fixed;top:0;right:0;bottom:auto;left:0;z-index:16;padding:calc(10px + env(safe-area-inset-top,0px)) clamp(13px,3vw,48px) 7px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+header>*{pointer-events:auto}
+.tools,.brand{display:flex;align-items:center;border:1px solid #ffe4a962;border-radius:80px;color:#fff4db;background:#2c0818cf;box-shadow:0 4px 19px #1c030f15;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.brand{font:23px Book,serif;padding:0 15px;height:41px}
+.brand span{font:15px Book,serif;color:#fbd489;margin:0 2px}
+.tools button{min-height:39px;min-width:42px;padding:3px 14px;font-size:15px;display:flex;align-items:center;justify-content:center;gap:9px}
+.tools button+button{border-left:1px solid #ffdfa52f}
+#plan>span:last-child{font-size:.86em;color:var(--gold)}
+#motion svg{width:16px;height:16px;stroke-width:2.6}
+#motion .play,.reduced #motion .pause{display:none}
+.reduced #motion .play{display:inline}
+.sound{color:var(--gold)}
+.sound svg{width:20px;height:20px;stroke-width:1.75}
+.sound[aria-pressed=false] .loud,.sound[aria-pressed=true] .quiet{display:none}
+dialog .sound{display:flex;align-items:center;justify-content:center;position:absolute;z-index:3;top:11px;right:60px;width:42px;height:42px;background:#370e1ed9;border-radius:50%}
+#agenda .eyebrow:first-of-type{margin-right:80px}
+@media(max-width:405px){
+ header #plan>span:not(:last-child){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+ header #plan>span:last-child{font-size:18px;margin:0}
+ header #plan{min-width:42px}
+}
+#progress{position:absolute;top:0;left:0;width:100%;height:2px;transform-origin:0 0;background:linear-gradient(90deg,#eb953f,#ffe9ac);transform:scaleX(0)}
+.track{position:relative;isolation:isolate}
+.pin{position:-webkit-sticky;position:sticky;top:0;width:100%;height:calc(100 * var(--h));overflow:hidden}
+/* Leave the carved balconies visible on both sides of the doorway. */
+#home{height:calc(202 * var(--h));background:#ffefd2}
+.welcome{
+ --portalW:min(46vw,calc(66 * var(--h)),calc(73.6 * var(--h) - 50px));
+ --accent:#7e3018;
+ display:grid;grid-template-columns:1fr var(--portalW);grid-template-rows:1fr 1fr;
+ grid-template-areas:'heading gate' 'info gate';padding:0 7vw 0 10vw;column-gap:2vw;
+ text-align:center;align-items:center;color:#50111a;
+ background:#fff0d5 var(--court) center/100% 100% no-repeat
+}
+.welcome:before{
+ content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;
+ background:radial-gradient(ellipse 31% 79% at 29% 56%,#fff5dff2 30%,#fff2d6d9 48%,#fff2d600 93%),
+  linear-gradient(175deg,#abd6df85,#fff6c728 38%,transparent 73%)
+}
+.block,.info{position:relative;z-index:2;min-width:0}
+.block{grid-area:heading;align-self:end}
+.salute{color:var(--accent);display:grid;justify-items:center;gap:7px;font:clamp(15px,calc(2.05 * var(--h)),24px) Marathi,serif}
+.salute svg{height:calc(7 * var(--h));width:calc(8 * var(--h));stroke:none}
+.block .eyebrow{color:var(--accent);margin:calc(3.2 * var(--h)) 0 calc(2.1 * var(--h))}
+h1{font:400 min(7.6vw,calc(12 * var(--h)))/1.09 var(--pen);letter-spacing:0;text-shadow:0 2px 14px #ffeac0}
+h1 i{display:block;color:var(--accent);font:400 .46em/.93 var(--book);margin:.04em 0 .11em}
+h1:lang(mr){font-size:min(6vw,calc(9.4 * var(--h)));line-height:1.3}
+h1:lang(mr) i{font-size:.44em;margin:0 0 .24em}
+.info{grid-area:info;align-self:start;margin-top:calc(2.7 * var(--h))}
+.when{font:400 min(2.32vw,calc(3.47 * var(--h)))/1.25 var(--book);color:var(--accent)}
+.when:lang(mr){font-size:min(2vw,calc(2.92 * var(--h)))}
+.when b{display:inline-block;margin:0 .88em;vertical-align:.24em;font:normal .5em var(--sans)}
+.gold{min-height:47px;max-width:98%;display:inline-flex;align-items:center;justify-content:center;gap:17px;padding:10px 24px;border-radius:60px;font-size:17px;line-height:1.4;background:linear-gradient(115deg,#ffd189,#fff2ce 49%,#edbb6b);color:#4b1620;border:1px solid #ffeeaf;box-shadow:0 5px 16px #25041348,inset 0 0 0 3px #efa53c21}
+.countdown{margin:calc(1.9 * var(--h)) auto 0;color:var(--accent);max-width:100%}
+.countdown [hidden]{display:none}
+.remaining{display:flex;justify-content:center;align-items:center;margin:auto;width:100%;max-width:380px}
+.unit{position:relative;display:flex;flex-direction:column;align-items:center;width:25%}
+.unit+.unit:before,.unit+.unit:after{content:"";position:absolute;left:0;top:50%;transform:translate(-50%,-50%)}
+.unit+.unit:before{width:1px;height:95%;background:linear-gradient(transparent,#9e502ba6 38%,transparent 42%,transparent 58%,#9e502ba6 62%,transparent)}
+.unit+.unit:after{width:5px;height:5px;transform:translate(-50%,-50%) rotate(45deg);background:var(--accent);box-shadow:0 0 7px #ffcf7838}
+.value{font:400 40px/1 var(--book);font-size:clamp(28px,min(3.6vw,5vh),52px);font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum","tnum";color:#50111a}
+.unit-name{font:400 11px/1.35 var(--sans);margin-top:5px;letter-spacing:.14em;text-transform:uppercase}
+.value:lang(mr){font-size:34px;font-size:clamp(24px,min(3.15vw,4.2vh),44px);line-height:1.16}
+.unit-name:lang(mr){font:400 14px/1.32 Marathi;letter-spacing:0}
+.countdown p{font:400 32px/1.3 var(--pen);color:#50111a}
+.countdown p:lang(mr){font:400 20px/1.5 Marathi}
+.enter{margin-top:calc(2.5 * var(--h));color:#fff5d7;background:linear-gradient(120deg,#650e21,#9e3232 55%,#681427);border-color:#f6cb80;box-shadow:0 6px 18px #77200d46,inset 0 0 0 3px #efa53c21}
+.welcome .watch{color:var(--accent);border-color:currentColor}
+.gold:hover,.tools button:hover,.turn:hover{filter:brightness(1.11)}
+.gold svg{transition:transform .35s ease}
+.gold:hover svg{transform:translateX(4px)}
+/* Reserve the same space on both sides of the reveal, including Play story. */
+.hint{font:400 14px/1.4 var(--sans);margin-top:13px;min-height:34px}
+.enter{min-width:194px}
+.wave,.opened .invite{display:none}
+.opened .wave{display:inline}
+/* Only the timber leaves move. The eaves, masonry and paving share a fixed footprint. */
+.gate{
+ grid-area:gate;position:relative;justify-self:center;isolation:isolate;z-index:2;
+ width:var(--portalW);height:calc(var(--portalW)*1.25)
+}
+.gate:before,.gate:after,.porch{position:absolute;pointer-events:none}
+/* A short shadow under the bottom riser, with only the paving feathered. */
+.gate:before{
+ content:"";top:91%;left:5%;width:90%;height:4%;border-radius:50%;
+ background:#56230a6e;filter:blur(7px)
+}
+.porch{top:0;right:0;bottom:0;left:0;background:var(--gate) center/100% 100% no-repeat;
+ -webkit-mask-image:linear-gradient(#000 92%,#000a 94%,transparent 99%);
+ mask-image:linear-gradient(#000 92%,#000a 94%,transparent 99%)
+}
+.gate:after{
+ content:"";top:66%;right:19%;bottom:6%;left:19%;
+ background:radial-gradient(ellipse at center,#ffe8a391,#ffe8a300 69%);
+ mix-blend-mode:screen;opacity:var(--spill,0)
+}
+/* Door opening in the 1122 by 1402 source spans x=349.5..772.5, y=400..1112.
+   Keep the marigolds hanging in front as the leaves rotate beneath them. */
+.portal{
+ overflow:hidden;position:absolute;top:28.531%;right:31.15%;bottom:20.685%;left:31.15%;
+ perspective:calc(var(--portalW)*.88);perspective-origin:50% 49%;background:#ffe5ba;
+ -webkit-clip-path:polygon(0 0,1.8% 1.5%,4.8% 3.5%,8.6% 4.6%,16% 5.8%,19.5% 5.8%,28.3% 2.8%,30.6% 1.5%,31.3% 6%,34.9% 6.3%,35.3% 1.8%,38.4% 4.1%,46.5% 6.5%,52.1% 6.5%,61.1% 3.2%,64.2% .8%,65.4% 6.7%,70.6% 7%,71% 1.5%,75.8% 3.5%,82.9% 5.3%,87.8% 5.1%,96.1% 1.8%,100% 0,100% 100%,0 100%);clip-path:polygon(0 0,1.8% 1.5%,4.8% 3.5%,8.6% 4.6%,16% 5.8%,19.5% 5.8%,28.3% 2.8%,30.6% 1.5%,31.3% 6%,34.9% 6.3%,35.3% 1.8%,38.4% 4.1%,46.5% 6.5%,52.1% 6.5%,61.1% 3.2%,64.2% .8%,65.4% 6.7%,70.6% 7%,71% 1.5%,75.8% 3.5%,82.9% 5.3%,87.8% 5.1%,96.1% 1.8%,100% 0,100% 100%,0 100%)
+}
+.portal:after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;box-shadow:inset 0 10px 18px #3a130b4d,inset 0 0 5px #48220c40}
+#greeting,.leaf,.sun{position:absolute;top:0;right:0;bottom:0;left:0;display:block;width:100%;height:100%}
+.portal:before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:var(--portrait) 50% 68%/cover}
+#greeting{object-fit:cover;object-position:50% 68%;transform:scale(.99);opacity:0}
+#greeting.ready{opacity:1}
+.leaf{width:50.15%;background-image:var(--gate);background-size:528.91% 196.91%;background-position:38.412% 57.971%;transform-origin:0 50%;backface-visibility:hidden;box-shadow:inset -2px 0 4px #160500ae,7px 0 18px #3e170e43}
+.right{left:auto;transform-origin:100% 50%;background-position:61.588% 57.971%;box-shadow:inset 2px 0 4px #160500ae,-7px 0 18px #3e170e43}
+.leaf:after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;background:#190507;opacity:var(--shade,0)}
+.sun{opacity:0;background:radial-gradient(ellipse,#fffef0 0%,#ffecaca8 24%,transparent 72%);mix-blend-mode:screen;pointer-events:none}
+.knock{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;border-radius:1px}
+.knock:before,.knock:after{position:absolute;content:"";width:5.2%;height:4.16%;border:1px solid #fff0ba;border-radius:50%;box-shadow:0 0 11px #ffd767, inset 0 0 11px #ffd767;top:52.13%;left:40.63%;animation:beckon 2.8s ease-out infinite}
+.knock:after{left:54.53%;animation-delay:.15s}
+@keyframes beckon{0%{transform:scale(.69);opacity:0}27%{opacity:.83}78%,100%{opacity:0;transform:scale(1.81)}}
+.moving .knock:before,.moving .knock:after,.opened .knock:before,.opened .knock:after{display:none}
+@media(min-aspect-ratio:1/1){
+ .welcome{grid-template-rows:auto auto;align-content:center}
+}
+@media(orientation:landscape){
+ .gate{position:absolute;grid-area:auto;bottom:calc(6 * var(--h));right:max(7vw,calc(26vw - var(--portalW) * .5))}
+}
+@media(max-aspect-ratio:1/1){
+ .welcome{background-image:var(--courtTall);background-size:100% 80%;background-position:center top}
+ .welcome:before{background:
+  linear-gradient(180deg,#fff1d300 55%,#fff1d3ab 68%,#fff4df 80%,#ffedced4),
+  linear-gradient(170deg,#c7e1e17d,#feefd985 17%,#fff2d600 33%)}
+ .welcome{--insets:calc(env(safe-area-inset-top,0px) + env(safe-area-inset-bottom,0px));--portalW:min(96vw,calc(61.2 * var(--h) - 123.6px - var(--insets) / 1.25));grid-template-columns:1fr;grid-template-rows:auto auto auto;grid-template-areas:'heading' 'gate' 'info';align-content:center;padding:calc(var(--nav) + 10px) 1.5vw calc(2 * var(--h) + env(safe-area-inset-bottom,0px));gap:0}
+ .block{padding:0 0 calc(1.4 * var(--h))}
+ .salute,.block .eyebrow{display:none}
+ h1,h1:lang(mr){font-size:min(10.2vw,calc(5.35 * var(--h)))}
+ h1:lang(mr){font-size:min(8vw,calc(4.5 * var(--h)))}
+ h1 i,h1:lang(mr) i{display:inline;font-size:.67em;margin:0}
+ .info{margin-top:calc(1.55 * var(--h))}
+ .countdown{margin-top:calc(1 * var(--h))}
+ .remaining{max-width:336px;width:89vw}
+ .value{font-size:32px;font-size:clamp(26px,min(8.5vw,4.1vh),39px)}
+ .value:lang(mr){font-size:28px;font-size:clamp(22px,min(7.5vw,3.55vh),34px)}
+ .unit-name{margin-top:3px;font-size:10px;letter-spacing:.12em}
+ .unit-name:lang(mr){font-size:12px}
+ .countdown p{font-size:26px}
+ .countdown p:lang(mr){font-size:16px}
+ .when{font-size:min(6vw,calc(3.2 * var(--h)))}
+ .when:lang(mr){font-size:min(5.2vw,calc(2.75 * var(--h)))}
+ .enter{margin-top:calc(1.65 * var(--h));min-width:174px;min-height:42px;padding:8px 19px;font-size:16px}
+ .hint{font-size:13px;margin-top:8px;min-height:28px}
+}
+@media(max-aspect-ratio:1/1) and (max-height:680px){
+ .welcome{--portalW:min(96vw,calc(61.2 * var(--h) - 110.4px - var(--insets) / 1.25))}
+ .hint{display:none}
+ .block{padding-bottom:calc(1.6 * var(--h))}
+}
+@media(min-aspect-ratio:1/1) and (max-height:760px){
+ .block .eyebrow{margin:1.7vh 0}
+ .salute svg{height:5vh}
+ .info{margin-top:1.5vh}
+ .countdown{margin-top:1.4vh}
+ .hint{margin-top:6px}
+}
+@media(min-aspect-ratio:1/1) and (max-height:610px){
+ .salute,.hint{display:none}.welcome{padding-top:37px}
+ .enter{font-size:15px;padding:6px 17px;min-height:39px}
+ .unit-name{font-size:9px;letter-spacing:.08em}
+ .unit-name:lang(mr){font-size:11px}
+ .value{font-size:25px}.value:lang(mr){font-size:22px}
+}
+@media(min-aspect-ratio:1/1) and (max-height:450px){
+ .block .eyebrow{display:none}
+ .when,.when:lang(mr){font-size:16px}
+ .countdown p{font-size:22px}
+ .countdown p:lang(mr){font-size:15px}
+}
+
+
+/* One photograph per page. The caption and crop follow each composition. */
+#memories{height:calc(var(--album-height) * var(--h));background:#270916}
+.album{isolation:isolate;color:#fff9ee;background:#23161a;touch-action:pan-y pinch-zoom}
+.moments,.moment,.exposure,.view-moment,.moment:after,.moment:before{position:absolute;top:0;right:0;bottom:0;left:0}
+.moments{overflow:hidden}
+.moment{margin:0;isolation:isolate;background:var(--tone);overflow:hidden}
+.moment[hidden]{display:none}
+.moment:after,.moment:before{content:"";pointer-events:none}
+.exposure{overflow:hidden}
+.moment-photo{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--focus);transform-origin:var(--focus)}
+.view-moment{z-index:2;width:100%;height:100%;cursor:zoom-in;touch-action:pan-y pinch-zoom}
+.view-moment:focus-visible{outline-offset:-6px}
+.verse{position:absolute;z-index:1;left:6.5%;bottom:32%;width:40%;text-shadow:0 2px 18px #12040848}
+.chapter{display:flex;align-items:center;font:500 13px/1.5 var(--sans);letter-spacing:.21em;text-transform:uppercase;color:#ffe1a7;margin-bottom:2.4vh}
+.chapter:lang(mr){font:400 16px/1.6 Marathi;letter-spacing:0}
+.chapter i{height:1px;width:50px;margin:0 17px 0 15px;background:currentColor;position:relative}
+.chapter i:after{position:absolute;content:"";right:0;top:-2px;width:5px;height:5px;transform:rotate(45deg);background:currentColor}
+.verse p{font:400 3.35vw/1.14 var(--book);font-size:min(3.35vw,6.6vh);letter-spacing:-.02em}
+.verse em{font:400 5.55vw/1.24 var(--pen);font-size:min(5.55vw,10.6vh);display:block;letter-spacing:0;color:#ffdfa4;margin-top:.14em}
+.verse p:lang(mr){font:400 3.3vw/1.48 Marathi;font-size:min(3.3vw,6.6vh);letter-spacing:0;text-wrap:balance}
+/* In landscape, extend just the atmosphere at the outer edge of each portrait. */
+@media(orientation:landscape){
+ .moment:before{background:var(--still) left 54%/380% auto no-repeat;opacity:.47;filter:blur(19px);transform:scale(1.09)}
+ .copy-right:before{background-position:right 54%}
+ .moment:after{background:linear-gradient(90deg,rgba(18,9,10,.66),rgba(17,8,7,.35) 29%,transparent 60%)}
+ .copy-right:after{background:linear-gradient(270deg,rgba(18,9,10,.66),rgba(17,8,7,.35) 29%,transparent 60%)}
+ .copy-right .verse{left:60%;width:37%}
+ .copy-right.sky .exposure{right:33%;-webkit-mask-image:linear-gradient(270deg,transparent,#000 28%);mask-image:linear-gradient(270deg,transparent,#000 28%)}
+ .copy-right.sky:after{background:linear-gradient(270deg,#170c0bd6,#160c0a6b 33%,transparent 51%)}
+ .copy-right.sky em{font-size:5.1vw;font-size:min(5.1vw,10vh)}
+ .copy-left .exposure{left:29%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 38%);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+ .copy-right .exposure{right:29%;-webkit-mask-image:linear-gradient(270deg,transparent,#000 38%);mask-image:linear-gradient(270deg,transparent,#000 38%)}
+ .panorama .exposure{right:0;-webkit-mask-image:none;mask-image:none}
+ .panorama:before{display:none}
+ .panorama:after{background:linear-gradient(270deg,#120807db,#180f096b 34%,transparent 58%)}
+ .panorama .verse{left:64%;width:34%}
+ .closeup .exposure{right:34%;-webkit-mask-image:linear-gradient(270deg,transparent,#000 24%);mask-image:linear-gradient(270deg,transparent,#000 24%)}
+ .closeup:after{background:linear-gradient(270deg,#110d10aa,#140e1236 37%,transparent 56%)}
+}
+@media(min-aspect-ratio:2/1){
+ .copy-left .exposure{left:35%}
+ .copy-right:not(.panorama) .exposure{right:35%}
+}
+@media(max-aspect-ratio:1/1){
+ .moment:before{display:none}
+ .high,.sky{background:#1b1416}
+ .high .exposure,.sky .exposure{
+  bottom:8%;-webkit-mask-image:linear-gradient(#000 89%,transparent);mask-image:linear-gradient(#000 89%,transparent)
+ }
+ .sky .moment-photo,.high .moment-photo{object-position:center bottom}
+ .panorama .moment-photo{object-position:39% 57%}
+ .panorama .exposure{max-height:204vw;top:auto;height:92%}
+ .moment:after{background:linear-gradient(to top,#160709eb,#190809a8 27%,transparent 58%)}
+ .verse{left:3%;width:94%;text-align:center;bottom:16%}
+ .chapter{justify-content:center;letter-spacing:.16em;font-size:12px;margin-bottom:1.55vh}
+ .chapter:lang(mr){font-size:15px}
+ .chapter i{width:37px;margin:0 13px}
+ .verse p{font-size:8.2vw;font-size:min(8.2vw,4.7vh)}
+ .verse em{font-size:13vw;font-size:min(13vw,7.45vh)}
+ .verse p:lang(mr){font-size:7.6vw;font-size:min(7.6vw,4.5vh)}
+ .high .verse,.sky .verse{bottom:auto;top:13%}
+ .high:after{background:linear-gradient(#130908a6 0%,#100808ab 29%,transparent 49%)}
+ .sky:after{background:linear-gradient(#fff4d5a1,#fff5deda 28%,#fff5de9c 35%,transparent 50%)}
+ .sky .verse{color:#40111c;text-shadow:0 1px 14px #fff3dab8}
+ .sky .chapter,.sky .verse em{color:#7a2c20}
+ .closeup .moment-photo{object-position:50% 2%}
+}
+/* Squarer displays trim the sky first. Keep headroom for the captions. */
+@media(min-aspect-ratio:7/10) and (max-aspect-ratio:1/1){
+ .high .verse,.sky .verse{top:11%}
+ .verse p{font-size:4.7vh}
+ .verse em{font-size:7.45vh}
+ .verse p:lang(mr){font-size:4.5vh}
+ .sky:after{background:linear-gradient(#fff4d5a1,#fff5deda 24%,transparent 40%)}
+}
+@media(min-aspect-ratio:4/5) and (max-aspect-ratio:1/1){
+ .sky .moment-photo,.high:not(.panorama) .moment-photo{object-position:center 63%;transform-origin:center 63%}
+ .sky .exposure,.high:not(.panorama) .exposure{bottom:0}
+}
+.album:after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:1;background:linear-gradient(#0e020523,transparent 16%,transparent 81%,#100509c9)}
+.album-nav,.turns,.dots,.turn,.enlarge{display:flex;align-items:center}
+.album-nav{position:absolute;top:auto;right:6.5%;bottom:4%;left:6.5%;bottom:max(4%,env(safe-area-inset-bottom,0px));justify-content:center;z-index:3;min-height:44px}
+.album-nav .turns{width:338px;justify-content:space-between}
+.enlarge svg{margin-right:7px}
+.dots{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+.dots button{width:36px;height:44px;display:flex;justify-content:center;align-items:center}
+.dots button:before{content:"";background:#fff8eca1;width:84%;height:2px;box-shadow:0 1px 4px #27091640}
+.dots button[aria-current=true]:before{background:var(--gold);height:4px}
+.enlarge,.album-nav .reply-link{min-height:44px;position:absolute;top:0;white-space:nowrap;color:#fff5da;font-size:16px;text-shadow:0 1px 7px #000}
+.enlarge{left:0}
+.album-nav .reply-link{right:0}
+.album-nav .reply-link svg{margin:0 0 0 7px;transform:rotate(90deg)}
+.turns{gap:7px}
+.turn{width:44px;height:44px;justify-content:center;border-radius:50%;border:1px solid #ffdf9a7a}
+.album-nav .turn{background:#16081130;border-color:#fff3d67a}
+.prev svg{transform:rotate(180deg)}
+@media(max-width:740px){
+ .album-nav{left:4%;right:4%}
+ .album-nav .turns{width:240px}
+ .dots button{width:23px}
+ .enlarge svg{margin:0}
+ .enlarge,.album-nav .reply-link{width:42px;justify-content:center}
+ .enlarge span,.album-nav .reply-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+ .album-nav .reply-link svg{display:block!important;margin:0}
+ .enlarge svg,.album-nav .reply-link svg{width:20px;height:20px}
+}
+@media(max-width:361px){
+ .album-nav{left:2%;right:2%}
+ .album-nav .turns{width:212px}
+ .dots button{width:19px}
+}
+@media(max-aspect-ratio:9/21){
+ .panorama .exposure{-webkit-mask-image:linear-gradient(transparent,#000 16%,#000 89%,transparent);mask-image:linear-gradient(transparent,#000 16%,#000 89%,transparent)}
+}
+@media(max-height:560px) and (orientation:landscape){
+ .album-nav{bottom:2%}
+ .chapter{font-size:10px}
+ .chapter:lang(mr){font-size:12px}
+ .verse{bottom:29%}
+}
+/* A paper invitation under a hinged velvet flap. */
+#letter{height:calc(209 * var(--h));background:#35101c}
+.desk{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#82132466,#280511b5),var(--velvet) center/cover}
+.packet{width:min(86vw,670px,calc(83 * var(--h)));aspect-ratio:1.55;position:relative;perspective:1500px;isolation:isolate}
+.lining,.pocket,.flap,.seal,.paper{position:absolute}
+.lining,.pocket,.flap{top:0;right:0;bottom:0;left:0;border-radius:6px}
+.lining{background:#570f26;box-shadow:0 25px 52px #14030abf;border:2px solid #bc783d}
+.pocket{background:linear-gradient(33deg,#61132a,#a21b34 64%,#681326);-webkit-clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);box-shadow:inset 0 0 0 2px #b4753c;z-index:3}
+.pocket:before,.pocket:after,.flap:before{content:"";position:absolute;top:0;right:0;bottom:0;left:0}
+.pocket:before{background:var(--brocade) center/500px;mix-blend-mode:color-burn;opacity:.42}
+.pocket:after{background:linear-gradient(160deg,#ae3542,#71152a 60%,#510f26);-webkit-clip-path:polygon(0 100%,50% 39%,100% 100%);clip-path:polygon(0 100%,50% 39%,100% 100%);border-bottom:3px solid #d59b5e}
+.flap{transform-origin:50% 0;background:#f2c47d;-webkit-clip-path:polygon(0 0,100% 0,100% 2%,50% 61%,0 2%);clip-path:polygon(0 0,100% 0,100% 2%,50% 61%,0 2%);z-index:4}
+.flap:before{background:linear-gradient(146deg,#921e32b8,#65102bd9),var(--velvet) center/cover;-webkit-clip-path:polygon(0 0,100% 0,100% 1.1%,50% 60%,0 1.1%);clip-path:polygon(0 0,100% 0,100% 1.1%,50% 60%,0 1.1%)}
+.seal{width:23%;aspect-ratio:1;top:54%;left:50%;z-index:5;transform:translate(-50%,-50%);background:var(--relief) center/contain no-repeat;filter:drop-shadow(0 4px 10px #31000ca6);border-radius:50%}
+.unseal{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;bottom:calc(12 * var(--h));color:var(--gold);display:flex;flex-direction:column;align-items:center;gap:9px;padding:12px}
+.paper{top:50%;left:50%;width:min(89vw,640px,calc(78 * var(--h)));padding:clamp(20px,calc(4.3 * var(--h)),54px) min(7vw,63px);color:var(--ink);background:linear-gradient(#fff9eaea,#fff4dcec),var(--brocade) center/560px;box-shadow:0 25px 70px #24041087,inset 0 0 36px #a7722729;outline:1px solid #c7883e;outline-offset:-10px;text-align:center;transform:translate(-50%,-50%) scale(.48);opacity:0;z-index:2;font:400 clamp(18px,min(2.2vw,calc(3.15 * var(--h))),29px)/1.3 var(--book)}
+.paper:before{content:"";position:absolute;top:14px;right:14px;bottom:14px;left:14px;border:1px solid #be904675;pointer-events:none}
+.paper h2{font:400 clamp(25px,calc(4.35 * var(--h)),52px)/1.42 Marathi;color:#8f2d1f;margin:12px auto}
+.paper p{margin:calc(1.9 * var(--h)) 0;text-wrap:pretty}
+.paper:lang(mr){font:400 clamp(15px,calc(2.1 * var(--h)),22px)/1.65 Marathi;letter-spacing:0}
+.sig{font:400 min(8.2vw,calc(5.12 * var(--h)))/1.25 var(--pen);margin:calc(2.9 * var(--h)) 0 calc(1.6 * var(--h));color:#9e3325}
+.sig:lang(mr){font-size:min(6.6vw,calc(3.6 * var(--h)))}
+.sig i,.goodbye i{font:normal .72em var(--book)}
+.paper-details,.textlink{font:400 clamp(14px,calc(1.98 * var(--h)),19px)/1.47 var(--sans)}
+.textlink{position:relative;display:inline-flex;align-items:center;gap:8px;color:#8b2f17;border-bottom:1px solid #d69e68;padding:3px}
+@media(max-height:550px){
+ .paper{width:min(93vw,620px);padding:16px 30px;font-size:17px}
+ .paper h2{font-size:21px;margin:6px auto}.paper p{margin:6px auto}.sig{margin:9px auto}
+ .paper .rule{display:none}.paper:lang(mr){font-size:14px;line-height:1.48}
+ .unseal{bottom:3%}.packet{width:min(74vw,calc(90 * var(--h)))}
+}
+
+
+/* Programme */
+#celebrations{color:var(--ink);background:#fff5e3}
+.programme-heading{padding:90px 20px 46px;display:grid;justify-items:center;gap:15px;text-align:center;background:linear-gradient(#fffbefdc,#fff5e3),var(--brocade) center/670px}
+.programme-heading h2:lang(mr){font-size:clamp(38px,5.1vw,76px)}
+.links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 27px}
+.links a,.top{display:inline-flex;align-items:center;gap:7px;min-height:42px;font-size:16px;box-shadow:inset 0 -1px 0 #c6834266}
+.map svg{transform:rotate(-40deg)}
+.function{position:relative;overflow:hidden;padding:clamp(73px,calc(10 * var(--h)),140px) 6vw;isolation:isolate;--accent:#8d361a;--glow:#f8bc4e96;background:linear-gradient(#fff5e3,#ffdfa4 74%,#cd743d)}
+.fn1{--accent:#ffd99c;--glow:#c773d057;color:#fff4ea;background:linear-gradient(#cd743d,#521d44 15%,#240e37 50%,#321341 83%,#924452)}
+.fn2{--accent:#772221;--glow:#d887874d;background:linear-gradient(#924452,#f8ccad 16%,#ffe4be 64%,#e0a57b)}
+.fn3{--accent:#ffdd96;--glow:#ce713951;color:#fff8e9;background:linear-gradient(#e0a57b,#7c1933 17%,#500c21 68%,#260c14)}
+.function:before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 30% 50%,var(--glow),transparent 52%),var(--brocade) center/580px;opacity:.22;mix-blend-mode:soft-light}
+.fn-content{width:min(100%,1170px);margin:auto;display:grid;gap:clamp(28px,6.6vw,108px);grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.fn1 .description,.fn3 .description{order:-1}
+.fashion{width:100%;margin:auto;max-width:min(510px,calc(59 * var(--h)));display:grid;justify-items:center}
+.fashion[role=button]{cursor:pointer}
+.arch{display:block;width:100%;position:relative;aspect-ratio:4/5;border-radius:49% 49% 1.1% 1.1% / 39% 39% 1.1% 1.1%;background:var(--panel) center/cover;box-shadow:0 20px 44px #42121530,0 0 0 4px #f7ddac,0 0 0 5px #c0854766;overflow:hidden;isolation:isolate}
+.arch video{width:100%;height:100%;position:absolute;top:0;right:0;bottom:0;left:0;object-fit:contain;opacity:0;pointer-events:none}
+.arch video.ready{opacity:1}
+.description{position:relative;text-align:left}
+.description .eyebrow{color:var(--accent);font-size:clamp(11px,1vw,16px);letter-spacing:.135em}
+.description .eyebrow:lang(mr){font-size:16px;letter-spacing:0}
+.description h3{margin:18px 0 12px;font-size:clamp(42px,5.1vw,88px);text-wrap:balance}
+.description h3:lang(mr){font-size:clamp(31px,4.35vw,62px)}
+.clock,.outfits>p{color:var(--accent)}
+.clock{font-size:clamp(17px,1.66vw,26px)}
+.mood{font:400 clamp(23px,2.1vw,34px)/1.21 var(--book);margin:29px 0;text-wrap:pretty}
+.mood:lang(mr){font:400 clamp(18px,1.7vw,23px)/1.62 Marathi}
+.outfits{padding-top:24px;border-top:1px solid #c18662ad}
+.outfits>p{display:flex;align-items:center;gap:12px;font-size:clamp(17px,1.52vw,25px)}
+.outfits svg{height:24px;width:33px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:11px 26px;margin-top:18px;font-size:clamp(16px,1.33vw,22px);line-height:1.45}
+dt{opacity:.82}
+/* Venue and farewell */
+.goodbye{width:100%;max-width:1090px;margin:50px auto 0;text-align:center}
+.goodbye .eyebrow,.goodbye .links{color:var(--gold)}
+.goodbye h2{font:400 56px/1.2 var(--pen);font-size:clamp(43px,5.2vw,75px);letter-spacing:0;margin:16px 0}
+.goodbye h2:lang(mr){font:400 38px/1.43 Marathi}
+.goodbye p{font:400 23px/1.4 var(--book);margin-bottom:10px}
+.goodbye p:lang(mr){font:400 18px/1.5 Marathi}
+.shower{margin:24px auto 12px}
+.shower svg{width:28px;height:24px}
+.top{display:flex;width:fit-content;margin:0 auto}
+@media(min-width:931px){
+ .goodbye{display:flex;align-items:center;justify-content:space-between;margin-top:45px}
+ .goodbye .farewell{width:33%}
+ .goodbye h2{font-size:35px;font-size:min(3.2vw,40px);margin:13px 0 0}
+ .goodbye h2:lang(mr){font-size:26px}
+ .goodbye .location{width:40%;border:solid #d898564f;border-width:0 1px}
+ .goodbye .links{gap:4px 14px}
+ .goodbye .links a{font-size:15px}
+ .goodbye p{font-size:21px;margin:0}
+ .goodbye .blessing{width:27%}
+ .shower{margin:0 auto 6px;padding:8px 17px;font-size:16px;gap:8px}
+}
+#petals{position:fixed;top:0;right:0;bottom:0;left:0;z-index:18;pointer-events:none;width:100%;height:100%;display:none}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ .programme-heading{padding:79px 18px 14px;gap:11px}
+ .function{padding:90px 7vw 70px}
+ .fn-content{display:flex;flex-direction:column;gap:25px;max-width:530px}
+ .fn1 .description,.fn3 .description{order:0}
+ .fashion{width:min(89%,calc(52 * var(--h)));max-width:435px}
+ .description{text-align:center;width:100%}
+ .description h3{margin:9px auto}
+ .mood{margin:18px auto 23px;font-size:22px}
+ .outfits{padding-top:19px}.outfits>p{justify-content:center}
+ dl{text-align:left;gap:9px 16px}
+ .goodbye{margin-top:50px}
+ .goodbye h2{font-size:10vw}
+ .goodbye .links{margin-top:8px}
+ .goodbye h2:lang(mr){font-size:7vw}
+ .goodbye p{font-size:21px}
+ .shower{margin:28px 0 14px}.links{gap:4px 14px}.links a{font-size:15px}
+}
+dialog{position:fixed;top:0;right:0;bottom:0;left:0;margin:auto;max-height:92vh;max-height:92dvh;border:1px solid #e6b771b0;border-radius:9px;padding:0;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#1b060dea;backdrop-filter:blur(8px)}
+.close{position:absolute;top:11px;right:11px;z-index:3;font:27px/1 Jost;color:#ffefcf;background:#370e1ecf;border-radius:50%;height:42px;width:42px}
+#agenda{color:var(--ink);width:min(92vw,570px);background:#fff7e6;padding:38px clamp(21px,5vw,47px) 24px}
+#agenda .eyebrow{margin-right:38px;color:#8b442c;letter-spacing:.1em}
+#agenda h2{font-size:clamp(35px,5vw,52px);margin:9px 0 21px}
+.dates p{color:#883e1f;font-size:15px;margin-top:14px}
+.dates a{display:flex;align-items:center;justify-content:space-between;font:400 25px/1.26 var(--book);padding:10px 0;border-bottom:1px solid #cda47480}
+.dates a:lang(mr){font:400 20px/1.42 Marathi}
+.dates small{display:block;font:16px/1.44 var(--sans)}
+.dates svg{width:20px;height:20px}
+#agenda .links{margin:18px 0 8px;gap:6px 12px}
+.shortcuts{display:flex;justify-content:center;text-align:center;flex-wrap:wrap;font-size:15px}
+.shortcuts a{padding:6px 0;margin:3px 8px}
+@media(max-width:540px){
+ .shortcuts a{width:33.333%;margin:0;display:flex;align-items:center;justify-content:center;min-height:42px}
+}
+#lightbox{background:#260c14;color:#fff6e3;width:min(94vw,calc(66 * var(--h)),760px)}
+.big-photo{display:block;width:100%;height:calc(70 * var(--h));object-fit:contain}
+#lightbox.wide{width:93vw;width:min(94vw,calc(104 * var(--h)),1200px)}
+#lightbox.wide .big-photo{height:62vw;height:min(62.6vw,calc(69 * var(--h)),800px)}
+.caption{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:15px}
+.caption h2{font-size:clamp(22px,3.8vw,33px);letter-spacing:0}
+.caption h2:lang(mr){font-size:18px}
+.caption p{font-size:15px;margin-top:6px;line-height:1.4;color:#ffde9f}
+@media(max-height:520px){
+ #lightbox{width:min(94vw,760px)}.big-photo{height:61vh}.caption{padding:8px 14px}
+}
+.reduced *{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){html:not(.opted){scroll-behavior:auto}html:not(.opted) *{animation:none!important;transition:none!important}}
+@media(max-width:420px){header{padding-inline:10px}.tools button{padding-inline:10px}.brand{font-size:20px;padding:0 11px}}
+@media(max-width:349px){.brand{display:none}header{justify-content:center}.tools button{min-height:34px}}
+@media print{header,.track,.fashion,.links,.mood,.shower,.top,dialog,#petals{display:none!important}.programme-heading{padding:12px}.function,.goodbye{background:white!important;padding:25px;color:#371920;break-inside:avoid;min-height:0}.function{--accent:#6e212e}.fn-content{display:block}}
+
+
+.flap,.pocket,.lining,.seal:disabled,.unseal:disabled{pointer-events:none}
+
+
+dialog:not([open]){display:none}
+.underlay{overflow:hidden}
+.underlay dialog[open]{display:block;position:fixed;z-index:40;box-shadow:0 0 0 150vmax #21050ce3}
+@supports not (height:min(50vh,50vw)){
+ :root{--nav:54px}
+ .unit-name{margin-top:6px}
+ .sr{clip:rect(0,0,0,0)}
+ .eyebrow{font-size:13px}
+ h2{font-size:7vw}
+ .rule:before,.rule:after{width:12%}
+ header{padding:10px 14px}
+ .welcome{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 49vw 0 7vw;--portalW:65vh}
+ .block,.info{align-self:center;width:100%}
+ .gate{position:absolute;bottom:6vh;right:7vw;max-width:46vw;max-height:57.5vw}
+ .salute{font:15px Marathi}
+ .salute svg{margin:0 auto 5px}
+ .salute span{display:block}
+ h1{font-size:11.4vh}
+ h1:lang(mr){font-size:9.4vh}
+ .when{font-size:2.6vw}.when:lang(mr){font-size:2.2vw}
+ .mood{font-size:21px}
+ .turns,.dots,.links,.shortcuts{justify-content:space-around}
+ .packet{width:80vh;height:52vh}
+ .desk{display:flex;justify-content:center;align-items:center}
+ .seal{height:35%}
+ .paper{width:76vh;padding:32px;font-size:23px}
+ .paper h2{font-size:32px;font-family:Marathi}.sig,.sig:lang(mr){font-size:5vh}
+ .paper-details,.textlink{font:16px var(--sans)}
+ .fn-content,.outfits>p,.programme-heading{display:flex;justify-content:space-around;align-items:center}
+ .programme-heading{flex-direction:column}.programme-heading h2{margin:18px 0}
+ .fn-content{width:100%}.function{padding:12vh 6vw}
+ .fashion{width:40%;margin:0}.arch{height:44vw}
+ .description{width:47%}.description h3{font-size:5.5vw}
+ .description dl{display:block;font-size:17px}dt{color:var(--accent)}
+ .outfits>p{margin-top:12px}
+ #agenda,#lightbox{width:89vw;max-width:560px;height:86vh;padding:26px}
+ #agenda h2{font-size:36px}.caption h2{font-size:22px}
+ #lightbox{padding:0}.big-photo{height:65vh}
+ #lightbox.wide{max-width:96vh;height:84vh}
+ #lightbox.wide .big-photo{max-height:64vh}
+}
+@supports not (height:min(50vh,50vw)){
+ @media(max-aspect-ratio:1/1){
+  .welcome{--portalW:calc(61.2vh - 123.6px);padding:64px 0 2vh}
+  .value{font-size:30px}
+  .value:lang(mr){font-size:26px}
+  .gate{position:relative;bottom:auto;right:auto;margin:auto}
+  .block{padding:0 0 1.4vh;display:flex;align-items:flex-end;justify-content:center}
+  h1{font-size:9.6vw}.when{font-size:5.4vw}.when:lang(mr){font-size:4.6vw}
+  .packet{width:86vw;height:56vw}
+  .paper,.paper:lang(mr){width:89vw;padding:26px;font-size:2.5vh}
+  .paper h2{font-size:3.6vh}.sig,.sig:lang(mr){font-size:7vw}
+  .fn-content{flex-direction:column}
+  .fashion{width:80%;max-width:none}.arch{height:88vw}
+  .description{width:100%;margin-top:18px}.description h3{font-size:9vw}
+ }
+}
+
+
+@supports not (height:min(50vh,50vw)){
+ h1,.sig{font-family:var(--pen);line-height:1.16;letter-spacing:0}
+ .when,.paper{font-family:var(--book)}
+ .paper:lang(mr){line-height:1.55}
+ .paper{line-height:1.35}
+ .top{display:inline-flex}
+ .blessing{display:flex;flex-direction:column;align-items:center}
+ .tools button, .gold,.links a{white-space:nowrap}
+ .tools button>span+span,.gold svg,.links a svg{margin-left:7px}
+ .shower svg{margin:0 7px 0 0}
+ .agenda .eyebrow{max-width:80%}
+ @media(max-aspect-ratio:1/1){
+  .gate{max-width:96vw;flex-shrink:0}
+  .welcome .gate{height:calc(76.5vh - 154.5px);max-height:120vw;margin:0 auto}
+  h1{font-size:10vw}
+  h1:lang(mr){font-size:8vw}
+  .paper:lang(mr){font-size:17px}
+  #lightbox.wide{height:calc(62vw + 118px)}
+  #lightbox .turns button{margin:0 3px}
+  .sig,.sig:lang(mr){font-size:7vw}
+ }
+ @media(min-aspect-ratio:5/3){.gate{right:10%}}
+ @media(orientation:landscape) and (max-height:760px){
+  .welcome .gate{bottom:6vh;--portalW:calc(73.6vh - 50px);height:calc(92vh - 62.5px)}
+ }
+ @media(min-aspect-ratio:1/1) and (max-height:510px){
+  h1{font-size:11.6vh}
+  h1:lang(mr){font-size:9.1vh}
+  .when,.when:lang(mr){font-size:16px}
+ }
+ @media(max-aspect-ratio:1/1) and (min-width:540px){
+  h1{font-size:5.35vh}
+  h1:lang(mr){font-size:4.5vh}
+  .when{font-size:3.2vh}.when:lang(mr){font-size:2.75vh}
+ }
+}
+
+
+.watch{margin-left:10px;padding:4px 7px;color:var(--gold);border-bottom:1px solid #e8c48a87;font-size:14px}
+#agenda .watch{display:block;color:#70253b;margin:12px auto 0}
+.stop-tour{display:none;background:#30121bee;color:#fff4db;border:1px solid #d59d5a77;border-radius:30px;font-size:14px;padding:9px 16px}
+.touring .stop-tour{display:block}.touring .brand,.touring .watch,.reduced .watch,.reduced #agenda .watch{display:none}
+@media(max-aspect-ratio:1/1){
+ .hint{margin-top:5px}
+ .watch{padding:3px 4px;line-height:1.2}
+}
+@media(max-width:375px){
+ .touring .stop-tour{font-size:12px;padding:9px}
+ .touring .tools button{padding-inline:7px;min-width:36px}
+}
+
+/* Preserve the full portrait. Only the sky falls inside the curved corners. */
+.filmed{width:100%;max-width:40vh;max-width:min(420px,calc(40 * var(--h)))}
+.filmed .arch{aspect-ratio:9/16;height:auto;border-radius:49% 49% 1.1% 1.1% / 25% 25% .7% .7%}
+.filmed .arch:before{content:"";display:block;width:100%;padding-top:177.77778%}
+@media(max-width:760px),(max-aspect-ratio:4/5){
+ .filmed{width:34vh;max-width:91%;width:min(91%,calc(34 * var(--h)),370px)}
+}
+@supports not (height:min(50vh,50vw)){
+ .filmed{width:40vh;max-width:44%}
+ @media(max-width:760px),(max-aspect-ratio:1/1){
+  .filmed{width:34vh;max-width:91%}
+ }
+}
+/* Back in the opening courtyard, with the two families framed by the balconies. */
+#families{
+ position:relative;isolation:isolate;text-align:center;display:flex;align-items:center;justify-content:center;
+ min-height:calc(100 * var(--h));padding:78px 0 235px;padding-bottom:max(25vh,235px);overflow:hidden;
+ color:var(--ink);background:#fff1d9 var(--court) center top/104% 109% no-repeat
+}
+#families:before{
+ content:"";position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;z-index:-1;
+ opacity:var(--haze,1);background:
+  radial-gradient(ellipse 45% 41% at 50% 41%,#fff5e3 15%,#fff2dcf2 60%,#fff0d700 94%),
+  linear-gradient(175deg,#abd6df75,#fff6c728 38%,#fff6c700 73%)
+}
+#families:after{
+ content:"";position:absolute;top:auto;right:0;bottom:0;left:0;height:14%;pointer-events:none;z-index:-1;
+ background:linear-gradient(to top,#320a17,#490b1c42 42%,#6a102100)
+}
+.dedication{width:58%;max-width:970px;text-shadow:0 1px 9px #fff3da}
+.dedication .rule{color:#984420;margin-bottom:12px}
+.dedication .rule:before,.dedication .rule:after{width:63px;height:1px;background:linear-gradient(90deg,transparent,currentColor)}
+.dedication .rule:after{transform:rotate(180deg)}
+.dedication h2,.family-wish{font:400 76px/1.26 var(--pen);letter-spacing:0;color:#7a1527}
+.dedication h2{font-size:clamp(58px,min(6.45vw,10vh),105px)}
+.dedication h2:lang(mr){font:400 54px/1.48 Marathi}
+.dedication small{display:block;color:#833d20;font:500 13px/1.48 var(--sans);text-transform:uppercase;letter-spacing:.21em;margin-bottom:12px}
+.dedication small:lang(mr){font:400 18px/1.55 Marathi;letter-spacing:0;margin-bottom:8px}
+.family-invite{margin:4px auto 0;max-width:25em;font:400 23px/1.34 var(--book);font-size:clamp(20px,min(1.9vw,3vh),30px);text-wrap:balance}
+.family-invite:lang(mr){font:400 19px/1.66 Marathi}
+.hosts{margin:3.6vh auto;display:flex;align-items:center;justify-content:space-between}
+.host{width:49%;padding:10px 0}
+.host h3{font-size:3.25vw;font-size:min(3.25vw,52px);letter-spacing:-.02em;color:#701427;line-height:1.16}
+.host h3:lang(mr){font:400 2.5vw/1.45 Marathi;font-size:min(2.5vw,39px);letter-spacing:0}
+.host small{font-size:12px;letter-spacing:.15em;margin-bottom:10px}
+.host p{font:400 1.77vw/1.44 var(--book);font-size:clamp(18px,1.77vw,28px);margin-top:7px}
+.host p:lang(mr){font:400 1.45vw/1.55 Marathi;font-size:clamp(16px,1.45vw,22px)}
+.join-families{align-self:stretch;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#ab642b}
+.join-families:before,.join-families:after{content:'';width:1px;flex:1;background:linear-gradient(transparent,currentColor)}
+.join-families:after{transform:rotate(180deg)}
+.join-families i{width:8px;height:8px;border:1px solid;transform:rotate(45deg);margin:9px}
+.family-wish:before{
+ content:"";position:absolute;bottom:calc(100% + 15px);left:50%;transform:translateX(-50%);
+ width:var(--stamp-size,0px);height:var(--stamp-size,0px);opacity:var(--stamp-opacity,0);
+ background:var(--relief) center/contain no-repeat;filter:drop-shadow(0 4px 5px #56170d40)
+}
+.family-wish{position:relative;font-size:39px;font-size:clamp(31px,3vw,48px)}
+.family-wish:lang(mr){font:400 24px/1.58 Marathi}
+@media(max-aspect-ratio:1/1){
+ #families{background-image:var(--courtTall);background-size:103% 104%}
+ #families:before{
+  background:
+   radial-gradient(ellipse 58% 47% at 50% 44%,#fff5e3a8 28%,#fff2dedd 68%,#fff1d700 96%),
+   linear-gradient(170deg,#c7e1e17d,#feefd93b 25%,#fff2d600 46%)
+ }
+}
+@media(orientation:portrait),(max-width:740px){
+ #families{padding:80px 0 246px;padding-bottom:max(27vh,246px)}
+ .dedication{width:92%;max-width:515px}
+ .dedication .rule{margin-bottom:10px}
+ .dedication .rule svg{width:36px;height:26px}
+ .dedication h2{font-size:14vw;font-size:clamp(45px,14vw,76px)}
+ .dedication h2:lang(mr){font-size:39px}
+ .dedication small{font-size:11px;letter-spacing:.17em;margin-bottom:9px}
+ .dedication small:lang(mr){font-size:16px;margin-bottom:6px}
+ .family-invite{width:87%;font-size:20px;max-width:17em}
+ .family-invite:lang(mr){font-size:17px}
+ .hosts{margin:24px auto;flex-direction:column}
+ .host{width:100%;padding:0}
+ .host h3{font-size:9.1vw;font-size:clamp(29px,9.1vw,46px)}
+ .host h3:lang(mr){font-size:28px}
+ .host p{font-size:20px;margin-top:3px}
+ .host p:lang(mr){font-size:16px}
+ .join-families{flex-direction:row;width:44%;margin:12px auto}
+ .join-families:before,.join-families:after{height:1px;width:auto;background:linear-gradient(90deg,transparent,currentColor)}
+ .family-wish{font-size:6.8vw;font-size:clamp(21px,6.8vw,34px);line-height:1.48}
+ .family-wish:lang(mr){font-size:18px}
+}
+@media(orientation:portrait) and (min-width:530px){
+ .dedication h2{font-size:76px}
+ .host h3{font-size:46px}
+ .family-wish{font-size:34px}
+}
+@media(orientation:landscape) and (max-width:1080px) and (min-width:741px){
+ .dedication{width:60%}
+ .host p,.host p:lang(mr){font-size:16px}
+ .host small{font-size:10px}
+ .family-invite{max-width:18em}
+}
+@media(max-width:370px){
+ .family-invite{font-size:17px}
+ .family-invite:lang(mr){font-size:15px}
+ .host p{font-size:18px}
+}
+@media(orientation:landscape) and (max-width:740px){
+ #families{background-size:134% 106%}
+ .dedication{width:77%}
+ .dedication h2{font-size:54px}
+ .host h3{font-size:32px}
+ .family-wish{font-size:29px}
+}
+@media(max-height:680px){
+ #families{padding-top:72px;padding-bottom:223px}
+ .dedication .rule{margin-bottom:8px}
+ .hosts{margin:20px auto}
+ .join-families{margin-top:6px;margin-bottom:6px}
+}
+@supports(animation-timeline:view()){
+ @media screen and (prefers-reduced-motion:no-preference){
+  .dedication{animation:invite-in linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ }
+}
+@keyframes invite-in{from{transform:translateY(25px);opacity:0}to{transform:none;opacity:1}}
+#venue{
+ padding:0 4vw 44px;background:linear-gradient(#320a17,#4f0e229c 48%,#260c14),var(--velvet) center/cover
+}
+#venue .goodbye{margin:0 auto;padding-top:38px}
+@media(max-width:930px){
+ #venue{padding-bottom:32px}
+ #venue .goodbye{padding-top:27px}
+}
+@media(max-width:930px) and (max-height:790px){
+ #venue .goodbye h2{margin:9px auto}
+ #venue .shower{margin:14px auto 8px}
+}
+@media(min-width:590px) and (max-width:930px) and (max-height:510px){
+ #venue{padding-bottom:17px}
+ #venue .goodbye{padding-top:16px;display:flex;align-items:center;justify-content:space-between}
+ #venue .farewell,#venue .blessing{width:30%}
+ #venue .location{width:38%}
+ #venue .goodbye h2{font-size:4vw}
+ #venue .goodbye h2:lang(mr){font-size:3vw}
+ #venue .goodbye p{font-size:17px;margin:0}
+ #venue .goodbye .links{margin:0}
+ #venue .goodbye .links a,#venue .top,#venue .shower{font-size:14px}
+ #venue .shower{margin:0 0 4px;padding:4px 10px;gap:4px}
+}
+@media print{
+ #families,#venue{min-height:0;background:white;color:#371920;break-inside:avoid;padding:18px 0}
+ #families:before,#families:after,.dedication .rule,.family-wish:before{display:none}
+ .family-note{opacity:1!important}.family-wish{transform:none!important}
+ .dedication{width:100%;text-shadow:none}
+ .dedication h2,.dedication small,.host h3,.family-wish,.goodbye .eyebrow{color:#711729}
+ .hosts{margin:15px auto}
+}
+
+/* The reply postcard leads to the family dedication. */
+.reply-link{display:inline-flex;align-items:center;color:#832738;font:500 16px var(--sans)}
+.reply-link svg{width:18px;height:18px;margin-right:6px}
+header .reply-link{margin-right:auto;margin-left:12px;min-height:41px;padding:2px 17px;border-radius:30px;background:linear-gradient(112deg,#ffc977,#fff1ce 51%,#eeb05b);color:#4d0e18;box-shadow:0 2px 12px #25120824;white-space:nowrap;font-size:15px}
+.touring header .reply-link{display:none}
+.album-nav .reply-link{color:var(--gold);gap:0;white-space:nowrap}
+@media(max-width:370px){.album-nav .reply-link svg{display:none}}
+#rsvp{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:calc(100 * var(--h));padding:82px 4vw 38px;isolation:isolate;position:relative;background:linear-gradient(#260c14,#501024b0 38%,#5010248c 70%,#260c14),var(--velvet) center/cover}
+#rsvp [hidden]{display:none!important}
+.postcard{width:100%;max-width:1090px;display:flex;position:relative;background:#ffefd2;color:#531324;box-shadow:0 22px 65px #1702089c,0 0 0 1px #cea05e,0 0 0 5px #591423,0 0 0 6px #b98246}
+.postcard:after,.postcard:before{content:"";position:absolute;top:10px;right:10px;bottom:10px;left:10px;border:1px solid #ac7234ad;pointer-events:none;z-index:1}
+.postcard:before{top:14px;right:14px;bottom:14px;left:14px;border-color:#c995514f}
+.riverside{position:relative;width:45%;background:linear-gradient(#fff0d3d9,transparent 58%),var(--river) 50% 100%/cover no-repeat;min-height:540px;display:flex;flex-direction:column;justify-content:flex-start;text-align:center;border-right:1px solid #cea66e;overflow:hidden}
+.reply-intro{padding:0 22px;position:absolute;left:0;right:0;top:24%;transform:translateY(-50%)}
+.reply-intro .eyebrow{font:500 14px/1.5 var(--sans);color:#8f5228;white-space:nowrap}
+.reply-intro .eyebrow:before,.reply-intro .eyebrow:after{content:'';display:inline-block;width:37px;height:1px;vertical-align:middle;background:#ac6938ab;margin:0 13px}
+#reply-heading{font:400 56px/1.28 var(--pen);font-size:min(5.15vw,61px);letter-spacing:0;margin:13px 0 6px;color:#77172a}
+#reply-heading:lang(mr){font:400 39px/1.48 Marathi,serif;font-size:min(3.9vw,44px)}
+.reply-intro p{font:400 18px/1.45 var(--sans);color:#6e351d}
+.reply-page{width:55%;padding:44px 5%;display:flex;align-items:center;justify-content:center;font:400 17px/1.4 var(--sans);background:linear-gradient(#fff9eafb,#fff6e3f7),var(--brocade) center/560px}
+#reply,#review{width:100%;max-width:450px;min-width:0}
+.reply-title{margin:0 auto 20px;text-align:center;font:400 39px/1.14 var(--book);letter-spacing:-.02em;color:#721b2c;outline:none}
+.reply-title:lang(mr){font:400 30px/1.4 Marathi,serif;letter-spacing:0}
+#reply label{display:block;cursor:pointer}
+.reply-guide{margin:-10px auto 18px;font-size:15px;line-height:1.45;text-align:center;color:#774327}
+.reply-guide:lang(mr){line-height:1.65}
+#reply small{color:#8b5a40;font-size:15px}
+#reply input,#reply textarea{display:block;border:1px solid #ba946d;border-radius:5px;width:100%;padding:9px 12px;min-height:44px;background:#fffdf58c;color:#43101a;font:inherit;box-shadow:none;outline-offset:3px;scroll-margin:105px 0 80px}
+#reply input:focus,#reply textarea:focus{outline:2px solid #a93c3c}
+#reply input[aria-invalid=true]{border-color:#a01032}
+#reply #guest{margin:5px 0 16px}
+#reply #wish{margin:5px 0 17px;resize:vertical;min-height:64px;max-height:180px}
+#reply fieldset{margin:0 0 16px;min-width:0;padding:0;border:none}
+.attendance,.occasion-list,.quantity,.guest-row,.occasion-head,.reply-actions{display:flex;align-items:center;justify-content:space-between}
+.attendance label,.occasion{position:relative;width:49%;min-width:0}
+#reply .attendance input,#reply .occasion input{position:absolute;top:0;left:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer;z-index:1}
+#reply .attendance label>span,.occasion>span{display:flex;justify-content:center;align-items:center;padding:10px 8px;min-height:47px;border:1px solid #c59668;border-radius:6px;line-height:1.28;background:#fffdf442;transition:background .22s,color .22s,border-color .22s}
+.attendance label>span:before{content:"";display:inline-block;width:10px;height:10px;border:1px solid #a77748;border-radius:50%;margin-right:9px}
+#reply .attendance input:checked+span{background:#76172c;color:#fff4d8;border-color:#76172c}
+#reply .attendance input:checked+span:before{background:#ffdf95;box-shadow:inset 0 0 0 2px #801c33;border-color:#ffd886}
+#reply .attendance input:focus-visible+span,#reply .occasion input:focus-visible+span{outline:2px solid #982b42;outline-offset:3px}
+#reply .attendance input[aria-invalid=true]+span,#reply .occasion input[aria-invalid=true]+span{border-color:#ac1427}
+#attending{animation:reply-in .34s ease-out}
+.guest-row{margin:2px 0 9px}
+.quantity{border:1px solid #c39b6c;border-radius:30px;background:#fffdf59c;flex-shrink:0;margin-left:8px}
+.quantity button{width:41px;height:42px;font:400 23px/1 var(--sans);border-radius:100%}
+.quantity button:disabled{opacity:.38}
+#reply #party{width:46px;background:none;border:0;text-align:center;padding:0 2px;min-height:34px;border-radius:0;font:400 18px/1 var(--sans)}
+.occasion-head button{color:#8f2f28;padding:8px 0;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+#every-event[aria-pressed=false] .unpick-all,#every-event[aria-pressed=true] .pick-all{display:none}
+.occasion-list{flex-wrap:wrap;align-items:stretch}
+.occasion{margin:4px 0}
+#reply .occasion>span{height:100%;min-height:61px;position:relative;align-items:flex-start;flex-direction:column;padding:8px 5px 8px 32px}
+.occasion>span:before{content:'';position:absolute;top:12px;left:9px;width:13px;height:13px;border:1px solid #bb8b52;border-radius:3px;background:#fffcf3}
+.occasion b{font-size:16px;font-weight:400}
+#reply .occasion small{display:block;font-size:13px;margin-top:3px}
+#reply .occasion input:checked+span{background:#fae3c2;border-color:#a9572d;color:#74182c}
+.occasion input:checked+span:before{background:#811931;border-color:#811931}
+.occasion input:checked+span:after{position:absolute;content:'';left:14px;top:14px;width:4px;height:8px;border:solid #fff6d8;border-width:0 2px 2px 0;transform:rotate(44deg)}
+.reply-error:not(:empty),#reply-status:not(:empty){font-size:16px;line-height:1.45;color:#9b1233;margin:10px auto 16px;text-align:center}
+.send-reply{width:100%;display:flex;align-items:center;justify-content:center;background:linear-gradient(110deg,#5b0d24,#921b35 63%,#681326);color:#fff3d8;border-radius:40px;border:1px solid #861a32;box-shadow:inset 0 0 0 3px #78132c,inset 0 0 0 4px #dca35b9e,0 5px 16px #6621171c;font-size:18px;min-height:52px;padding:10px 14px}
+.send-reply svg{margin-left:14px;color:#fadc97;transition:transform .28s}
+button.send-reply{display:block;text-align:center}
+button.send-reply svg{display:inline-block;vertical-align:middle}
+.send-reply:hover svg{transform:translateX(5px)}
+#review{text-align:center;animation:reply-in .46s ease-out}
+.reply-wax{height:77px;margin:0 auto 14px;background:var(--relief) center/contain no-repeat;animation:stamp .68s both}
+#review h3{margin-bottom:14px}
+.reply-text{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;user-select:text;-webkit-user-select:text;text-align:left;line-height:1.55;border-top:1px solid #d5ab73;border-bottom:1px solid #d5ab73;padding:17px 3px;color:#481822}
+.reply-actions{margin:10px 0 14px}
+.reply-actions button{min-height:42px;padding:5px 2px;text-decoration:underline;text-underline-offset:4px;color:#852337}
+.reply-help{margin:15px auto 0;text-align:center;color:#774327;font-size:15px;max-width:26em}
+@keyframes stamp{0%,30%{transform:scale(1.38) rotate(-17deg);opacity:0}70%{transform:scale(.94) rotate(3deg);opacity:1}100%{transform:scale(1) rotate(0)}}
+@keyframes reply-in{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:930px){
+ .goodbye .blessing{display:flex;flex-direction:column;align-items:center}
+ .postcard{max-width:570px;display:block}
+ .riverside,.reply-page{width:100%}
+ .riverside{min-height:0;height:290px;height:min(59vw,300px);border-right:0;border-bottom:1px solid #c18b53;background-image:linear-gradient(180deg,#fff1d978,transparent 55%),var(--river)}
+ .reply-intro{top:26%;padding:0 12px}
+ #reply-heading{font-size:43px;font-size:min(10vw,50px);margin:7px auto 1px}
+ #reply-heading:lang(mr){font-size:30px;font-size:min(7.5vw,36px);margin-top:5px}
+ .reply-intro .eyebrow{font-size:12px}
+ .reply-intro p{font-size:15px}
+ .reply-intro br{display:none}
+ .reply-intro p span:nth-child(n+3){display:none}
+ .reply-page{padding:27px 7% 36px}
+ .reply-title{font-size:33px;margin-bottom:15px}
+ .reply-title:lang(mr){font-size:25px}
+}
+@media(max-width:590px){
+ header .brand{display:none}
+ header .reply-link{margin:0;min-height:39px;padding:2px 13px;font-size:14px}
+ header .tools button{padding-left:10px;padding-right:10px}
+ #rsvp{padding:80px 3.7vw 45px}
+ .postcard:after{top:7px;right:7px;bottom:7px;left:7px}
+ .postcard:before{top:10px;right:10px;bottom:10px;left:10px}
+ .reply-page{padding:22px 6% 30px;font-size:16px}
+ .riverside{height:62vw}
+ .reply-intro .eyebrow{font-size:11px}
+ .reply-intro p{font-size:14px}
+ .reply-title{margin-bottom:13px}
+ #reply .occasion>span{padding:7px 4px 8px 26px}
+ .occasion>span:before{left:6px}
+ .occasion input:checked+span:after{left:11px}
+ .occasion b{font-size:15px}
+ #reply .occasion small{font-size:12px}
+ #reply .attendance label>span{padding:8px 4px;font-size:15px}
+ .attendance label>span:before{margin-right:5px}
+ #reply .occasion:lang(mr)>span{padding-left:29px}
+ #reply .occasion:lang(mr) small{font-size:13px}
+}
+@media(max-width:374px){
+ header{padding-left:7px;padding-right:7px;justify-content:space-between}
+ header .tools button{padding-left:7px;padding-right:7px;min-width:34px;font-size:14px}
+ header .reply-link{padding:3px 11px;font-size:13px}
+ header .reply-link svg{display:none}
+ #reply .occasion>span,#reply .occasion:lang(mr)>span{padding:8px 3px 8px 24px}
+ #reply .attendance label>span:before{display:none}
+ .occasion b{font-size:14px}
+ .quantity button{width:37px}
+}
+@media print{.postcard,.reply-link{display:none!important}#rsvp{padding:0;min-height:0;background:white}}
+.reply-actions{justify-content:center}
+.send-reply:disabled{opacity:.68}
+.reply-help.offline{color:#812036}
+#saved .textlink{min-height:44px;margin-top:8px;font-size:16px}
+#review[aria-busy=true]{cursor:progress}
+</style><meta name="referrer" content="no-referrer"></head>
+<body>
+<svg class="sr" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+      <symbol id="ganapati" viewBox="0 0 110 99" fill="currentColor">
+        <path d="M56 2c1 6 6 9 6 13 0 3-2 5-6 5-3 0-5-2-5-5 0-4 4-7 5-13ZM33 27Q53 6 77 27Q53 21 33 27M27 37Q50 15 83 36Q54 28 27 37"/>
+        <path d="M51 36Q53 44 55 46Q58 44 60 36Q55 39 51 36M39 45Q48 42 51 52Q43 51 39 45M71 45Q62 42 59 52Q66 51 71 45"/>
+        <path d="M36 40C17 29 8 31 4 25C8 42 8 65 34 69C11 57 19 47 12 36C21 40 33 38 36 40M75 40C91 29 102 31 106 25C102 42 103 65 77 69C99 57 92 47 98 36C89 40 78 38 75 40"/>
+        <path d="M32 49Q34 61 46 63Q45 57 32 49M77 50Q74 60 65 64Q65 58 77 50"/>
+        <path d="M55 51C50 66 64 79 80 74C89 71 90 61 84 60C79 59 77 64 81 66C78 60 88 64 81 69C73 73 60 66 55 51"/>
+        <path d="M47 70C34 58 12 72 24 83C29 88 41 86 48 82C32 87 23 80 31 74C37 69 44 70 47 70M48 68Q60 89 90 76C70 91 45 85 48 68M18 88Q55 93 91 85Q70 97 55 94Q33 97 18 88"/>
+      </symbol>
+      <symbol id="lotus" viewBox="0 0 60 38" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M30 33C19 22 22 11 30 2C38 11 41 22 30 33ZM30 33C13 30 11 18 11 10Q19 11 23 17M30 33C47 30 49 18 49 10Q41 11 37 17"/>
+        <path d="M30 33Q10 37 2 20Q9 20 14 23M30 33Q50 37 58 20Q51 20 46 23M30 33V16"/>
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    </defs>
+<symbol id="enlarge" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6"/></symbol>
+<symbol id="calendarIcon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></symbol>
+<symbol id="mailIcon" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7M3 18l6-7m12 7-6-7"/></symbol>
+</svg>
+<audio id="music" loop preload="none" data-src="media/courtyard.mp3?v=923e4b176329"></audio>
+<header>
+ <a class="brand" href="#home" aria-label="Swapnil &amp; Maitreyee">S<span>&amp;</span>M</a>
+ <a href="#rsvp" class="reply-link"><svg aria-hidden="true" focusable="false"><use xlink:href="#mailIcon"/></svg> <span class="en">RSVP</span><span class="mr" lang="mr">उत्तर द्या</span></a>
+ <button class="stop-tour">■ <span class="en">Stop story</span><span class="mr" lang="mr">थांबवा</span></button>
+ <div class="tools">
+ <button type="button" class="sound" aria-pressed="false">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/>
+ <path class="loud" d="M15.5 8a6 6 0 0 1 0 8M18.5 5a10 10 0 0 1 0 14"/>
+ <path class="quiet" d="m16 10 5 5m0-5-5 5"/></svg>
+ <span class="sr"><span class="en">Background music</span><span class="mr" lang="mr">पार्श्वसंगीत</span></span></button>
+ <button id="motion" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M6 4v12M14 4v12"/><path class="play" d="M6 4l10 6-10 6Z"/></svg><span class="sr"><span class="en">Motion</span><span class="mr" lang="mr">अ‍ॅनिमेशन</span></span></button>
+ <button id="language" type="button"><span class="en" lang="mr">मराठी</span><span class="mr" lang="en">English</span></button>
+ <button id="plan" type="button" aria-haspopup="dialog"><span class="en">Programme</span><span class="mr" lang="mr">कार्यक्रम</span> <span>☰</span></button>
+ </div>
+ <div id="progress"></div>
+</header>
+<main>
+<section id="home" class="track" aria-labelledby="names">
+ <div class="pin welcome">
+ <div class="block">
+ <div class="salute"><svg aria-hidden="true" focusable="false"><use xlink:href="#ganapati"/></svg><span lang="mr">॥ श्री गणेशाय नमः ॥</span></div>
+ <div class="eyebrow"><span class="en">A wedding invitation</span><span class="mr" lang="mr">सस्नेह निमंत्रण</span></div>
+ <h1 id="names"><span class="en">Swapnil <i>&amp;</i> Maitreyee</span><span class="mr" lang="mr">स्वप्निल <i>आणि</i> मैत्रेयी</span></h1>
+ </div>
+ <div class="gate">
+  <div class="porch" aria-hidden="true"></div>
+  <div class="portal">
+   <video id="greeting" muted playsinline preload="none" data-src="media/greeting.mp4?v=d16157548eea" aria-label="Swapnil &amp; Maitreyee"></video>
+   <div class="leaf left"></div><div class="leaf right"></div>
+   <div class="sun"></div></div>
+  <button class="knock" type="button">
+   <span class="sr invite"><span class="en">Open the wada doors</span><span class="mr" lang="mr">वाड्याचे दार उघडा</span></span>
+   <span class="sr wave"><span class="en">Replay the greeting</span><span class="mr" lang="mr">पुन्हा पहा</span></span>
+  </button>
+ </div>
+ <div class="info"><p class="when"><span class="en">1–2 February 2027</span><span class="mr" lang="mr">१–२ फेब्रुवारी २०२७</span><b>✦</b><span class="en">Nashik</span><span class="mr" lang="mr">नाशिक</span></p>
+ <div class="countdown" data-start="2027-02-01T00:00:00+05:30" data-end="2027-02-02T23:59:59.999+05:30">
+ <div class="remaining" role="timer" aria-live="off" aria-labelledby="countdown-label">
+  <span class="sr" id="countdown-label"><span class="en">Time until midnight in Nashik at the start of 1 February 2027</span><span class="mr" lang="mr">नाशिकमध्ये १ फेब्रुवारी २०२७ सुरू होईपर्यंत उरलेला वेळ</span></span>
+  <span class="unit"><span class="value">–</span><span class="unit-name"><span class="en">Days</span><span class="mr" lang="mr">दिवस</span></span></span><span class="unit"><span class="value">–</span><span class="unit-name"><span class="en">Hours</span><span class="mr" lang="mr">तास</span></span></span><span class="unit"><span class="value">–</span><span class="unit-name"><span class="en">Minutes</span><span class="mr" lang="mr">मिनिटे</span></span></span><span class="unit"><span class="value">–</span><span class="unit-name"><span class="en">Seconds</span><span class="mr" lang="mr">सेकंद</span></span></span>
+ </div>
+ <p class="celebrate" hidden><span class="en">It’s time to celebrate!</span><span class="mr" lang="mr">आनंदसोहळा सुरू झाला!</span></p>
+ <p class="thanks" hidden><span class="en">Thank you for celebrating with us</span><span class="mr" lang="mr">आमच्या आनंदात सहभागी झाल्याबद्दल धन्यवाद!</span></p>
+</div>
+ <button class="gold enter"><span class="invite"><span class="en">Open the doors</span><span class="mr" lang="mr">दार उघडा</span></span><span class="wave"><span class="en">Our invitation</span><span class="mr" lang="mr">आमची पत्रिका</span></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></button>
+ <div class="hint"><span class="invite"><span class="en">Scroll to enter</span><span class="mr" lang="mr">खाली सरकवा</span> <button class="watch">▶ <span class="en">Play story</span><span class="mr" lang="mr">कथा पहा</span></button></span><span class="wave"><span class="en">Tap the couple to replay</span><span class="mr" lang="mr">पुन्हा पाहण्यासाठी जोडीवर टॅप करा</span></span></div></div>
+ </div>
+</section>
+<section id="letter" class="track">
+ <div class="pin desk">
+ <div class="packet">
+  <div class="lining"></div><div class="flap"></div>
+  <article class="paper">
+   <div class="rule"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg></div>
+   <h2 lang="mr">सस्नेह निमंत्रण</h2>
+   <p><span class="en">When the last verse of the Mangalashtak rings out and the akshata fall, we’d love to look up and see you there.</span><span class="mr" lang="mr">मंगलाष्टकांचे सूर घुमतील, डोक्यावर अक्षता पडतील. त्या क्षणी नजरेसमोर असावीत आपली माणसं. म्हणून हे खास निमंत्रण तुम्हाला!</span></p>
+   <p><span class="en">Please join our families in Nashik and bless us as we begin our life together.</span><span class="mr" lang="mr">आमच्या लग्नाला सहकुटुंब या आणि आम्हा दोघांना आशीर्वाद द्या. नाशिकमध्ये तुमची वाट पाहतोय!</span></p>
+   <div class="sig"><span class="en">Swapnil <i>&amp;</i> Maitreyee</span><span class="mr" lang="mr">स्वप्निल <i>आणि</i> मैत्रेयी</span></div>
+   <div class="rule"></div>
+   <p class="paper-details"><span class="en">1–2 February 2027</span><span class="mr" lang="mr">१–२ फेब्रुवारी २०२७</span><br><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span></p>
+   <a class="textlink" href="#celebrations"><span class="en">See the celebrations</span><span class="mr" lang="mr">कार्यक्रम पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a>
+  </article>
+  <div class="pocket"></div>
+  <button class="seal"><span class="sr"><span class="en">Open our letter</span><span class="mr" lang="mr">पत्रिका उघडा</span></span></button>
+ </div>
+ <button class="unseal"><span class="en">Break the seal or scroll</span><span class="mr" lang="mr">मुद्रेवर टॅप करा किंवा खाली सरकवा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#down"/></svg></button>
+ </div>
+</section>
+<section id="celebrations">
+ <div class="programme-heading">
+ <div class="rule"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg></div>
+ <div class="eyebrow"><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span></div>
+ <h2><span class="en">The celebrations</span><span class="mr" lang="mr">विवाह सोहळा</span></h2>
+ <div class="links"><a class="calendar" download="Swapnil-Maitreyee.ics" href="#"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a> <a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div>
+ </div>
+ 
+<article class="function fn0" id="haldi" aria-labelledby="name0">
+ <div class="fn-content">
+ <div class="fashion filmed" style="--panel:var(--panel0)">
+  <div class="arch">
+   <video muted loop playsinline preload="none" data-src="media/01-Haldi.mp4?v=ddc013608907"></video>
+  </div>
+ </div>
+ <div class="description">
+ <div class="eyebrow"><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></div>
+ <h3 id="name0"><span class="en">Haldi Ceremony</span><span class="mr" lang="mr">हळदीचा समारंभ</span></h3>
+ <p class="clock"><time datetime="2027-02-01T15:00:00+05:30"><span class="en">3:00 p.m. onwards</span><span class="mr" lang="mr">दुपारी ३:०० वाजल्यापासून</span></time></p>
+ <p class="mood"><span class="en">A little turmeric, a lot of laughter.</span><span class="mr" lang="mr">थोडी हळद, भरपूर हशा.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Marwadi Bandhani</span><span class="mr" lang="mr">मारवाडी बांधणी</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Bandhani sarees in Marwadi style</span><span class="mr" lang="mr">मारवाडी पद्धतीने नेसलेली बांधणीची साडी</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Kurta-dhoti with a Bandhani odhani</span><span class="mr" lang="mr">कुर्ता, धोतर आणि बांधणीची ओढणी</span></dd></dl></div>
+ </div></div>
+</article>
+<article class="function fn1" id="sangeet" aria-labelledby="name1">
+ <div class="fn-content">
+ <div class="fashion filmed" style="--panel:var(--panel1)">
+  <div class="arch">
+   <video muted loop playsinline preload="none" data-src="media/02-Sangeet.mp4?v=0db96e828aa3"></video>
+  </div>
+ </div>
+ <div class="description">
+ <div class="eyebrow"><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></div>
+ <h3 id="name1"><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीत संध्या</span></h3>
+ <p class="clock"><time datetime="2027-02-01T18:30:00+05:30"><span class="en">6:30 p.m. onwards</span><span class="mr" lang="mr">सायंकाळी ६:३० वाजल्यापासून</span></time></p>
+ <p class="mood"><span class="en">Save us a dance under the lights.</span><span class="mr" lang="mr">दिव्यांच्या लखलखाटात एक ठेका आमच्यासोबत धरा.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Glamour & Grandeur</span><span class="mr" lang="mr">झगमगाट आणि थाटमाट</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Lehengas</span><span class="mr" lang="mr">लेहेंगा</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Blazers or tuxedos</span><span class="mr" lang="mr">ब्लेझर किंवा टक्सिडो</span></dd></dl></div>
+ </div></div>
+</article>
+<article class="function fn2" id="vaidik" aria-labelledby="name2">
+ <div class="fn-content">
+ <div class="fashion filmed" style="--panel:var(--panel2)">
+  <div class="arch">
+   <video muted loop playsinline preload="none" data-src="media/03-Vaidik-Vivah.mp4?v=6f4c2b47017b"></video>
+  </div>
+ </div>
+ <div class="description">
+ <div class="eyebrow"><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></div>
+ <h3 id="name2"><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span></h3>
+ <p class="clock"><time datetime="2027-02-02T07:15:00+05:30"><span class="en">7:15 a.m. · Early morning</span><span class="mr" lang="mr">सकाळी ७:१५ वाजता</span></time></p>
+ <p class="mood"><span class="en">Join us at first light for the Vedic rites.</span><span class="mr" lang="mr">पहाटेच्या प्रसन्न वेळी वैदिक विधींसाठी अवश्य या.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Traditional Maharashtrian Royalty</span><span class="mr" lang="mr">पारंपरिक मराठमोळा राजेशाही थाट</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Paithani sarees</span><span class="mr" lang="mr">पैठणी साडी</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Silk kurtas</span><span class="mr" lang="mr">रेशमी कुर्ता</span></dd></dl></div>
+ </div></div>
+</article>
+<article class="function fn3" id="lagna" aria-labelledby="name3">
+ <div class="fn-content">
+ <div class="fashion filmed" style="--panel:var(--panel3)">
+  <div class="arch">
+   <video muted loop playsinline preload="none" data-src="media/04-Lagna.mp4?v=860a0875cb26"></video>
+  </div>
+ </div>
+ <div class="description">
+ <div class="eyebrow"><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></div>
+ <h3 id="name3"><span class="en">Lagna Ceremony</span><span class="mr" lang="mr">शुभविवाह</span></h3>
+ <p class="clock"><time datetime="2027-02-02T12:38:00+05:30"><span class="en">12:38 p.m.</span><span class="mr" lang="mr">दुपारी १२:३८ वाजता</span></time> · <span class="en">Main wedding</span><span class="mr" lang="mr">लग्नाचा मुहूर्त</span></p>
+ <p class="mood"><span class="en">When the akshata fall, we’ll be looking for you.</span><span class="mr" lang="mr">अक्षता पडतील तेव्हा नजरेसमोर तुम्ही असावेत.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Timeless Traditional Elegance</span><span class="mr" lang="mr">पारंपरिक साजशृंगार</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Silk sarees</span><span class="mr" lang="mr">रेशमी साडी</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Jodhpuri suits</span><span class="mr" lang="mr">जोधपुरी सूट</span></dd></dl></div>
+ </div></div>
+</article>
+</section>
+<section id="memories" class="track" style="--album-height:460" aria-labelledby="album-title">
+ <div class="pin album">
+ <h2 id="album-title" class="sr"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span></h2>
+ <div class="moments" aria-live="polite"><figure class="moment copy-left" style="--still:var(--walk);--focus:48% 34%;--tone:#243127" aria-hidden="true" hidden>
+  <div class="exposure"><img class="moment-photo" alt="Walking together in silver and ivory" decoding="async"></div>
+  <figcaption class="verse">
+   <div class="chapter" aria-hidden="true"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span><i></i><span class="en">01 / 06</span><span class="mr" lang="mr">०१ / ०६</span></div>
+   <p><span class="en">Let’s take <em>the long way.</em></span><span class="mr" lang="mr">एक वाट, दोन मनं.</span></p>
+  </figcaption>
+ </figure><figure class="moment copy-right sky" style="--still:var(--memory4);--focus:53% 64%;--tone:#525731" aria-hidden="true" hidden>
+  <div class="exposure"><img class="moment-photo" alt="Holding hands in the garden" decoding="async"></div>
+  <figcaption class="verse">
+   <div class="chapter" aria-hidden="true"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span><i></i><span class="en">02 / 06</span><span class="mr" lang="mr">०२ / ०६</span></div>
+   <p><span class="en">All I need is <em>your hand in mine.</em></span><span class="mr" lang="mr">हातात हात, आयुष्यभराची साथ.</span></p>
+  </figcaption>
+ </figure><figure class="moment copy-right panorama high" style="--still:var(--courtyard);--focus:39% 57%;--tone:#29291d" aria-hidden="true" hidden>
+  <div class="exposure"><img class="moment-photo" alt="Maitreyee in the courtyard with Swapnil looking on" decoding="async"></div>
+  <figcaption class="verse">
+   <div class="chapter" aria-hidden="true"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span><i></i><span class="en">03 / 06</span><span class="mr" lang="mr">०३ / ०६</span></div>
+   <p><span class="en">We found our <em>dance floor.</em></span><span class="mr" lang="mr">जुळलेली पावलं.</span></p>
+  </figcaption>
+ </figure><figure class="moment copy-left high" style="--still:var(--memory7);--focus:46% 65%;--tone:#35241d" aria-hidden="true" hidden>
+  <div class="exposure"><img class="moment-photo" alt="Sharing a laugh under the garden arches" decoding="async"></div>
+  <figcaption class="verse">
+   <div class="chapter" aria-hidden="true"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span><i></i><span class="en">04 / 06</span><span class="mr" lang="mr">०४ / ०६</span></div>
+   <p><span class="en">Eyes on the camera? <em>We tried.</em></span><span class="mr" lang="mr">हसण्याचं निमित्त तू.</span></p>
+  </figcaption>
+ </figure><figure class="moment copy-right closeup" style="--still:var(--monochrome);--focus:50% 0%;--tone:#282427" aria-hidden="true" hidden>
+  <div class="exposure"><img class="moment-photo" alt="A close-up of our smiles in black and white" decoding="async"></div>
+  <figcaption class="verse">
+   <div class="chapter" aria-hidden="true"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span><i></i><span class="en">05 / 06</span><span class="mr" lang="mr">०५ / ०६</span></div>
+   <p><span class="en">Everything else <em>goes quiet.</em></span><span class="mr" lang="mr">शब्दांवाचून…</span></p>
+  </figcaption>
+ </figure><figure class="moment copy-left sky" style="--still:var(--garden);--focus:53% 79%;--tone:#2d3725" aria-hidden="true" hidden>
+  <div class="exposure"><img class="moment-photo" alt="Holding hands beside a garden urn" decoding="async"></div>
+  <figcaption class="verse">
+   <div class="chapter" aria-hidden="true"><span class="en">Just Us</span><span class="mr" lang="mr">आपले क्षण</span><i></i><span class="en">06 / 06</span><span class="mr" lang="mr">०६ / ०६</span></div>
+   <p><span class="en">One more photo. <em>With all of you.</em></span><span class="mr" lang="mr">आता फक्त तुमची उणीव!</span></p>
+  </figcaption>
+ </figure></div>
+ <button type="button" class="view-moment" aria-haspopup="dialog"><span class="sr"><span class="en">Open current photo</span><span class="mr" lang="mr">हा फोटो उघडा</span></span></button>
+ <div class="album-nav">
+ <button type="button" class="enlarge" aria-haspopup="dialog"><svg aria-hidden="true" focusable="false"><use xlink:href="#enlarge"/></svg> <span class="en">All photos</span><span class="mr" lang="mr">सर्व फोटो</span></button>
+ <div class="turns">
+<button class="turn prev"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Previous</span><span class="mr" lang="mr">मागे</span></span></button>
+<button class="turn next"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Next</span><span class="mr" lang="mr">पुढे</span></span></button></div><div class="dots"><button type="button"><span class="sr"><span class="en">Photo</span><span class="mr" lang="mr">फोटो</span> 1</span></button><button type="button"><span class="sr"><span class="en">Photo</span><span class="mr" lang="mr">फोटो</span> 2</span></button><button type="button"><span class="sr"><span class="en">Photo</span><span class="mr" lang="mr">फोटो</span> 3</span></button><button type="button"><span class="sr"><span class="en">Photo</span><span class="mr" lang="mr">फोटो</span> 4</span></button><button type="button"><span class="sr"><span class="en">Photo</span><span class="mr" lang="mr">फोटो</span> 5</span></button><button type="button"><span class="sr"><span class="en">Photo</span><span class="mr" lang="mr">फोटो</span> 6</span></button></div>
+ <a href="#rsvp" class="reply-link"><span class="en">RSVP</span><span class="mr" lang="mr">उत्तर द्या</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a>
+ </div></div>
+</section>
+<section id="rsvp" aria-labelledby="reply-heading">
+ <div class="postcard">
+   <div class="riverside">
+    <div class="reply-intro">
+     <div class="eyebrow"><span lang="en">R S V P</span></div>
+     <h2 id="reply-heading"><span class="en">Will you join us?</span><span class="mr" lang="mr">तुम्ही येणार ना?</span></h2>
+     <p><span class="en">1–2 February 2027</span><span class="mr" lang="mr">१–२ फेब्रुवारी २०२७</span><br><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span></p>
+    </div>
+   </div>
+   <div class="reply-page">
+    <form id="reply" novalidate autocomplete="off">
+     <div class="reply-title"><span class="en">Your reply</span><span class="mr" lang="mr">तुमचं उत्तर</span></div>
+     <p class="reply-guide"><span class="en">Preview only · Try a sample name. Nothing will be sent.</span><span class="mr" lang="mr">ही फक्त झलक आहे. नमुन्यासाठी एखादं नाव लिहा. उत्तर पाठवलं जाणार नाही.</span></p>
+     <label for="guest"><span class="en">Your name or family name</span><span class="mr" lang="mr">तुमचं किंवा तुमच्या कुटुंबाचं नाव</span></label>
+     <input id="guest" type="text" autocomplete="off" required maxlength="90" dir="auto">
+     <fieldset>
+      <legend class="sr"><span class="en">Will you be attending?</span><span class="mr" lang="mr">तुम्ही उपस्थित राहणार का?</span></legend>
+      <div class="attendance">
+      <label><input id="coming" type="radio" name="attendance" value="yes" required><span><span class="en">Count us in</span><span class="mr" lang="mr">हो, नक्की येऊ</span></span></label>
+      <label><input id="away" type="radio" name="attendance" value="no" required><span><span class="en">Can’t make it</span><span class="mr" lang="mr">येता येणार नाही</span></span></label>
+      </div>
+     </fieldset>
+     <div id="attending" hidden>
+      <div class="guest-row">
+       <label for="party"><span class="en">Guests, including you</span><span class="mr" lang="mr">तुमच्यासह एकूण किती जण?</span></label>
+       <div class="quantity">
+        <button type="button" class="less"><span aria-hidden="true">−</span><span class="sr"><span class="en">One fewer guest</span><span class="mr" lang="mr">एक कमी करा</span></span></button>
+        <input id="party" type="text" inputmode="numeric" value="1" autocomplete="off" required maxlength="4">
+        <button type="button" class="more"><span aria-hidden="true">+</span><span class="sr"><span class="en">One more guest</span><span class="mr" lang="mr">एक वाढवा</span></span></button>
+       </div>
+      </div>
+      <fieldset class="pick-events">
+       <legend class="sr"><span class="en">Celebrations you’ll attend</span><span class="mr" lang="mr">उपस्थित राहणार असलेले कार्यक्रम</span></legend>
+       <div class="occasion-head">
+        <span><span class="en">Which celebrations?</span><span class="mr" lang="mr">कोणत्या कार्यक्रमांना याल?</span></span>
+        <button type="button" id="every-event" aria-pressed="false">
+         <span class="pick-all"><span class="en">All four</span><span class="mr" lang="mr">सर्व चारही</span></span>
+         <span class="unpick-all"><span class="en">Clear all</span><span class="mr" lang="mr">निवड रद्द करा</span></span>
+        </button>
+       </div>
+       <div class="occasion-list"><label class="occasion">
+   <input type="checkbox" name="events" value="haldi">
+   <span><b><span class="en">Haldi</span><span class="mr" lang="mr">हळद</span></b><small><span class="en">1 Feb · 3:00 p.m.</span><span class="mr" lang="mr">१ फेब्रु. · दु. ३:००</span></small></span>
+  </label><label class="occasion">
+   <input type="checkbox" name="events" value="sangeet">
+   <span><b><span class="en">Sangeet</span><span class="mr" lang="mr">संगीत संध्या</span></b><small><span class="en">1 Feb · 6:30 p.m.</span><span class="mr" lang="mr">१ फेब्रु. · सायं. ६:३०</span></small></span>
+  </label><label class="occasion">
+   <input type="checkbox" name="events" value="vaidik">
+   <span><b><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span></b><small><span class="en">2 Feb · 7:15 a.m.</span><span class="mr" lang="mr">२ फेब्रु. · स. ७:१५</span></small></span>
+  </label><label class="occasion">
+   <input type="checkbox" name="events" value="lagna">
+   <span><b><span class="en">Lagna</span><span class="mr" lang="mr">शुभविवाह</span></b><small><span class="en">2 Feb · 12:38 p.m.</span><span class="mr" lang="mr">२ फेब्रु. · दु. १२:३८</span></small></span>
+  </label></div>
+      </fieldset>
+     </div>
+     <label for="wish"><span class="en">A note for us</span><span class="mr" lang="mr">आमच्यासाठी संदेश</span> <small><span class="en">(optional)</span><span class="mr" lang="mr">(ऐच्छिक)</span></small></label>
+     <textarea id="wish" rows="2" maxlength="400" dir="auto"></textarea>
+     <div class="reply-error" id="reply-error" role="alert"></div>
+     <button class="send-reply" type="submit"><span class="en">Review reply</span><span class="mr" lang="mr">उत्तर तपासा</span></button>
+     
+    </form>
+    <div id="review" hidden>
+     <div class="reply-wax" aria-hidden="true"></div>
+     <h3 class="reply-title" tabindex="-1" aria-live="polite"></h3>
+     <div class="reply-text" id="reply-text" dir="auto" tabindex="0"></div>
+     <div class="reply-actions">
+      <button id="edit-reply" type="button"><span class="en">Edit reply</span><span class="mr" lang="mr">बदल करा</span></button>
+     </div>
+     <div id="reply-status" role="status"></div>
+     <button type="button" id="save-reply" class="send-reply"></button>
+     <p class="reply-help" id="privacy"><span class="en">Your test reply will stay on this page.</span><span class="mr" lang="mr">हे नमुना उत्तर फक्त या पानावर दिसेल.</span></p>
+     
+     <div class="reply-help" id="saved" hidden><p><span class="en">This was a preview. Your reply was neither sent nor saved.</span><span class="mr" lang="mr">ही फक्त झलक होती. तुमचं उत्तर पाठवलेलं किंवा नोंदवलेलं नाही.</span></p>
+      <a class="textlink" href="#families"><span class="en">Meet our families</span><span class="mr" lang="mr">आमचे कुटुंबीय</span> <svg aria-hidden="true"><use xlink:href="#down"/></svg></a>
+     </div>
+    </div>
+   </div>
+  </div>
+</section>
+<section id="families" aria-labelledby="family-title">
+ <div class="dedication">
+  <div class="family-note">
+   <div class="rule" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg></div>
+   <h2 id="family-title"><small><span class="en">With the blessings of</span><span class="mr" lang="mr">आमच्या कुटुंबीयांच्या</span></small><span class="en">Our Families</span><span class="mr" lang="mr">आशीर्वादाने</span></h2>
+   <p class="family-invite"><span class="en">Please join us for the wedding of<br>Swapnil and Maitreyee.</span><span class="mr" lang="mr">स्वप्निल आणि मैत्रेयी यांच्या शुभविवाहाला<br>आपण सहकुटुंब अवश्य यावे.</span></p>
+   <div class="hosts">
+    <div class="host">
+     <h3><small><span class="en">The groom’s family</span><span class="mr" lang="mr">वरपक्ष</span></small><span class="en">Hirole Parivar</span><span class="mr" lang="mr">हिरोळे परिवार</span></h3>
+     <p><span class="en">Sushila &amp; Kallappa Hirole</span><span class="mr" lang="mr">सुशीला आणि कल्लाप्पा हिरोळे</span></p>
+    </div><div class="join-families" aria-hidden="true"><i></i></div><div class="host">
+     <h3><small><span class="en">The bride’s family</span><span class="mr" lang="mr">वधूपक्ष</span></small><span class="en">Fattarfode Parivar</span><span class="mr" lang="mr">फत्तरफोडे परिवार</span></h3>
+     <p><span class="en">Trupti &amp; Mahendra Fattarfode</span><span class="mr" lang="mr">तृप्ती आणि महेंद्र फत्तरफोडे</span></p>
+    </div>
+   </div>
+  </div>
+  <p class="family-wish"><span class="en">Two families, one beautiful beginning.</span><span class="mr" lang="mr">दोन कुटुंबं, एक सुंदर सुरुवात.</span></p>
+ </div>
+</section>
+<footer id="venue">
+ <div class="goodbye">
+  <div class="farewell">
+   <div class="eyebrow"><span class="en">See you in Nashik</span><span class="mr" lang="mr">भेटूया नाशिकमध्ये</span></div>
+   <h2><span class="en">Swapnil <i>&amp;</i> Maitreyee</span><span class="mr" lang="mr">स्वप्निल <i>आणि</i> मैत्रेयी</span></h2>
+  </div>
+  <div class="location">
+   <p><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span><br><span class="en">1–2 February 2027</span><span class="mr" lang="mr">१–२ फेब्रुवारी २०२७</span></p>
+   <div class="links"><a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a> <a class="calendar" download="Swapnil-Maitreyee.ics" href="#"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a></div>
+  </div>
+  <div class="blessing">
+   <button class="gold shower" type="button"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Shower us with petals</span><span class="mr" lang="mr">फुलांची उधळण करा</span></button>
+   <a class="top" href="#home"><span class="en">Back to the doors</span><span class="mr" lang="mr">पुन्हा सुरुवातीला</span></a>
+  </div>
+ </div>
+</footer>
+</main>
+<canvas id="petals" aria-hidden="true"></canvas>
+<dialog id="agenda" aria-labelledby="agenda-title"><button class="close" type="button">×<span class="sr"><span class="en">Close</span><span class="mr" lang="mr">बंद करा</span></span></button><button type="button" class="sound" aria-pressed="false">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/>
+ <path class="loud" d="M15.5 8a6 6 0 0 1 0 8M18.5 5a10 10 0 0 1 0 14"/>
+ <path class="quiet" d="m16 10 5 5m0-5-5 5"/></svg>
+ <span class="sr"><span class="en">Background music</span><span class="mr" lang="mr">पार्श्वसंगीत</span></span></button>
+ <p class="eyebrow"><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span></p><h2 id="agenda-title"><span class="en">The celebrations</span><span class="mr" lang="mr">विवाह सोहळा</span></h2>
+ <div class="dates"><div><p><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></p><a href="#haldi"><span><span class="en">Haldi Ceremony</span><span class="mr" lang="mr">हळदीचा समारंभ</span><small><span class="en">3:00 p.m. onwards</span><span class="mr" lang="mr">दुपारी ३:०० वाजल्यापासून</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a><a href="#sangeet"><span><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीत संध्या</span><small><span class="en">6:30 p.m. onwards</span><span class="mr" lang="mr">सायंकाळी ६:३० वाजल्यापासून</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div><div><p><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></p><a href="#vaidik"><span><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span><small><span class="en">7:15 a.m. · Early morning</span><span class="mr" lang="mr">सकाळी ७:१५ वाजता</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a><a href="#lagna"><span><span class="en">Lagna Ceremony</span><span class="mr" lang="mr">शुभविवाह</span><small><span class="en">12:38 p.m.</span><span class="mr" lang="mr">दुपारी १२:३८ वाजता</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div></div>
+ <div class="links"><a class="calendar" download="Swapnil-Maitreyee.ics" href="#"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a> <a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div>
+ <div class="shortcuts"><a href="#home"><span class="en">Doors</span><span class="mr" lang="mr">प्रवेश</span></a><a href="#letter"><span class="en">Invitation</span><span class="mr" lang="mr">पत्रिका</span></a><a href="#memories"><span class="en">Photos</span><span class="mr" lang="mr">फोटो</span></a><a href="#rsvp" class="reply-link"><svg aria-hidden="true" focusable="false"><use xlink:href="#mailIcon"/></svg> <span class="en">RSVP</span><span class="mr" lang="mr">उत्तर द्या</span></a><a href="#families"><span class="en">Families</span><span class="mr" lang="mr">कुटुंबीय</span></a><a href="#venue"><span class="en">Venue</span><span class="mr" lang="mr">स्थळ</span></a></div>
+ <button class="watch">▶ <span class="en">Play story</span><span class="mr" lang="mr">कथा पहा</span></button>
+</dialog>
+<dialog id="lightbox" aria-labelledby="caption"><button class="close" type="button">×<span class="sr"><span class="en">Close</span><span class="mr" lang="mr">बंद करा</span></span></button><button type="button" class="sound" aria-pressed="false">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/>
+ <path class="loud" d="M15.5 8a6 6 0 0 1 0 8M18.5 5a10 10 0 0 1 0 14"/>
+ <path class="quiet" d="m16 10 5 5m0-5-5 5"/></svg>
+ <span class="sr"><span class="en">Background music</span><span class="mr" lang="mr">पार्श्वसंगीत</span></span></button>
+ <img class="big-photo" alt="">
+ <div class="caption"><div><h2 id="caption"></h2><p id="subtitle"></p></div><div class="turns">
+<button class="turn prev"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Previous</span><span class="mr" lang="mr">मागे</span></span></button>
+<button class="turn next"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Next</span><span class="mr" lang="mr">पुढे</span></span></button></div></div>
+</dialog>
+<script>(function(){const data={"artwork":{"river":"media/river.webp?v=c8c0f373ce7c","relief":"media/relief.webp?v=9350d815790d","memory4":"media/memory4.webp?v=85537ccfe37f","memory0":"media/memory0.webp?v=66072511fe4b","memory5":"media/memory5.webp?v=8ffd31ffd2fb","memory1":"media/memory1.webp?v=208bbe9db6d8","memory7":"media/memory7.webp?v=be7e18db2d7b","panel0":"media/panel0.webp?v=403c7b0c26d9","panel1":"media/panel1.webp?v=f93315c71d9f","panel2":"media/panel2.webp?v=4cc3115a1ae7","panel3":"media/panel3.webp?v=608053ad649e","walk":"media/walk.webp?v=e1b21a6d5b4a","garden":"media/garden.webp?v=0ecae8bb29b5","courtyard":"media/courtyard.webp?v=8bb16f79f50b","monochrome":"media/monochrome.webp?v=851c122d1c78"},"photos":[["walk","Walking together in silver and ivory","रुपेरी लेहंग्यात मैत्रेयी आणि शुभ्र शेरवानीत स्वप्निल"],["memory4","Holding hands in the garden","बागेत हातात हात धरून"],["courtyard","Maitreyee in the courtyard with Swapnil looking on","अंगणातल्या मैत्रेयीकडे पाहताना स्वप्निल"],["memory7","Sharing a laugh under the garden arches","बागेतील कमानींपाशी मनमोकळं हसताना"],["monochrome","A close-up of our smiles in black and white","कृष्णधवल छायाचित्रात आमचं हसू"],["garden","Holding hands beside a garden urn","बागेतल्या मोठ्या रांजणाजवळ हातात हात धरून"],["memory0","A shared smile","एकमेकांकडे पाहून हसताना"],["memory5","A kiss on the forehead","कपाळावरचं चुंबन"],["memory1","Together by the brick arch","कमानीजवळ दोघं"]],"programme":[{"day":0,"start":"15:00","id":"haldi","name":["Haldi Ceremony","हळदीचा समारंभ"],"time":["3:00 p.m. onwards","दुपारी ३:०० वाजल्यापासून"],"style":["Marwadi Bandhani","मारवाडी बांधणी"],"women":["Bandhani sarees in Marwadi style","मारवाडी पद्धतीने नेसलेली बांधणीची साडी"],"men":["Kurta-dhoti with a Bandhani odhani","कुर्ता, धोतर आणि बांधणीची ओढणी"]},{"day":0,"start":"18:30","id":"sangeet","name":["Grand Sangeet Night","संगीत संध्या"],"time":["6:30 p.m. onwards","सायंकाळी ६:३० वाजल्यापासून"],"style":["Glamour & Grandeur","झगमगाट आणि थाटमाट"],"women":["Lehengas","लेहेंगा"],"men":["Blazers or tuxedos","ब्लेझर किंवा टक्सिडो"]},{"day":1,"start":"07:15","id":"vaidik","sequence":1,"name":["Vaidik Vivah","वैदिक विवाह"],"time":["7:15 a.m. · Early morning","सकाळी ७:१५ वाजता"],"style":["Traditional Maharashtrian Royalty","पारंपरिक मराठमोळा राजेशाही थाट"],"women":["Paithani sarees","पैठणी साडी"],"men":["Silk kurtas","रेशमी कुर्ता"]},{"day":1,"start":"12:38","id":"lagna","sequence":1,"name":["Lagna Ceremony","शुभविवाह"],"time":["12:38 p.m.","दुपारी १२:३८ वाजता"],"main":["Main wedding","लग्नाचा मुहूर्त"],"style":["Timeless Traditional Elegance","पारंपरिक साजशृंगार"],"women":["Silk sarees","रेशमी साडी"],"men":["Jodhpuri suits","जोधपुरी सूट"]}],"details":{"date":["1–2 February 2027","१–२ फेब्रुवारी २०२७"],"venue":["Birla Mandir, Nashik Road","बिर्ला मंदिर, नाशिक रोड"],"mapLabel":["Find Birla Mandir on Maps","नकाशावर बिर्ला मंदिर शोधा"],"mapUrl":"https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India"},"calendar":["data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1NNLy9OYXNoaWsgMjAyNy8vRU4NCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1oYWxkaUBpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KRFRTVEFSVDoyMDI3MDIwMVQwOTMwMDBaDQpTVU1NQVJZOlN3YXBuaWwgJiBNYWl0cmV5ZWUgwrcgSGFsZGkgQ2VyZW1vbnkNCkxPQ0FUSU9OOkJpcmxhIE1hbmRpclwsIE5hc2hpayBSb2FkXCwgTWFoYXJhc2h0cmFcLCBJbmRpYQ0KREVTQ1JJUFRJT046MzowMCBwLm0uIG9ud2FyZHNcbk1hcndhZGkgQmFuZGhhbmlcbldvbWVuIOKAlCBCYW5kaGFuaSBzYXJlZXMNCiAgaW4gTWFyd2FkaSBzdHlsZVxuTWVuIOKAlCBLdXJ0YS1kaG90aSB3aXRoIGEgQmFuZGhhbmkgb2RoYW5pDQpVUkw6aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9QmlybGElMjBNYW5kaXIlMkMlMjBOYQ0KIHNoaWslMjBSb2FkJTJDJTIwTmFzaGlrJTJDJTIwTWFoYXJhc2h0cmElMkMlMjBJbmRpYQ0KRU5EOlZFVkVOVA0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1zYW5nZWV0QGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpEVFNUQVJUOjIwMjcwMjAxVDEzMDAwMFoNClNVTU1BUlk6U3dhcG5pbCAmIE1haXRyZXllZSDCtyBHcmFuZCBTYW5nZWV0IE5pZ2h0DQpMT0NBVElPTjpCaXJsYSBNYW5kaXJcLCBOYXNoaWsgUm9hZFwsIE1haGFyYXNodHJhXCwgSW5kaWENCkRFU0NSSVBUSU9OOjY6MzAgcC5tLiBvbndhcmRzXG5HbGFtb3VyICYgR3JhbmRldXJcbldvbWVuIOKAlCBMZWhlbmdhc1xuTWVuDQogIOKAlCBCbGF6ZXJzIG9yIHR1eGVkb3MNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXZhaWRpa0BpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KU0VRVUVOQ0U6MQ0KRFRTVEFSVDoyMDI3MDIwMlQwMTQ1MDBaDQpTVU1NQVJZOlN3YXBuaWwgJiBNYWl0cmV5ZWUgwrcgVmFpZGlrIFZpdmFoDQpMT0NBVElPTjpCaXJsYSBNYW5kaXJcLCBOYXNoaWsgUm9hZFwsIE1haGFyYXNodHJhXCwgSW5kaWENCkRFU0NSSVBUSU9OOjc6MTUgYS5tLiDCtyBFYXJseSBtb3JuaW5nXG5UcmFkaXRpb25hbCBNYWhhcmFzaHRyaWFuIFJveWFsdHlcDQogbldvbWVuIOKAlCBQYWl0aGFuaSBzYXJlZXNcbk1lbiDigJQgU2lsayBrdXJ0YXMNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LWxhZ25hQGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMjAyVDA3MDgwMFoNClNVTU1BUlk6U3dhcG5pbCAmIE1haXRyZXllZSDCtyBMYWduYSBDZXJlbW9ueSDCtyBNYWluIHdlZGRpbmcNCkxPQ0FUSU9OOkJpcmxhIE1hbmRpclwsIE5hc2hpayBSb2FkXCwgTWFoYXJhc2h0cmFcLCBJbmRpYQ0KREVTQ1JJUFRJT046MTI6MzggcC5tLlxuVGltZWxlc3MgVHJhZGl0aW9uYWwgRWxlZ2FuY2VcbldvbWVuIOKAlCBTaWxrIHNhcmUNCiBlc1xuTWVuIOKAlCBKb2RocHVyaSBzdWl0cw0KVVJMOmh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy9zZWFyY2gvP2FwaT0xJnF1ZXJ5PUJpcmxhJTIwTWFuZGlyJTJDJTIwTmENCiBzaGlrJTIwUm9hZCUyQyUyME5hc2hpayUyQyUyME1haGFyYXNodHJhJTJDJTIwSW5kaWENCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVINCg==","data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1NNLy9OYXNoaWsgMjAyNy8vRU4NCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1oYWxkaUBpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KRFRTVEFSVDoyMDI3MDIwMVQwOTMwMDBaDQpTVU1NQVJZOuCkuOCljeCkteCkquCljeCkqOCkv+CksiDgpIbgpKPgpL8g4KSu4KWI4KSk4KWN4KSw4KWH4KSv4KWAIMK3IOCkuQ0KIOCks+CkpuClgOCkmuCkviDgpLjgpK7gpL7gpLDgpILgpK0NCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpKbgpYHgpKrgpL7gpLDgpYAg4KWpOuClpuClpiDgpLXgpL7gpJzgpLLgpY3gpK/gpL7gpKrgpL7gpLgNCiDgpYLgpKhcbuCkruCkvuCksOCkteCkvuCkoeClgCDgpKzgpL7gpILgpKfgpKPgpYBcbuCkruCkueCkv+CksuCkviDigJQg4KSuDQog4KS+4KSw4KS14KS+4KSh4KWAIOCkquCkpuCljeCkp+CkpOClgOCkqOClhyDgpKjgpYfgpLjgpLLgpYfgpLLgpYAg4KSs4KS+DQog4KSC4KSn4KSj4KWA4KSa4KWAIOCkuOCkvuCkoeClgFxu4KSq4KWB4KSw4KWB4KS3IOKAlCDgpJXgpYHgpLDgpY3gpKTgpL5cLA0KICDgpKfgpYvgpKTgpLAg4KSG4KSj4KS/IOCkrOCkvuCkguCkp+Cko+ClgOCkmuClgCDgpJPgpKLgpKPgpYANClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXNhbmdlZXRAaW52aXRhdGlvbi5pbnZhbGlkDQpEVFNUQU1QOjIwMjYxMjIzVDIwMDAwMFoNCkRUU1RBUlQ6MjAyNzAyMDFUMTMwMDAwWg0KU1VNTUFSWTrgpLjgpY3gpLXgpKrgpY3gpKjgpL/gpLIg4KSG4KSj4KS/IOCkruCliOCkpOCljeCksOClh+Ckr+ClgCDCtyDgpLgNCiDgpILgpJfgpYDgpKQg4KS44KSC4KSn4KWN4KSv4KS+DQpMT0NBVElPTjrgpKzgpL/gpLDgpY3gpLLgpL4g4KSu4KSC4KSm4KS/4KSwXCwg4KSo4KS+4KS24KS/4KSVIOCksOCli+CkoVwsIA0KIOCkruCkueCkvuCksOCkvuCkt+CljeCkn+CljeCksFwsIOCkreCkvuCksOCkpA0KREVTQ1JJUFRJT0464KS44KS+4KSv4KSC4KSV4KS+4KSz4KWAIOClrDrgpangpaYg4KS14KS+4KSc4KSy4KWN4KSv4KS+4KSqDQog4KS+4KS44KWC4KSoXG7gpJ3gpJfgpK7gpJfgpL7gpJ8g4KSG4KSj4KS/IOCkpeCkvuCkn+CkruCkvuCkn1xu4KSu4KS54KS/DQog4KSy4KS+IOKAlCDgpLLgpYfgpLngpYfgpILgpJfgpL5cbuCkquClgeCksOClgeCktyDigJQg4KSs4KWN4KSy4KWH4KSd4KSwIA0KIOCkleCkv+CkguCkteCkviDgpJ/gpJXgpY3gpLjgpL/gpKHgpYsNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXZhaWRpa0BpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KU0VRVUVOQ0U6MQ0KRFRTVEFSVDoyMDI3MDIwMlQwMTQ1MDBaDQpTVU1NQVJZOuCkuOCljeCkteCkquCljeCkqOCkv+CksiDgpIbgpKPgpL8g4KSu4KWI4KSk4KWN4KSw4KWH4KSv4KWAIMK3IOCktQ0KIOCliOCkpuCkv+CklSDgpLXgpL/gpLXgpL7gpLkNCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpLjgpJXgpL7gpLPgpYAg4KWtOuClp+ClqyDgpLXgpL7gpJzgpKTgpL5cbuCkquCkvuCksOCkguCkquCksA0KIOCkv+CklSDgpK7gpLDgpL7gpKDgpK7gpYvgpLPgpL4g4KSw4KS+4KSc4KWH4KS24KS+4KS54KWAIOCkpeCkvuCkn1xu4KSuDQog4KS54KS/4KSy4KS+IOKAlCDgpKrgpYjgpKDgpKPgpYAg4KS44KS+4KSh4KWAXG7gpKrgpYHgpLDgpYHgpLcg4oCUIOCksOClhw0KIOCktuCkruClgCDgpJXgpYHgpLDgpY3gpKTgpL4NClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LWxhZ25hQGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMjAyVDA3MDgwMFoNClNVTU1BUlk64KS44KWN4KS14KSq4KWN4KSo4KS/4KSyIOCkhuCko+CkvyDgpK7gpYjgpKTgpY3gpLDgpYfgpK/gpYAgwrcg4KS2DQog4KWB4KSt4KS14KS/4KS14KS+4KS5IMK3IOCksuCkl+CljeCkqOCkvuCkmuCkviDgpK7gpYHgpLngpYLgpLDgpY3gpKQNCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpKbgpYHgpKrgpL7gpLDgpYAg4KWn4KWoOuClqeClriDgpLXgpL7gpJzgpKTgpL5cbuCkquCkvuCksOCkgg0KIOCkquCksOCkv+CklSDgpLjgpL7gpJzgpLbgpYPgpILgpJfgpL7gpLBcbuCkruCkueCkv+CksuCkviDigJQg4KSw4KWH4KS2DQog4KSu4KWAIOCkuOCkvuCkoeClgFxu4KSq4KWB4KSw4KWB4KS3IOKAlCDgpJzgpYvgpKfgpKrgpYHgpLDgpYAg4KS44KWC4KSfDQpVUkw6aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9QmlybGElMjBNYW5kaXIlMkMlMjBOYQ0KIHNoaWslMjBSb2FkJTJDJTIwTmFzaGlrJTJDJTIwTWFoYXJhc2h0cmElMkMlMjBJbmRpYQ0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg0K"]};
+'use strict'
+const $=q=>document.querySelector(q), all=q=>Array.prototype.slice.call(document.querySelectorAll(q))
+const root=document.documentElement
+const motionQuery=matchMedia('(prefers-reduced-motion: reduce)')
+let motion=!motionQuery.matches, mr=0, slide=0, shot=0
+const gate=$('.gate'), movie=$('#greeting'), home=$('#home'), album=$('#memories'), letter=$('#letter')
+const agenda=$('#agenda'), box=$('#lightbox'), paper=$('.paper'), moments=all('.moment'), dots=all('.dots button')
+const classic=!window.HTMLDialogElement
+if(classic){
+ for(const panel of [agenda,box]){
+  panel.showModal=()=>{panel.open=true;panel.setAttribute('open','');document.body.classList.add('underlay');panel.querySelector('.close').focus()}
+  panel.close=()=>{panel.open=false;panel.removeAttribute('open');document.body.classList.remove('underlay');panel.dispatchEvent(new Event('close'))}
+ }
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const panel of [agenda,box])if(panel.open)panel.close()})
+}
+const cards=all('.fn-content')
+const films=cards.map(card=>card.querySelector('.arch video'))
+const fashion=cards.map(card=>card.querySelector('.fashion'))
+const descriptions=cards.map(card=>card.querySelector('.description'))
+const portraits=all('.moment-photo')
+const progress=$('#progress')
+const clock=$('.countdown'),remaining=$('.remaining'),digits=all('.countdown .value')
+const firstMidnight=Date.parse(clock.getAttribute('data-start'))
+const afterCelebrations=Date.parse(clock.getAttribute('data-end'))+1
+let clockTimer=0,clockVisible=false,clockLanguage=-1
+function tick(){
+ // Read the clock afresh so sleep and delayed callbacks cannot accumulate drift.
+ const now=Date.now(),left=firstMidnight-now
+ if(left<=0){
+  remaining.hidden=true
+  $('.celebrate').hidden=now>=afterCelebrations
+  $('.thanks').hidden=now<afterCelebrations
+  if(now<afterCelebrations)clockTimer=setTimeout(tick,afterCelebrations-now)
+  return
+ }
+ if(remaining.hidden){
+  remaining.hidden=false
+  $('.celebrate').hidden=$('.thanks').hidden=true
+ }
+ const seconds=Math.ceil(left/1000)
+ const parts=[Math.floor(seconds/86400),Math.floor(seconds/3600)%24,Math.floor(seconds/60)%60,seconds%60]
+ parts.forEach((value,i)=>{
+  const pair=(value<10?'0':'')+value
+  const label=mr?pair.replace(/[0-9]/g,d=>'०१२३४५६७८९'[Number(d)]):pair
+  if(digits[i].textContent!==label)digits[i].textContent=label
+ })
+ clockTimer=setTimeout(tick,left%1000||1000)
+}
+function syncClock(visible){
+ if(visible===clockVisible&&mr===clockLanguage)return
+ clearTimeout(clockTimer)
+ clockVisible=visible
+ clockLanguage=mr
+ if(visible)tick()
+}
+const rsvp=$('#rsvp'),families=$('#families')
+const familyNote=$('.family-note'),wish=$('.family-wish')
+const lastSlide=moments.length-1
+const albumStop=i=>position(album,.05+i*.9/lastSlide)
+const saving=!!(navigator.connection&&navigator.connection.saveData)
+const {speakers,showSound,startMusic}=setupSound()
+const painted=new Set()
+function artwork(id){
+ if(!id||painted.has(id)||!data.artwork[id])return
+ painted.add(id)
+ root.style.setProperty('--'+id,'url("'+data.artwork[id]+'")')
+}
+function attach(film,poster){
+ if(!film||film.hasAttribute('src'))return
+ if(poster)film.poster=data.artwork[poster]
+ film.preload='auto'
+ film.src=film.getAttribute('data-src')
+}
+function loadMoment(i){
+ const image=portraits[i]
+ if(!image||image.hasAttribute('src'))return
+ const id=data.photos[i][0]
+ image.onload=update
+ image.src=data.artwork[id]
+ artwork(id)
+}
+let activeFilm=-1,requestedFilm=-1
+const filmStarted=films.map(()=>false)
+function enableTap(i){
+ const frame=fashion[i]
+ frame.tabIndex=0
+ frame.setAttribute('role','button')
+ frame.setAttribute('aria-label',(mr?'सुरू करा · ':'Play · ')+data.programme[i].name[mr])
+}
+films.forEach((film,i)=>{
+ if(!film)return
+ const frame=fashion[i]
+ function request(){
+  if(!frame.hasAttribute('role'))return
+  requestedFilm=i
+  if(activeFilm===i)activeFilm=-1
+  draw()
+ }
+ frame.addEventListener('click',request)
+ frame.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){e.preventDefault();request()}
+ })
+ film.addEventListener('playing',()=>{
+  if(i!==activeFilm){film.pause();return}
+  film.classList.add('ready')
+  for(const name of ['role','aria-label','tabindex'])frame.removeAttribute(name)
+ })
+ film.addEventListener('error',()=>film.classList.remove('ready'))
+})
+const clamp=(v,lo=0,hi=1)=>Math.min(hi,Math.max(lo,v))
+const phase=(v,a,b)=>clamp((v-a)/(b-a))
+const ease=t=>t*t*(3-2*t)
+const at=(t,a,b)=>ease(phase(t,a,b))
+const turn=(n,limit)=>(n+limit)%limit
+const fade=(el,v)=>el.style.opacity=String(v)
+const place=(el,value)=>el.style.transform=value
+const set=(el,name,v)=>el.style.setProperty(name,v)
+const off=(el,disabled)=>{el.inert=disabled;el.setAttribute('aria-hidden',String(disabled))}
+const position=(track,t)=>track.offsetTop+t*(track.offsetHeight-track.firstElementChild.offsetHeight)
+let auto=0,wake=0,schedule=0,layout,started=false,manual=false,chapterOpen=false
+function stopTravel(){
+ cancelAnimationFrame(auto);auto=0
+ clearTimeout(wake);wake=0
+ root.classList.remove('touring')
+}
+for(const type of ['touchstart','wheel','pointerdown','keydown'])window.addEventListener(type,ev=>{
+ if(!$('.stop-tour').contains(ev.target)&&!speakers.some(button=>button.contains(ev.target)))stopTravel()
+},{passive:true})
+function seek(y){
+ if(classic)window.scrollTo(0,y)
+ else window.scrollTo({top:y,behavior:'instant'})
+}
+// Each stop is [travel time, reading time, destination]. Only runs on request.
+function itinerary(){
+ const stops=[[0,1.3,0],[2.05,5.8,position(home,.9)]]
+ stops.push([1.37,1.3,letter.offsetTop],[1.92,5.8,position(letter,.92)],
+            [1.32,1.15,$('#celebrations').offsetTop])
+ for(const card of cards){
+  const y=card.parentElement.offsetTop,h=card.parentElement.offsetHeight
+  const more=h-innerHeight
+  const film=card.querySelector('video')
+  // The four supplied films are 10 seconds long. Duration may still be unknown on first play.
+  const viewing=film?(film.duration||10)+.45:0
+  if(more>54){
+   stops.push([1.15,viewing||1.6,y+12],[1.38,2.3,y+more])
+  }else stops.push([1.23,viewing||3.85,y+more*.5])
+ }
+ for(let i=0;i<moments.length;i++)stops.push([i?1.21:1.55,2.4,albumStop(i)])
+ stops.push([1.4,2.8,layout.rsvp],[1.55,5.6,layout.families])
+ const overflow=families.offsetHeight-innerHeight
+ if(overflow>60)stops.push([1.2,2.6,layout.families+overflow])
+ stops.push([1.35,4.7,layout.pageHeight])
+ return stops
+}
+function tourPoint(stops,time){
+ let y=0
+ for(const [move,rest,end] of stops){
+   if(time<move)return {y:y+(end-y)*ease(time/move),hold:0}
+   time-=move+rest
+   y=end
+   if(time<0)return {y:end,hold:-time}
+ }
+ return null
+}
+function playStory(){
+ if(agenda.open)agenda.close()
+ stopTravel()
+ if(!motion)return
+ startMusic()
+ root.classList.add('touring')
+ started=false
+ getLayout()
+ const stops=itinerary(),start=performance.now()
+ let celebrated=false
+ function advance(now){
+  const point=tourPoint(stops,(now-start)/1000)
+  if(!point){stopTravel();return}
+  const {y,hold}=point
+  seek(y)
+  if(!celebrated && y>=layout.pageHeight-4){celebrated=true;scatter(105,true)}
+  // Let the browser play each clip without a scroll command on every frame.
+  if(hold>.05)wake=setTimeout(()=>{auto=requestAnimationFrame(advance)},hold*1000-20)
+  else auto=requestAnimationFrame(advance)
+ }
+ advance(start)
+}
+all('.watch').forEach(button=>button.onclick=playStory)
+$('.stop-tour').onclick=stopTravel
+function travel(dest,duration=1100){
+ stopTravel()
+ const from=scrollY,stamp=performance.now()
+ function step(now){
+  const t=motion?clamp((now-stamp)/duration):1
+  const y=from+(dest-from)*ease(t)
+  seek(y)
+  if(t<1)auto=requestAnimationFrame(step)
+  else auto=0
+ }
+ step(stamp)
+}
+function jump(node){
+ const dest=Math.min(topOf(node),layout.pageHeight)
+ // A programme shortcut should not download every section it passes on the way.
+ if(Math.abs(scrollY-dest)>innerHeight*2){
+  stopTravel()
+  clearPetals()
+  seek(dest)
+  draw()
+  if(motion&&node.animate)node.animate([{opacity:.42},{opacity:1}],{duration:280,easing:'ease-out'})
+  return
+ }
+ travel(dest,Math.min(1260,560+Math.abs(scrollY-dest)*.16))
+}
+all('a[href^="#"]:not(.calendar)').forEach(link=>link.onclick=ev=>{
+ const node=$(link.hash)
+ if(!node)return
+ ev.preventDefault()
+ if(agenda.open)agenda.close()
+ jump(node)
+})
+function filmStart(direct=false){
+ if(document.hidden||agenda.open||box.open||(!direct&&(!motion||(saving&&!root.classList.contains('touring')))))return
+ attach(movie)
+ if(direct)manual=true
+ if(!started||direct){
+  started=true
+  try{movie.currentTime=0}catch(error){}
+ }
+ movie.muted=true
+ const pending=movie.play()
+ // If autoplay is blocked, leave the poster visible until a deliberate tap.
+ if(pending)pending.catch(()=>{manual=false})
+}
+movie.addEventListener('playing',()=>movie.classList.add('ready'))
+movie.addEventListener('error',()=>movie.classList.remove('ready'))
+movie.addEventListener('ended',()=>{manual=false})
+function replay(){
+ startMusic()
+ if(!chapterOpen){
+  if(motion&&!saving)attach(movie)
+  travel(position(home,.9),1680);return
+ }
+ if(!movie.paused&&manual){movie.pause();manual=false;return}
+ filmStart(true)
+}
+$('.knock').onclick=replay
+$('.enter').onclick=()=>chapterOpen?jump(letter):replay()
+const openNote=()=>travel(position(letter,.92),1490)
+$('.seal').onclick=openNote
+$('.unseal').onclick=openNote
+const left=$('.leaf.left'),right=$('.leaf.right'),sun=$('.sun')
+const flap=$('.flap'),front=$('.pocket'),lining=$('.lining'),seal=$('.seal'),unseal=$('.unseal')
+const info=$('.welcome')
+let lastGate=-1
+function showGate(t,visible){
+ const f=motion?at(t,.03,.77):Number(t>.38)
+ const open=f>.9
+ if(visible&&motion&&t>.005&&!saving)attach(movie)
+ if(visible && open && !chapterOpen){
+   filmStart()
+   if(motion)scatter(44,false)
+ }
+ if(!visible||!open||document.hidden||agenda.open||box.open){
+   if(!movie.paused)movie.pause()
+   manual=false
+   if(!open&&started){started=false;movie.classList.remove('ready')}
+ }else if(!started&&motion)filmStart()
+ chapterOpen=open
+ if(lastGate===f)return
+ lastGate=f
+ info.classList.toggle('opened',open)
+ info.classList.toggle('moving',f>0&&f<1)
+ place(left,'rotateY('+f*106+'deg)')
+ place(right,'rotateY('+-f*106+'deg)')
+ set(gate,'--shade',(.46*f).toFixed(3))
+ fade(sun,Math.pow(Math.sin(Math.PI*f),2)*.52)
+ place(movie,'scale('+(1.156-.156*f)+')')
+ set(gate,'--spill',(.64*f).toFixed(3))
+}
+// Keep the current photograph visible until its successor has loaded. Once
+// a transition starts it finishes even if the guest stops scrolling midway.
+let visibleMoment=-1,dissolve=0
+function presentMoment(next){
+ const current=moments[next]
+ let prior=moments[visibleMoment]
+ if(dissolve){
+  cancelAnimationFrame(dissolve)
+  // Fast scrubbing can interrupt a dissolve. Keep the more visible photo
+  // fully opaque behind its successor so the background never flashes.
+  if(Number(prior.style.opacity)<.5)prior=moments.find(m=>!m.hidden&&m!==prior)
+  fade(prior,1)
+ }
+ const animated=motion&&prior&&prior!==current&&!document.hidden
+ moments.forEach((frame,i)=>{
+  frame.hidden=frame!==current&&(!animated||frame!==prior)
+  frame.setAttribute('aria-hidden',String(i!==next))
+  frame.style.zIndex=i===next?'1':'0'
+  dots[i].setAttribute('aria-current',String(i===next))
+ })
+ visibleMoment=next
+ const incoming=current.querySelector('.verse'),photo=current.querySelector('img')
+ const outgoing=prior&&prior.querySelector('.verse')
+ const opacity=outgoing&&Number(outgoing.style.opacity)
+ const begin=performance.now()
+ function frame(now){
+  const t=animated?clamp((now-begin)/760):1
+  if(animated)fade(outgoing,opacity*(1-at(t,0,.33)))
+  fade(current,ease(t))
+  fade(incoming,at(t,.32,.94))
+  place(incoming,'translateY('+(1-at(t,.27,1))*18+'px)')
+  place(photo,'scale('+(1+.038*Math.pow(1-t,3))+')')
+  if(t<1)dissolve=requestAnimationFrame(frame)
+  else{
+   if(prior&&prior!==current)prior.hidden=true
+   dissolve=0
+  }
+ }
+ frame(begin)
+}
+function showAlbum(t){
+ const offset=clamp((t-.05)/.9)*lastSlide
+ slide=Math.round(offset)
+ loadMoment(slide)
+ if(!saving){
+  loadMoment(slide+1)
+  if(offset<slide)loadMoment(slide-1)
+ }
+ const photo=portraits[slide]
+ if(photo.complete&&photo.naturalWidth&&(visibleMoment!==slide||(!motion&&dissolve)))presentMoment(slide)
+}
+function showLetter(t){
+ const f=motion?t:Number(t>.3)
+ const breakSeal=at(f,.01,.23),open=at(f,.12,.43),lift=at(f,.32,.72),finish=at(f,.57,.86)
+ fade(unseal,1-breakSeal)
+ fade(seal,1-breakSeal)
+ place(seal,'translate(-50%,-50%) scale('+(1+.19*breakSeal)+') rotate('+-12*breakSeal+'deg)')
+ const down=finish*70+lift*16
+ for(const el of [front,lining,flap])fade(el,1-finish)
+ for(const el of [front,lining])place(el,'translateY('+down+'%)')
+ place(flap,'translateY('+down+'%) rotateX('+(open*176)+'deg)')
+ flap.style.zIndex=open>.51?'1':'4'
+ const factor=layout.paperScale*(.47+.53*finish)
+ place(paper,'translate(-50%,'+(-50-31*lift+31*finish)+'%) scale('+factor+')')
+ fade(paper,at(f,.29,.45))
+ off(paper,f<.68)
+ seal.disabled=unseal.disabled=breakSeal>.62
+}
+// Read geometry only when the page changes size. Offsets ignore the entrance transforms.
+function topOf(node){
+ let y=0
+ for(;node;node=node.offsetParent)y+=node.offsetTop
+ return y
+}
+function getLayout(){
+ const tracks=[home,letter,album].map(track=>({y:track.offsetTop,space:Math.max(1,track.offsetHeight-track.firstElementChild.offsetHeight),height:track.offsetHeight}))
+ const fit=Math.min(1,(letter.firstElementChild.clientHeight-70)/paper.offsetHeight,(innerWidth-15)/paper.offsetWidth)
+ const events=cards.map((card,i)=>{
+  const arch=fashion[i].querySelector('.arch')
+  return {top:topOf(card),height:card.offsetHeight,arch:topOf(arch),size:arch.offsetHeight,fade:-1}
+ })
+ layout={tracks,paperScale:fit,events,h:innerHeight,pageHeight:Math.max(1,root.scrollHeight-innerHeight),
+  rsvp:topOf(rsvp),families:topOf(families)}
+ // Leave the whole dedication visible until the venue enters. The closing
+ // line stays above the river, with the envelope seal if there is room.
+ layout.closeAt=Math.max(layout.families,topOf($('#venue'))-innerHeight)
+ const room=topOf(wish)-layout.pageHeight-70
+ layout.wishFits=room>=0
+ layout.sealSize=room<76?0:Math.min(126,room*.48)
+ set(wish,'--stamp-size',layout.sealSize+'px')
+ draw()
+}
+function showFarewell(y){
+ const t=motion?at(y,layout.closeAt,Math.max(layout.closeAt+1,layout.pageHeight)):0
+ if(t===layout.closing)return
+ layout.closing=t
+ fade(familyNote,1-at(t,.14,.72))
+ fade(wish,layout.wishFits?1:1-at(t,.3,.85))
+ set(families,'--haze',1-.8*t)
+ set(wish,'--stamp-opacity',at(t,.73,1))
+ place(wish,'translateY('+(-layout.sealSize*.48*t)+'px)')
+}
+function showEvents(y,h,lookAhead){
+ const touring=root.classList.contains('touring')
+ const available=!document.hidden&&!agenda.open&&!box.open
+ const automatic=motion&&(!saving||touring)
+ const threshold=touring ? .95 : .45
+ let selected=-1,nearest=Infinity
+ for(let i=0;i<films.length;i++){
+  const item=layout.events[i],top=item.arch-y,bottom=top+item.size
+  const f=motion?at(h+y-item.top,6,Math.min(item.height*.39,h*.41)):1
+  if(f!==item.fade){
+   item.fade=f
+   fade(fashion[i],.32+.68*f)
+   place(fashion[i],'translateY('+(1-f)*42+'px) scale('+(.962+.038*f)+')')
+   place(descriptions[i],'translateY('+(1-f)*28+'px)')
+  }
+  if(top<h+lookAhead&&bottom>-lookAhead)artwork('panel'+i)
+  const film=films[i]
+  if(!film)continue
+  if(available&&touring&&top<h+lookAhead&&bottom>0&&!saving)attach(film,'panel'+i)
+  if(bottom<=0||top>=h){
+   if(requestedFilm===i)requestedFilm=-1
+   if(filmStarted[i])film.classList.remove('ready')
+   filmStarted[i]=false
+   continue
+  }
+  if(!automatic&&requestedFilm!==i){
+   if(!fashion[i].hasAttribute('role'))enableTap(i)
+   continue
+  }
+  if(!available||!item.size)continue
+  const visible=Math.min(h,bottom)-Math.max(54,top)
+  const distance=Math.abs((top+bottom-h)/2)
+  if(requestedFilm===i||visible>=Math.min(item.size,h-54)*threshold&&distance<nearest){
+    selected=i;nearest=distance
+    if(requestedFilm===i)nearest=-1
+  }
+ }
+ if(selected===activeFilm)return
+ if(activeFilm>=0)films[activeFilm].pause()
+ activeFilm=selected
+ if(selected<0)return
+ const film=films[selected]
+ attach(film,'panel'+selected)
+ film.muted=true
+ if(!filmStarted[selected]){
+  if(film.currentTime)film.currentTime=0
+  filmStarted[selected]=true
+ }
+ const pending=film.play()
+ if(pending)pending.catch(err=>{
+   // Some mobile browsers require a tap even for muted playback.
+   if(err.name==='NotAllowedError'&&activeFilm===selected)enableTap(selected)
+ })
+}
+function draw(){
+ schedule=0
+ const y=scrollY,h=layout.h,lookAhead=h*(saving ? .12 : .6)
+ const positions=layout.tracks.map(({y:top,space,height})=>({t:clamp((y-top)/space),shown:y+h>top&&y<top+height}))
+ place(progress,'scaleX('+clamp(y/layout.pageHeight)+')')
+ const [entrance,note,memories]=positions
+ syncClock(entrance.shown&&!document.hidden)
+ showGate(entrance.t,entrance.shown)
+ const [,desk,gallery]=layout.tracks
+ if(y+h+lookAhead>=desk.y&&y<desk.y+desk.height+lookAhead)artwork('relief')
+ if(note.shown)showLetter(note.t)
+ showEvents(y,h,lookAhead)
+ if(y+h+lookAhead>=gallery.y&&y<gallery.y)loadMoment(0)
+ if(memories.shown)showAlbum(memories.t)
+ if(y+h+lookAhead>=layout.rsvp){artwork('river');artwork('relief')}
+ showFarewell(y)
+}
+function update(){if(!schedule)schedule=requestAnimationFrame(draw)}
+function goPhoto(i){
+ if(i>lastSlide){jump(rsvp);return}
+ const next=turn(i,moments.length)
+ loadMoment(next)
+ const dest=albumStop(next)
+ // Jumping between distant chapters should not load every photo on the way.
+ if(Math.abs(slide-next)>1){
+  stopTravel()
+  seek(dest)
+  draw()
+ }else travel(dest,690)
+}
+dots.forEach((dot,i)=>dot.onclick=()=>goPhoto(i))
+$('.album .prev').onclick=()=>goPhoto(slide-1)
+$('.album .next').onclick=()=>goPhoto(slide+1)
+function showShot(n){
+ shot=turn(n,data.photos.length)
+ const slot=$('.big-photo')
+ const ref=data.photos[shot][0],title=data.photos[shot][mr+1]
+ box.classList.toggle('wide',ref==='courtyard')
+ slot.alt=title
+ slot.src=data.artwork[ref]
+ $('#caption').textContent=title
+ $('#subtitle').textContent=(shot+1)+' / '+data.photos.length
+}
+function openPhoto(i){
+ stopTravel()
+ showShot(i)
+ box.showModal()
+ update()
+}
+$('.enlarge').onclick=$('.view-moment').onclick=()=>openPhoto(visibleMoment<0?slide:visibleMoment)
+album.addEventListener('keydown',ev=>{
+ if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight')return
+ ev.preventDefault()
+ goPhoto(slide+(ev.key==='ArrowRight'?1:-1))
+})
+$('#lightbox .prev').onclick=()=>showShot(shot-1)
+$('#lightbox .next').onclick=()=>showShot(shot+1)
+$('#plan').onclick=()=>{stopTravel();agenda.showModal();update()}
+box.addEventListener('keydown',ev=>{
+ if(ev.key==='ArrowRight')showShot(shot+1)
+ if(ev.key==='ArrowLeft')showShot(shot-1)
+})
+function swipes(node,act){
+ let x,y
+ node.addEventListener('touchstart',ev=>{
+   x=ev.touches[0].clientX;y=ev.touches[0].clientY
+ },{passive:true})
+ node.addEventListener('touchend',ev=>{
+   const dx=ev.changedTouches[0].clientX-x,dy=ev.changedTouches[0].clientY-y
+   if(Math.abs(dx)>Math.max(54,Math.abs(dy)*1.6))act(-Math.sign(dx))
+ },{passive:true})
+}
+swipes(box,dir=>showShot(shot+dir))
+swipes($('.album'),dir=>goPhoto(slide+dir))
+for(const dialog of [agenda,box]){
+ dialog.querySelector('.close').onclick=()=>dialog.close()
+ dialog.addEventListener('close',update)
+ dialog.addEventListener('click',ev=>{
+  if(ev.target!==dialog)return
+  const r=dialog.getBoundingClientRect()
+  if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)dialog.close()
+ })
+}
+
+
+// The flower shower is decorative and local to this page.
+const canvas=$('#petals'),ctx=canvas.getContext('2d')
+let petals=[],flying=0,timer=0
+let petalImages
+function paintPetal([light,dark]){
+ const tile=document.createElement('canvas')
+ tile.width=80;tile.height=60
+ const g=tile.getContext('2d')
+ g.setTransform(40,0,0,40,40,30)
+ const gradient=g.createLinearGradient(-1,-.5,.9,.4)
+ gradient.addColorStop(0,light);gradient.addColorStop(.85,dark)
+ g.fillStyle=gradient
+ g.beginPath();g.moveTo(-1,.11);g.bezierCurveTo(-.36,-.87,.93,-.7,.97,-.24)
+ g.bezierCurveTo(1,.01,.58,.71,.18,.52);g.quadraticCurveTo(-.41,.4,-1,.11)
+ g.fill()
+ return tile
+}
+function clearPetals(){
+ cancelAnimationFrame(flying);clearTimeout(timer)
+ petals=[];flying=0;canvas.style.display='none'
+}
+function scatter(count,finale){
+ if(!ctx)return
+ const ratio=Math.min(2,window.devicePixelRatio||1)
+ const w=innerWidth,h=innerHeight
+ if(!flying){
+   canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio)
+   ctx.setTransform(ratio,0,0,ratio,0,0);canvas.style.display='block'
+ }
+ if(!petalImages)petalImages=[['#ffb8a5','#db1243'],['#fff2b0','#ef8115'],['#ffb2da','#b61144'],['#fff2ce','#f7a94b']].map(paintPetal)
+ const now=performance.now()
+ if(!motion)petals=[]
+ for(let i=0;i<count;i++){
+   const r=Math.random
+   petals.push({born:now+r()*1100,life:3400+r()*2200,x:finale?r()*w:(i%2?.1:.9)*w+(r()-.5)*w*.17,
+    a:r()*Math.PI*2,radius:5+r()*12,spin:3+r()*8,image:petalImages[i%petalImages.length]})
+ }
+ petals=petals.slice(-240)
+ function fly(time){
+   ctx.clearRect(0,0,w,h)
+   petals=petals.filter(p=>time<p.born+p.life)
+   for(const p of petals){
+     const u=motion?(time-p.born)/p.life:.07+.85*Math.abs(Math.sin(p.a*3))
+     if(u<0)continue
+     const phase=p.a+u*p.spin
+     const x=p.x+Math.sin(phase)*w*.072+w*.038*u
+     const y=-32+(h+85)*u+Math.sin(phase*1.6)*11
+     ctx.save();ctx.translate(x,y);ctx.rotate(p.a+u*5)
+     ctx.scale(p.radius,p.radius*(.15+.81*Math.abs(Math.sin(phase))))
+     ctx.globalAlpha=.93
+     ctx.drawImage(p.image,-1,-.75,2,1.5)
+     ctx.restore()
+   }
+   if(!motion){clearTimeout(timer);timer=setTimeout(clearPetals,1350)}
+   else if(petals.length)flying=requestAnimationFrame(fly)
+   else clearPetals()
+ }
+ if(!flying)fly(now)
+}
+$('.shower').onclick=()=>scatter(motion?110:32,true)
+const refreshReply=setupReply()
+function language(v){
+ mr=Number(!!v)
+ root.lang=mr?'mr':'en'
+ all('.calendar').forEach(el=>{
+  el.href=data.calendar[mr]
+  el.download='Swapnil-Maitreyee-'+root.lang+'.ics'
+ })
+ showSound()
+ films.forEach((film,i)=>{
+   if(film)film.setAttribute('aria-label',data.programme[i].name[mr])
+   if(fashion[i].hasAttribute('role'))enableTap(i)
+ })
+ portraits.forEach((photo,i)=>photo.alt=data.photos[i][mr+1])
+ if(box.open)showShot(shot)
+ refreshReply()
+ getLayout()
+}
+$('#language').onclick=()=>language(!mr)
+function setMotion(value){
+ stopTravel();clearPetals()
+ requestedFilm=-1
+ motion=value
+ root.classList.toggle('reduced',!motion)
+ root.classList.toggle('opted',motion)
+ $('#motion').setAttribute('aria-pressed',String(motion))
+ if(!motion){
+   all('video').forEach(v=>v.pause())
+ }else started=false
+ getLayout()
+}
+$('#motion').onclick=()=>setMotion(!motion)
+if(motionQuery.addEventListener)motionQuery.addEventListener('change',ev=>setMotion(!ev.matches))
+else motionQuery.addListener(ev=>setMotion(!ev.matches))
+window.addEventListener('scroll',update,{passive:true})
+window.addEventListener('resize',()=>{clearPetals();getLayout()})
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){syncClock(false);stopTravel();clearPetals();all('video').forEach(v=>v.pause())}
+ update()
+})
+if(window.ResizeObserver){
+ const resize=new ResizeObserver(getLayout)
+ resize.observe($('main'));resize.observe(paper)
+}
+language(/(&|[?])lang=mr(&|$)/.test(location.search))
+setMotion(motion)
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(getLayout)
+window.addEventListener('pagehide',()=>syncClock(false))
+window.addEventListener('pageshow',getLayout)
+
+// All three controls share one player. The first tap unlocks the audio clock.
+function setupSound(){
+ const music=$('#music'),speakers=all('.sound'),key='wada.music'
+ const url=music.getAttribute('data-src')
+ const Context=window.AudioContext||window.webkitAudioContext
+ const embedded=url.startsWith('data:')
+ let native=!Context||(!embedded&&(location.protocol==='file:'||!window.fetch))
+ let context,decoded,source,attempt=0,preference='',listening=false
+ try{preference=localStorage.getItem(key)||''}catch(e){}
+ function showSound(){
+  for(const button of speakers){
+   button.setAttribute('aria-pressed',String(listening))
+   button.title=mr?(listening?'संगीत बंद करा':'संगीत सुरू करा'):(listening?'Mute music':'Play music')
+  }
+ }
+ function bytes(){
+  if(!embedded)return fetch(url).then(response=>{
+   if(!response.ok)throw Error('Soundtrack unavailable')
+   return response.arrayBuffer()
+  })
+  const raw=atob(url.slice(url.indexOf(',')+1))
+  const buffer=new Uint8Array(raw.length)
+  for(let i=0;i<raw.length;i++)buffer[i]=raw.charCodeAt(i)
+  return Promise.resolve(buffer.buffer)
+ }
+ function loop(buffer){
+  const node=context.createBufferSource()
+  node.buffer=buffer
+  node.loop=true
+  // The master is exactly 16 seconds. Some MP3 decoders keep the 1105
+  // priming samples and 431 tail samples, or even the 1152-sample Xing frame.
+  const extra=Math.round((buffer.duration-16)*48000)
+  if(Math.abs(extra-1536)<=2||Math.abs(extra-2688)<=2){
+   node.loopStart=(1105+(extra>2000?1152:0))/48000
+   node.loopEnd=node.loopStart+16
+  }
+  node.connect(context.destination)
+  node.start(0,node.loopStart)
+  source=node
+ }
+ function play(){
+  if(!listening)return
+  const id=++attempt
+  function blocked(){
+   if(id!==attempt)return
+   listening=false
+   showSound()
+  }
+  function fallback(){
+   if(id!==attempt)return
+   native=true
+   if(context){
+    context.close().catch(()=>{})
+    context=decoded=source=null
+   }
+   try{
+    if(!music.hasAttribute('src'))music.src=url
+    const pending=music.play()
+    if(pending)pending.catch(blocked)
+   }catch(e){blocked()}
+  }
+  if(native){
+   if(music.paused)fallback()
+   return
+  }
+  try{
+   if(!context)context=new Context()
+   const ready=context.resume()
+   if(!decoded)decoded=bytes().then(data=>new Promise((resolve,reject)=>{
+    context.decodeAudioData(data,resolve,reject)
+   }))
+   Promise.all([ready,decoded]).then(([,buffer])=>{
+    if(id===attempt&&!source)loop(buffer)
+   }).catch(fallback)
+  }catch(e){fallback()}
+ }
+ function pause(){
+  attempt++
+  if(context)context.suspend().catch(()=>{})
+  else music.pause()
+ }
+ function startMusic(){
+  if(listening||preference==='off'||(saving&&preference!=='on'))return
+  listening=true
+  showSound()
+  play()
+ }
+ speakers.forEach(button=>button.onclick=()=>{
+  listening=!listening
+  preference=listening?'on':'off'
+  try{localStorage.setItem(key,preference)}catch(e){}
+  showSound()
+  if(listening)play()
+  else pause()
+ })
+ music.addEventListener('error',()=>{
+  if(native){listening=false;showSound()}
+ })
+ // Keep playing across scroll, language, dialogs, and ordinary tab changes.
+ // A browser may interrupt audio itself, or put this page in the back cache.
+ document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden&&(native?music.paused:context&&context.state!=='running'))play()
+ })
+ window.addEventListener('pagehide',pause)
+ window.addEventListener('pageshow',play)
+ return {speakers,showSound,startMusic}
+}
+
+
+function setupReply(){
+ const form=$('#reply'), review=$('#review'), message=$('#reply-text')
+ const name=$('#guest'),count=$('#party'),note=$('#wish'),yes=$('#coming'),no=$('#away')
+ const events=all('.occasion input'), every=$('#every-event')
+ const more=$('.quantity .more'), less=$('.quantity .less')
+ const error=$('#reply-error'), status=$('#reply-status'), send=$('#save-reply')
+ const local=(en,mar)=>mr?mar:en
+ const number=n=>mr?String(n).replace(/[0-9]/g,x=>'०१२३४५६७८९'[Number(x)]):String(n)
+ const online=true
+ let invalid=null,complaint=null,state='review',hasReply=false
+ all('.offline').forEach(el=>el.hidden=online)
+ function renderState(){
+  const done=state==='saved',busy=state==='busy'
+  $('#review h3').textContent=done?local('Preview complete','झलक पूर्ण झाली'):local('Review your reply','तुमचं उत्तर तपासा')
+  send.hidden=done||!online
+  send.disabled=busy
+  $('#edit-reply').disabled=busy
+  $('#saved').hidden=!done
+  $('#privacy').hidden=!online||done
+  review.setAttribute('aria-busy',String(busy))
+  send.textContent=local('Finish preview','झलक पूर्ण करा')
+  status.textContent=state==='error'?local('We couldn’t confirm your reply. Please try again on this page.','उत्तराची नोंद झाल्याची खात्री करता आली नाही. कृपया याच पानावर पुन्हा प्रयत्न करा.'):''
+ }
+ function guests(){
+  const raw=count.value.trim().replace(/[०-९]/g,x=>String('०१२३४५६७८९'.indexOf(x)))
+  return /^[0-9]{1,4}$/.test(raw)?Number(raw):0
+ }
+ function update(){
+  $('#attending').hidden=!yes.checked
+  for(const field of [count,...events])field.disabled=!yes.checked
+  less.disabled=guests()<=1
+  more.disabled=guests()>=9999
+  every.setAttribute('aria-pressed',String(events.every(el=>el.checked)))
+ }
+ function clearError(){
+  if(!invalid)return
+  invalid.removeAttribute('aria-invalid')
+  invalid.removeAttribute('aria-describedby')
+  complaint=invalid=null
+  error.textContent=''
+ }
+ function flag(field,en,mar){
+  invalid=field;complaint=[en,mar]
+  error.textContent=complaint[mr]
+  field.setAttribute('aria-invalid','true')
+  field.setAttribute('aria-describedby','reply-error')
+  field.focus()
+ }
+ function adjust(delta){
+  clearError()
+  count.value=number(clamp(guests()+delta,1,9999))
+  update()
+ }
+ less.onclick=()=>adjust(-1)
+ more.onclick=()=>adjust(1)
+ every.onclick=()=>{
+  clearError()
+  const check=every.getAttribute('aria-pressed')!=='true'
+  for(const field of events)field.checked=check
+  update()
+ }
+ form.addEventListener('change',()=>{clearError();update();getLayout()})
+ form.addEventListener('input',()=>{clearError();update()})
+ function compose(){
+  const lines=[local('RSVP · Swapnil & Maitreyee','स्वप्निल आणि मैत्रेयी यांच्या लग्नासाठी उत्तर'),
+   data.details.date[mr]+' · '+local('Nashik','नाशिक'),'',name.value.trim()]
+  if(yes.checked){
+   lines.push(local('Attending · ','उपस्थित राहणार · ')+number(guests())+' '+local(guests()===1?'guest':'guests','जण'))
+   for(const event of events){
+    if(!event.checked)continue
+    const info=data.programme.find(e=>e.id===event.value)
+    lines.push('• '+info.name[mr])
+   }
+  }else lines.push(local('Unable to attend','उपस्थित राहता येणार नाही'))
+  if(note.value.trim())lines.push('',note.value.trim())
+  message.textContent=lines.join('\n')
+  renderState()
+ }
+ function view(isReview){
+  state='review'
+  if(isReview)compose()
+  else{
+   message.textContent=''
+   renderState()
+  }
+  form.hidden=isReview
+  review.hidden=!isReview
+  getLayout()
+  const card=$('.postcard')
+  const page=card.offsetHeight+80<=innerHeight?card:$('.reply-page')
+  const target=isReview?$('#review h3'):$('.reply-title')
+  target.setAttribute('tabindex','-1')
+  target.focus({preventScroll:true})
+  const y=page.getBoundingClientRect().top+scrollY
+  const gap=Math.max(68,(innerHeight-page.offsetHeight)/2)
+  travel(Math.max($('#rsvp').offsetTop,y-gap),380)
+ }
+ form.onsubmit=ev=>{
+  ev.preventDefault()
+  clearError()
+  if(!name.value.trim())return flag(name,'Please add your name or family name.','कृपया तुमचं किंवा तुमच्या कुटुंबाचं नाव लिहा.')
+  if(!yes.checked&&!no.checked)return flag(yes,'Please tell us if you can join us.','कृपया येणार आहात की नाही ते सांगा.')
+  if(yes.checked){
+   if(!guests())return flag(count,'Enter the total number of guests, including you.','तुमच्यासह किती जण येणार ते लिहा.')
+   if(!events.some(el=>el.checked))return flag(events[0],'Choose at least one celebration.','किमान एक कार्यक्रम निवडा.')
+   count.value=number(guests())
+  }
+  view(true)
+ }
+ $('#edit-reply').onclick=()=>view(false)
+ function finish(saved){
+  state=saved?'saved':'error'
+  if(saved)hasReply=true
+  renderState()
+  getLayout()
+  if(saved){
+   $('#review h3').focus({preventScroll:true})
+   if(motion&&yes.checked)scatter(30,false)
+  }
+ }
+ send.onclick=()=>{if(!review.hidden&&state==='review')finish(true)}
+ window.addEventListener('pageshow',update)
+ return ()=>{
+  status.textContent=''
+  if(guests())count.value=number(guests())
+  if(complaint)error.textContent=complaint[mr]
+  if(!review.hidden)compose()
+  update()
+ }
+}
+
+})();</script>
+<!-- Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting - - in part or in whole - - any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting - - in part or in whole - - any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting - - in part or in whole - - any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Noto
+Upstream-Contact: https://github.com/googlei18n/noto-fonts/issues
+ http://groups.google.com/group/noto-font
+Source: https://github.com/googlei18n/noto-fonts
+
+Files: *
+Copyright:
+  2010,2012-2020, Google Inc.
+  2015-2020, Google LLC.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+Files:
+ debian/*
+Copyright:
+  2013-2020, Jonas Smedegaard <dr@jones.dk>
+  2020, Purism, SPC
+  2013, Vasudev Kamath <kamathvasudev@gmail.com>
+License-Grant:
+ This program is free software;
+ you can redistribute it and/or modify it
+ under the terms of the GNU General Public License
+ as published by the Free Software Foundation;
+ either version 3, or (at your option) any later version.
+License: GPL-3+
+
+Files:
+ debian/NotoMono/NotoMono-Regular.ttf
+Copyright:
+  2007, Google Inc.
+License-Grant:
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+License: OFL-1.1
+
+License: OFL-1.1
+ PREAMBLE
+ .
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting - -
+ in part or in whole - -
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+License: GPL-3+
+License-Reference: /usr/share/common-licenses/GPL-3
+ -->
+</body></html>
