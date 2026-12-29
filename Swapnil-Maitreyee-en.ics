@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SM//Nashik 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Swapnil & Maitreyee · Wedding
+BEGIN:VEVENT
+UID:sm-2027-haldi@invitation.invalid
+DTSTAMP:20261229T153000Z
+SEQUENCE:1
+DTSTART:20270201T093000Z
+DTEND:20270201T103000Z
+SUMMARY:Swapnil & Maitreyee · Haldi Ceremony
+LOCATION:Birla Mandir\, Nashik Road\, Maharashtra\, India
+DESCRIPTION:3:00 p.m. onwards (IST)\nMarwadi Bandhani\nWomen — Bandhani 
+ sarees in Marwadi style\nMen — Kurta-dhoti with a Bandhani odhani
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+BEGIN:VEVENT
+UID:sm-2027-sangeet@invitation.invalid
+DTSTAMP:20261229T153000Z
+SEQUENCE:1
+DTSTART:20270201T130000Z
+DTEND:20270201T140000Z
+SUMMARY:Swapnil & Maitreyee · Grand Sangeet Night
+LOCATION:Birla Mandir\, Nashik Road\, Maharashtra\, India
+DESCRIPTION:6:30 p.m. onwards (IST)\nGlamour & Grandeur\nWomen — Lehenga
+ s\nMen — Blazers or tuxedos
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+BEGIN:VEVENT
+UID:sm-2027-vaidik@invitation.invalid
+DTSTAMP:20261229T153000Z
+SEQUENCE:2
+DTSTART:20270202T014500Z
+DTEND:20270202T024500Z
+SUMMARY:Swapnil & Maitreyee · Vaidik Vivah
+LOCATION:Birla Mandir\, Nashik Road\, Maharashtra\, India
+DESCRIPTION:7:15 a.m. · Early morning (IST)\nTraditional Maharashtrian Ro
+ yalty\nWomen — Paithani sarees\nMen — Silk kurtas
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+BEGIN:VEVENT
+UID:sm-2027-lagna@invitation.invalid
+DTSTAMP:20261229T153000Z
+SEQUENCE:2
+DTSTART:20270202T070800Z
+DTEND:20270202T080800Z
+SUMMARY:Swapnil & Maitreyee · Lagna Ceremony · Main wedding
+LOCATION:Birla Mandir\, Nashik Road\, Maharashtra\, India
+DESCRIPTION:12:38 p.m. (IST)\nTimeless Traditional Elegance\nWomen — Sil
+ k sarees\nMen — Jodhpuri suits
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SM//Nashik 2027//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:स्वप्निल आणि मैत्रेयी 
+ · विवाह सोहळा
+BEGIN:VEVENT
+UID:sm-2027-haldi@invitation.invalid
+DTSTAMP:20261229T165700Z
+SEQUENCE:2
+DTSTART:20270201T093000Z
+DTEND:20270201T103000Z
+SUMMARY:स्वप्निल आणि मैत्रेयी · ह
+ ळदीचा समारंभ
+LOCATION:बिर्ला मंदिर\, नाशिक रोड\, 
+ महाराष्ट्र\, भारत
+DESCRIPTION:दुपारी ३ वाजल्यापासून (I
+ ST)\nमारवाडी बांधणीचे रंग\nमहि
+ लांसाठी — मारवाडी पद्धतीने 
+ नेसलेली बांधणीची साडी\nपुरु
+ षांसाठी — कुर्ता\, धोतर आणि ब
+ ांधणीची ओढणी
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+BEGIN:VEVENT
+UID:sm-2027-sangeet@invitation.invalid
+DTSTAMP:20261229T165700Z
+SEQUENCE:2
+DTSTART:20270201T130000Z
+DTEND:20270201T140000Z
+SUMMARY:स्वप्निल आणि मैत्रेयी · स
+ ंगीतसंध्या
+LOCATION:बिर्ला मंदिर\, नाशिक रोड\, 
+ महाराष्ट्र\, भारत
+DESCRIPTION:सायंकाळी ६:३० वाजल्याप
+ ासून (IST)\nथाटात सजून या!\nमहिला
+ ंसाठी — लेहेंगा\nपुरुषांसाठ
+ ी — ब्लेझर किंवा टक्सिडो
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+BEGIN:VEVENT
+UID:sm-2027-vaidik@invitation.invalid
+DTSTAMP:20261229T165700Z
+SEQUENCE:3
+DTSTART:20270202T014500Z
+DTEND:20270202T024500Z
+SUMMARY:स्वप्निल आणि मैत्रेयी · व
+ ैदिक विवाह
+LOCATION:बिर्ला मंदिर\, नाशिक रोड\, 
+ महाराष्ट्र\, भारत
+DESCRIPTION:सकाळी ७ वाजून १५ मिनिटा
+ ंनी (IST)\nमराठमोळा राजेशाही था
+ ट\nमहिलांसाठी — पैठणी\nपुरुष
+ ांसाठी — रेशमी कुर्ता
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+BEGIN:VEVENT
+UID:sm-2027-lagna@invitation.invalid
+DTSTAMP:20261229T165700Z
+SEQUENCE:3
+DTSTART:20270202T070800Z
+DTEND:20270202T080800Z
+SUMMARY:स्वप्निल आणि मैत्रेयी · श
+ ुभविवाह · शुभमुहूर्त
+LOCATION:बिर्ला मंदिर\, नाशिक रोड\, 
+ महाराष्ट्र\, भारत
+DESCRIPTION:दुपारी १२ वाजून ३८ मिनि
+ टांनी (IST)\nपारंपरिक साज\nमहिल
+ ांसाठी — रेशमी साडी\nपुरुषा
+ ंसाठी — जोधपुरी सूट
+URL:https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Na
+ shik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India
+END:VEVENT
+END:VCALENDAR

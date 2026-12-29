@@ -399,7 +399,8 @@ h1:lang(mr) i{font-size:.44em;margin:0 0 .24em}
 .clock,.outfits>p{color:var(--accent)}
 .clock{font-size:clamp(17px,1.66vw,26px)}
 .mood{font:400 clamp(23px,2.1vw,34px)/1.21 var(--book);margin:29px 0;text-wrap:pretty}
-.mood:lang(mr){font:400 clamp(18px,1.7vw,23px)/1.62 Marathi}
+.mood:lang(mr){font:400 clamp(18px,1.7vw,23px)/1.62 Marathi;text-wrap:balance}
+.clock:lang(mr){text-wrap:balance}
 .outfits{padding-top:24px;border-top:1px solid #c18662ad}
 .outfits>p{display:flex;align-items:center;gap:12px;font-size:clamp(17px,1.52vw,25px)}
 .outfits svg{height:24px;width:33px}
@@ -458,6 +459,39 @@ dialog::backdrop{background:#1b060dea;backdrop-filter:blur(8px)}
 .dates small{display:block;font:16px/1.44 var(--sans)}
 .dates svg{width:20px;height:20px}
 #agenda .links{margin:18px 0 8px;gap:6px 12px}
+#calendar-picker{width:93vw;max-width:435px;padding:20px 25px 10px;color:var(--ink);background:#fff7e6;background-image:linear-gradient(#fff7e6d9,#fff7e6 32%),var(--brocade);background-size:100% 100%,530px;text-align:center}
+.underlay #calendar-picker{bottom:auto;top:50%;transform:translateY(-50%)}
+#calendar-picker h2{font-size:38px;margin:6px 0 3px}
+#calendar-picker h2:lang(mr){font-size:29px}
+.cal-date{color:#8e4928;font-size:15px;margin-bottom:16px}
+.cal-option,.cal-row{display:flex;align-items:center;text-align:left;min-height:48px}
+.cal-option{border-radius:8px;padding:10px 14px;border:1px solid #c69460;margin-top:8px;background:#fffcf5;font-size:18px;line-height:1.28}
+.cal-option:first-of-type{background:#591429;color:#fff4d8;border-color:#591429}
+#calendar-picker:not(.apple-mobile) .cal-ios,.apple-mobile .cal-standard,.apple-mobile #cal-download{display:none}
+.apple-mobile #cal-subscribe{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:14px;color:#7e3a23;text-decoration:underline;text-underline-offset:3px;line-height:1.55;padding:5px 0}
+.apple-mobile .cal-option.google-event{margin-top:0}
+.apple-mobile .cal-note{margin-bottom:10px}
+.cal-option>svg:first-child{width:24px;height:24px;margin-right:13px}
+.cal-option>span,.cal-row>span{flex:1}
+.cal-option>svg:last-child,.cal-row svg{width:18px;height:18px;margin-left:6px;transform:rotate(-40deg)}
+.cal-individual{margin:18px 0 5px;color:#8e4928;text-align:left;font-size:15px}
+.cal-row{border-bottom:1px solid #d5af8185;padding:7px 0;font:22px/1.1 var(--book)}
+.cal-row:lang(mr){font:18px/1.4 Marathi}
+#calendar-picker small{display:block;font:14px/1.44 var(--sans);margin-top:2px}
+.cal-row small,.cal-note{color:#75513f}
+.cal-note{font-size:14px;line-height:1.45;margin:13px 0 0}
+#cal-download{display:inline-flex;align-items:center;min-height:44px;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.cal-option:hover{box-shadow:0 2px 9px #56141530}
+.cal-row:hover,#cal-download:hover{color:#933713}
+@media(max-width:370px),(max-height:730px){
+ #calendar-picker{padding:14px 16px 6px}
+ #calendar-picker .rule{height:22px}
+ #calendar-picker h2{font-size:31px;margin-top:10px}
+ #calendar-picker h2:lang(mr){font-size:24px}
+ .cal-date{margin-bottom:10px}.cal-option{padding:8px;font-size:16px}.cal-option>svg:first-child{margin-right:8px}
+ .cal-individual,.cal-note{margin-top:10px}.cal-row{padding:5px 0;font-size:20px}
+ #calendar-picker small{font-size:13px}
+}
 .shortcuts{display:flex;justify-content:center;text-align:center;flex-wrap:wrap;font-size:15px}
 .shortcuts a{padding:6px 0;margin:3px 8px}
 @media(max-width:540px){
@@ -1017,7 +1051,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
  <div class="rule"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg></div>
  <div class="eyebrow"><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span></div>
  <h2><span class="en">The celebrations</span><span class="mr" lang="mr">विवाह सोहळा</span></h2>
- <div class="links"><a class="calendar" download="Swapnil-Maitreyee.ics" href="#"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a> <a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div>
+ <div class="links"><a class="calendar" aria-haspopup="dialog" aria-controls="calendar-picker" href="Swapnil-Maitreyee-en.ics"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a> <a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div>
  </div>
  
 <article class="function fn0" id="haldi" aria-labelledby="name0">
@@ -1030,11 +1064,11 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
  <div class="description">
  <div class="eyebrow"><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></div>
  <h3 id="name0"><span class="en">Haldi Ceremony</span><span class="mr" lang="mr">हळदीचा समारंभ</span></h3>
- <p class="clock"><time datetime="2027-02-01T15:00:00+05:30"><span class="en">3:00 p.m. onwards</span><span class="mr" lang="mr">दुपारी ३:०० वाजल्यापासून</span></time></p>
- <p class="mood"><span class="en">A little turmeric, a lot of laughter.</span><span class="mr" lang="mr">थोडी हळद, भरपूर हशा.</span></p>
- <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Marwadi Bandhani</span><span class="mr" lang="mr">मारवाडी बांधणी</span></p>
- <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Bandhani sarees in Marwadi style</span><span class="mr" lang="mr">मारवाडी पद्धतीने नेसलेली बांधणीची साडी</span></dd>
- <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Kurta-dhoti with a Bandhani odhani</span><span class="mr" lang="mr">कुर्ता, धोतर आणि बांधणीची ओढणी</span></dd></dl></div>
+ <p class="clock"><time datetime="2027-02-01T15:00:00+05:30"><span class="en">3:00 p.m. onwards</span><span class="mr" lang="mr">दुपारी ३ वाजल्यापासून</span></time></p>
+ <p class="mood"><span class="en">A little turmeric, a lot of laughter.</span><span class="mr" lang="mr">वधूवरांना हळद लावून आशीर्वाद देण्यासाठी आपण आवर्जून यावे.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Marwadi Bandhani</span><span class="mr" lang="mr">मारवाडी बांधणीचे रंग</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिलांसाठी</span></dt><dd><span class="en">Bandhani sarees in Marwadi style</span><span class="mr" lang="mr">मारवाडी पद्धतीने नेसलेली बांधणीची साडी</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुषांसाठी</span></dt><dd><span class="en">Kurta-dhoti with a Bandhani odhani</span><span class="mr" lang="mr">कुर्ता, धोतर आणि बांधणीची ओढणी</span></dd></dl></div>
  </div></div>
 </article>
 <article class="function fn1" id="sangeet" aria-labelledby="name1">
@@ -1046,12 +1080,12 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
  </div>
  <div class="description">
  <div class="eyebrow"><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></div>
- <h3 id="name1"><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीत संध्या</span></h3>
+ <h3 id="name1"><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीतसंध्या</span></h3>
  <p class="clock"><time datetime="2027-02-01T18:30:00+05:30"><span class="en">6:30 p.m. onwards</span><span class="mr" lang="mr">सायंकाळी ६:३० वाजल्यापासून</span></time></p>
- <p class="mood"><span class="en">Save us a dance under the lights.</span><span class="mr" lang="mr">दिव्यांच्या लखलखाटात एक ठेका आमच्यासोबत धरा.</span></p>
- <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Glamour & Grandeur</span><span class="mr" lang="mr">झगमगाट आणि थाटमाट</span></p>
- <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Lehengas</span><span class="mr" lang="mr">लेहेंगा</span></dd>
- <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Blazers or tuxedos</span><span class="mr" lang="mr">ब्लेझर किंवा टक्सिडो</span></dd></dl></div>
+ <p class="mood"><span class="en">Save us a dance under the lights.</span><span class="mr" lang="mr">नृत्य आणि संगीताच्या या मैफलीत आपणही सहकुटुंब सहभागी व्हावे.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Glamour & Grandeur</span><span class="mr" lang="mr">थाटात सजून या!</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिलांसाठी</span></dt><dd><span class="en">Lehengas</span><span class="mr" lang="mr">लेहेंगा</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुषांसाठी</span></dt><dd><span class="en">Blazers or tuxedos</span><span class="mr" lang="mr">ब्लेझर किंवा टक्सिडो</span></dd></dl></div>
  </div></div>
 </article>
 <article class="function fn2" id="vaidik" aria-labelledby="name2">
@@ -1064,11 +1098,11 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
  <div class="description">
  <div class="eyebrow"><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></div>
  <h3 id="name2"><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span></h3>
- <p class="clock"><time datetime="2027-02-02T07:15:00+05:30"><span class="en">7:15 a.m. · Early morning</span><span class="mr" lang="mr">सकाळी ७:१५ वाजता</span></time></p>
- <p class="mood"><span class="en">Join us at first light for the Vedic rites.</span><span class="mr" lang="mr">पहाटेच्या प्रसन्न वेळी वैदिक विधींसाठी अवश्य या.</span></p>
- <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Traditional Maharashtrian Royalty</span><span class="mr" lang="mr">पारंपरिक मराठमोळा राजेशाही थाट</span></p>
- <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Paithani sarees</span><span class="mr" lang="mr">पैठणी साडी</span></dd>
- <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Silk kurtas</span><span class="mr" lang="mr">रेशमी कुर्ता</span></dd></dl></div>
+ <p class="clock"><time datetime="2027-02-02T07:15:00+05:30"><span class="en">7:15 a.m. · Early morning</span><span class="mr" lang="mr">सकाळी ७ वाजून १५ मिनिटांनी</span></time></p>
+ <p class="mood"><span class="en">Join us at first light for the Vedic rites.</span><span class="mr" lang="mr">सकाळच्या प्रसन्न वेळी वेदमंत्रांच्या घोषात विवाहविधी संपन्न होतील.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Traditional Maharashtrian Royalty</span><span class="mr" lang="mr">मराठमोळा राजेशाही थाट</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिलांसाठी</span></dt><dd><span class="en">Paithani sarees</span><span class="mr" lang="mr">पैठणी</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुषांसाठी</span></dt><dd><span class="en">Silk kurtas</span><span class="mr" lang="mr">रेशमी कुर्ता</span></dd></dl></div>
  </div></div>
 </article>
 <article class="function fn3" id="lagna" aria-labelledby="name3">
@@ -1081,11 +1115,11 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
  <div class="description">
  <div class="eyebrow"><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></div>
  <h3 id="name3"><span class="en">Lagna Ceremony</span><span class="mr" lang="mr">शुभविवाह</span></h3>
- <p class="clock"><time datetime="2027-02-02T12:38:00+05:30"><span class="en">12:38 p.m.</span><span class="mr" lang="mr">दुपारी १२:३८ वाजता</span></time> · <span class="en">Main wedding</span><span class="mr" lang="mr">लग्नाचा मुहूर्त</span></p>
- <p class="mood"><span class="en">When the akshata fall, we’ll be looking for you.</span><span class="mr" lang="mr">अक्षता पडतील तेव्हा नजरेसमोर तुम्ही असावेत.</span></p>
- <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Timeless Traditional Elegance</span><span class="mr" lang="mr">पारंपरिक साजशृंगार</span></p>
- <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिला</span></dt><dd><span class="en">Silk sarees</span><span class="mr" lang="mr">रेशमी साडी</span></dd>
- <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुष</span></dt><dd><span class="en">Jodhpuri suits</span><span class="mr" lang="mr">जोधपुरी सूट</span></dd></dl></div>
+ <p class="clock"><time datetime="2027-02-02T12:38:00+05:30"><span class="en">12:38 p.m. · Main wedding</span><span class="mr" lang="mr">शुभमुहूर्त • दुपारी १२ वाजून ३८ मिनिटांनी</span></time></p>
+ <p class="mood"><span class="en">When the akshata fall, we’ll be looking for you.</span><span class="mr" lang="mr">आपण सहकुटुंब उपस्थित राहून वधूवरांवर मंगलाक्षतांचा वर्षाव करावा, ही नम्र विनंती.</span></p>
+ <div class="outfits"><p><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Timeless Traditional Elegance</span><span class="mr" lang="mr">पारंपरिक साज</span></p>
+ <dl><dt><span class="en">Women</span><span class="mr" lang="mr">महिलांसाठी</span></dt><dd><span class="en">Silk sarees</span><span class="mr" lang="mr">रेशमी साडी</span></dd>
+ <dt><span class="en">Men</span><span class="mr" lang="mr">पुरुषांसाठी</span></dt><dd><span class="en">Jodhpuri suits</span><span class="mr" lang="mr">जोधपुरी सूट</span></dd></dl></div>
  </div></div>
 </article>
 </section>
@@ -1203,7 +1237,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
   </div>
   <div class="location">
    <p><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span><br><span class="en">1–2 February 2027</span><span class="mr" lang="mr">१–२ फेब्रुवारी २०२७</span></p>
-   <div class="links"><a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a> <a class="calendar" download="Swapnil-Maitreyee.ics" href="#"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a></div>
+   <div class="links"><a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a> <a class="calendar" aria-haspopup="dialog" aria-controls="calendar-picker" href="Swapnil-Maitreyee-en.ics"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a></div>
   </div>
   <div class="blessing">
    <button class="gold shower" type="button"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg> <span class="en">Shower us with petals</span><span class="mr" lang="mr">फुलांची उधळण करा</span></button>
@@ -1219,10 +1253,35 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
  <path class="quiet" d="m16 10 5 5m0-5-5 5"/></svg>
  <span class="sr"><span class="en">Background music</span><span class="mr" lang="mr">पार्श्वसंगीत</span></span></button>
  <p class="eyebrow"><span class="en">Birla Mandir, Nashik Road</span><span class="mr" lang="mr">बिर्ला मंदिर, नाशिक रोड</span></p><h2 id="agenda-title"><span class="en">The celebrations</span><span class="mr" lang="mr">विवाह सोहळा</span></h2>
- <div class="dates"><div><p><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></p><a href="#haldi"><span><span class="en">Haldi Ceremony</span><span class="mr" lang="mr">हळदीचा समारंभ</span><small><span class="en">3:00 p.m. onwards</span><span class="mr" lang="mr">दुपारी ३:०० वाजल्यापासून</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a><a href="#sangeet"><span><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीत संध्या</span><small><span class="en">6:30 p.m. onwards</span><span class="mr" lang="mr">सायंकाळी ६:३० वाजल्यापासून</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div><div><p><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></p><a href="#vaidik"><span><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span><small><span class="en">7:15 a.m. · Early morning</span><span class="mr" lang="mr">सकाळी ७:१५ वाजता</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a><a href="#lagna"><span><span class="en">Lagna Ceremony</span><span class="mr" lang="mr">शुभविवाह</span><small><span class="en">12:38 p.m.</span><span class="mr" lang="mr">दुपारी १२:३८ वाजता</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div></div>
- <div class="links"><a class="calendar" download="Swapnil-Maitreyee.ics" href="#"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a> <a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div>
+ <div class="dates"><div><p><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span></p><a href="#haldi"><span><span class="en">Haldi Ceremony</span><span class="mr" lang="mr">हळदीचा समारंभ</span><small><span class="en">3:00 p.m. onwards</span><span class="mr" lang="mr">दुपारी ३ वाजल्यापासून</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a><a href="#sangeet"><span><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीतसंध्या</span><small><span class="en">6:30 p.m. onwards</span><span class="mr" lang="mr">सायंकाळी ६:३० वाजल्यापासून</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div><div><p><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span></p><a href="#vaidik"><span><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span><small><span class="en">7:15 a.m. · Early morning</span><span class="mr" lang="mr">सकाळी ७ वाजून १५ मिनिटांनी</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a><a href="#lagna"><span><span class="en">Lagna Ceremony</span><span class="mr" lang="mr">शुभविवाह</span><small><span class="en">12:38 p.m.</span><span class="mr" lang="mr">दुपारी १२ वाजून ३८ मिनिटांनी</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div></div>
+ <div class="links"><a class="calendar" aria-haspopup="dialog" aria-controls="calendar-picker" href="Swapnil-Maitreyee-en.ics"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg></a> <a class="map" href="https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India" rel="noreferrer" target="_blank"><span class="en">Get directions</span><span class="mr" lang="mr">मार्ग पहा</span> <svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg></a></div>
  <div class="shortcuts"><a href="#home"><span class="en">Doors</span><span class="mr" lang="mr">प्रवेश</span></a><a href="#letter"><span class="en">Invitation</span><span class="mr" lang="mr">पत्रिका</span></a><a href="#memories"><span class="en">Photos</span><span class="mr" lang="mr">फोटो</span></a><a href="#rsvp" class="reply-link"><svg aria-hidden="true" focusable="false"><use xlink:href="#mailIcon"/></svg> <span class="en">RSVP</span><span class="mr" lang="mr">उत्तर द्या</span></a><a href="#families"><span class="en">Families</span><span class="mr" lang="mr">कुटुंबीय</span></a><a href="#venue"><span class="en">Venue</span><span class="mr" lang="mr">स्थळ</span></a></div>
  <button class="watch">▶ <span class="en">Play story</span><span class="mr" lang="mr">कथा पहा</span></button>
+</dialog>
+<dialog id="calendar-picker" aria-labelledby="calendar-title"><button class="close" type="button">×<span class="sr"><span class="en">Close</span><span class="mr" lang="mr">बंद करा</span></span></button>
+ <div class="rule" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use xlink:href="#lotus"/></svg></div>
+ <h2 id="calendar-title"><span class="en">Add to calendar</span><span class="mr" lang="mr">कॅलेंडरमध्ये जोडा</span></h2>
+ <p class="cal-date"><span class="en">1–2 February 2027</span><span class="mr" lang="mr">१–२ फेब्रुवारी २०२७</span> · <span class="en">Nashik</span><span class="mr" lang="mr">नाशिक</span></p>
+ <a class="cal-option google-event" target="_blank" rel="noopener noreferrer">
+  <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg><span>Google Calendar<small><span class="en">Both days in one entry</span><span class="mr" lang="mr">दोन्ही दिवसांची एकत्र नोंद</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg>
+ </a>
+ <a class="cal-option" id="cal-file">
+  <svg aria-hidden="true" focusable="false"><use xlink:href="#calendarIcon"/></svg><span class="cal-standard">Apple Calendar &amp; Outlook<small><span class="en">All four events in one .ics file</span><span class="mr" lang="mr">चारही कार्यक्रम एकाच .ics फाइलमध्ये</span></small></span>
+  <span class="cal-ios">Apple Calendar<small><span class="en">Open in Safari and tap “Add All”</span><span class="mr" lang="mr">Safari मध्ये उघडून “Add All” निवडा</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg>
+ </a>
+ <a id="cal-subscribe" class="cal-ios"><span class="en">Or subscribe to all four events (read-only)</span><span class="mr" lang="mr">किंवा “Subscribe” निवडा (फक्त पाहण्यासाठी)</span></a>
+ <p class="cal-individual"><span class="en">Or add one event to Google Calendar</span><span class="mr" lang="mr">किंवा Google Calendar मध्ये एक कार्यक्रम जोडा</span></p>
+ <a class="cal-row google-event" target="_blank" rel="noopener noreferrer">
+  <span><span class="en">Haldi Ceremony</span><span class="mr" lang="mr">हळदीचा समारंभ</span><small><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span> · <span class="en">3:00 p.m.</span><span class="mr" lang="mr">दुपारी ३:००</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg>
+ </a><a class="cal-row google-event" target="_blank" rel="noopener noreferrer">
+  <span><span class="en">Grand Sangeet Night</span><span class="mr" lang="mr">संगीतसंध्या</span><small><span class="en">Monday, 1 February 2027</span><span class="mr" lang="mr">सोमवार, १ फेब्रुवारी २०२७</span> · <span class="en">6:30 p.m.</span><span class="mr" lang="mr">सायं. ६:३०</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg>
+ </a><a class="cal-row google-event" target="_blank" rel="noopener noreferrer">
+  <span><span class="en">Vaidik Vivah</span><span class="mr" lang="mr">वैदिक विवाह</span><small><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span> · <span class="en">7:15 a.m.</span><span class="mr" lang="mr">सकाळी ७:१५</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg>
+ </a><a class="cal-row google-event" target="_blank" rel="noopener noreferrer">
+  <span><span class="en">Lagna Ceremony</span><span class="mr" lang="mr">शुभविवाह</span><small><span class="en">Tuesday, 2 February 2027</span><span class="mr" lang="mr">मंगळवार, २ फेब्रुवारी २०२७</span> · <span class="en">12:38 p.m.</span><span class="mr" lang="mr">दुपारी १२:३८</span></small></span><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg>
+ </a>
+ <p class="cal-note"><span class="en">Times in IST. Each ceremony reserves one hour in your calendar.</span><span class="mr" lang="mr">भारतीय प्रमाणवेळेनुसार प्रत्येक कार्यक्रमासाठी कॅलेंडरमध्ये एक तास राखीव ठेवला आहे.</span></p>
+ <a id="cal-download" download><span class="en">Download calendar file (.ics)</span><span class="mr" lang="mr">कॅलेंडर फाइल डाउनलोड करा (.ics)</span></a>
 </dialog>
 <dialog id="lightbox" aria-labelledby="caption"><button class="close" type="button">×<span class="sr"><span class="en">Close</span><span class="mr" lang="mr">बंद करा</span></span></button><button type="button" class="sound" aria-pressed="false">
  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/>
@@ -1234,7 +1293,7 @@ button.send-reply svg{display:inline-block;vertical-align:middle}
 <button class="turn prev"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Previous</span><span class="mr" lang="mr">मागे</span></span></button>
 <button class="turn next"><svg aria-hidden="true" focusable="false"><use xlink:href="#arrow"/></svg><span class="sr"><span class="en">Next</span><span class="mr" lang="mr">पुढे</span></span></button></div></div>
 </dialog>
-<script>(function(){const data={"artwork":{"river":"media/river.webp?v=c8c0f373ce7c","relief":"media/relief.webp?v=9350d815790d","memory4":"media/memory4.webp?v=85537ccfe37f","memory0":"media/memory0.webp?v=66072511fe4b","memory5":"media/memory5.webp?v=8ffd31ffd2fb","memory1":"media/memory1.webp?v=208bbe9db6d8","memory7":"media/memory7.webp?v=be7e18db2d7b","panel0":"media/panel0.webp?v=403c7b0c26d9","panel1":"media/panel1.webp?v=f93315c71d9f","panel2":"media/panel2.webp?v=4cc3115a1ae7","panel3":"media/panel3.webp?v=608053ad649e","walk":"media/walk.webp?v=e1b21a6d5b4a","garden":"media/garden.webp?v=0ecae8bb29b5","courtyard":"media/courtyard.webp?v=8bb16f79f50b","monochrome":"media/monochrome.webp?v=851c122d1c78"},"photos":[["walk","Walking together in silver and ivory","रुपेरी लेहंग्यात मैत्रेयी आणि शुभ्र शेरवानीत स्वप्निल"],["memory4","Holding hands in the garden","बागेत हातात हात धरून"],["courtyard","Maitreyee in the courtyard with Swapnil looking on","अंगणातल्या मैत्रेयीकडे पाहताना स्वप्निल"],["memory7","Sharing a laugh under the garden arches","बागेतील कमानींपाशी मनमोकळं हसताना"],["monochrome","A close-up of our smiles in black and white","कृष्णधवल छायाचित्रात आमचं हसू"],["garden","Holding hands beside a garden urn","बागेतल्या मोठ्या रांजणाजवळ हातात हात धरून"],["memory0","A shared smile","एकमेकांकडे पाहून हसताना"],["memory5","A kiss on the forehead","कपाळावरचं चुंबन"],["memory1","Together by the brick arch","कमानीजवळ दोघं"]],"programme":[{"day":0,"start":"15:00","id":"haldi","name":["Haldi Ceremony","हळदीचा समारंभ"],"time":["3:00 p.m. onwards","दुपारी ३:०० वाजल्यापासून"],"style":["Marwadi Bandhani","मारवाडी बांधणी"],"women":["Bandhani sarees in Marwadi style","मारवाडी पद्धतीने नेसलेली बांधणीची साडी"],"men":["Kurta-dhoti with a Bandhani odhani","कुर्ता, धोतर आणि बांधणीची ओढणी"]},{"day":0,"start":"18:30","id":"sangeet","name":["Grand Sangeet Night","संगीत संध्या"],"time":["6:30 p.m. onwards","सायंकाळी ६:३० वाजल्यापासून"],"style":["Glamour & Grandeur","झगमगाट आणि थाटमाट"],"women":["Lehengas","लेहेंगा"],"men":["Blazers or tuxedos","ब्लेझर किंवा टक्सिडो"]},{"day":1,"start":"07:15","id":"vaidik","sequence":1,"name":["Vaidik Vivah","वैदिक विवाह"],"time":["7:15 a.m. · Early morning","सकाळी ७:१५ वाजता"],"style":["Traditional Maharashtrian Royalty","पारंपरिक मराठमोळा राजेशाही थाट"],"women":["Paithani sarees","पैठणी साडी"],"men":["Silk kurtas","रेशमी कुर्ता"]},{"day":1,"start":"12:38","id":"lagna","sequence":1,"name":["Lagna Ceremony","शुभविवाह"],"time":["12:38 p.m.","दुपारी १२:३८ वाजता"],"main":["Main wedding","लग्नाचा मुहूर्त"],"style":["Timeless Traditional Elegance","पारंपरिक साजशृंगार"],"women":["Silk sarees","रेशमी साडी"],"men":["Jodhpuri suits","जोधपुरी सूट"]}],"details":{"date":["1–2 February 2027","१–२ फेब्रुवारी २०२७"],"venue":["Birla Mandir, Nashik Road","बिर्ला मंदिर, नाशिक रोड"],"mapLabel":["Find Birla Mandir on Maps","नकाशावर बिर्ला मंदिर शोधा"],"mapUrl":"https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India"},"calendar":["data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1NNLy9OYXNoaWsgMjAyNy8vRU4NCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1oYWxkaUBpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KRFRTVEFSVDoyMDI3MDIwMVQwOTMwMDBaDQpTVU1NQVJZOlN3YXBuaWwgJiBNYWl0cmV5ZWUgwrcgSGFsZGkgQ2VyZW1vbnkNCkxPQ0FUSU9OOkJpcmxhIE1hbmRpclwsIE5hc2hpayBSb2FkXCwgTWFoYXJhc2h0cmFcLCBJbmRpYQ0KREVTQ1JJUFRJT046MzowMCBwLm0uIG9ud2FyZHNcbk1hcndhZGkgQmFuZGhhbmlcbldvbWVuIOKAlCBCYW5kaGFuaSBzYXJlZXMNCiAgaW4gTWFyd2FkaSBzdHlsZVxuTWVuIOKAlCBLdXJ0YS1kaG90aSB3aXRoIGEgQmFuZGhhbmkgb2RoYW5pDQpVUkw6aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9QmlybGElMjBNYW5kaXIlMkMlMjBOYQ0KIHNoaWslMjBSb2FkJTJDJTIwTmFzaGlrJTJDJTIwTWFoYXJhc2h0cmElMkMlMjBJbmRpYQ0KRU5EOlZFVkVOVA0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1zYW5nZWV0QGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpEVFNUQVJUOjIwMjcwMjAxVDEzMDAwMFoNClNVTU1BUlk6U3dhcG5pbCAmIE1haXRyZXllZSDCtyBHcmFuZCBTYW5nZWV0IE5pZ2h0DQpMT0NBVElPTjpCaXJsYSBNYW5kaXJcLCBOYXNoaWsgUm9hZFwsIE1haGFyYXNodHJhXCwgSW5kaWENCkRFU0NSSVBUSU9OOjY6MzAgcC5tLiBvbndhcmRzXG5HbGFtb3VyICYgR3JhbmRldXJcbldvbWVuIOKAlCBMZWhlbmdhc1xuTWVuDQogIOKAlCBCbGF6ZXJzIG9yIHR1eGVkb3MNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXZhaWRpa0BpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KU0VRVUVOQ0U6MQ0KRFRTVEFSVDoyMDI3MDIwMlQwMTQ1MDBaDQpTVU1NQVJZOlN3YXBuaWwgJiBNYWl0cmV5ZWUgwrcgVmFpZGlrIFZpdmFoDQpMT0NBVElPTjpCaXJsYSBNYW5kaXJcLCBOYXNoaWsgUm9hZFwsIE1haGFyYXNodHJhXCwgSW5kaWENCkRFU0NSSVBUSU9OOjc6MTUgYS5tLiDCtyBFYXJseSBtb3JuaW5nXG5UcmFkaXRpb25hbCBNYWhhcmFzaHRyaWFuIFJveWFsdHlcDQogbldvbWVuIOKAlCBQYWl0aGFuaSBzYXJlZXNcbk1lbiDigJQgU2lsayBrdXJ0YXMNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LWxhZ25hQGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMjAyVDA3MDgwMFoNClNVTU1BUlk6U3dhcG5pbCAmIE1haXRyZXllZSDCtyBMYWduYSBDZXJlbW9ueSDCtyBNYWluIHdlZGRpbmcNCkxPQ0FUSU9OOkJpcmxhIE1hbmRpclwsIE5hc2hpayBSb2FkXCwgTWFoYXJhc2h0cmFcLCBJbmRpYQ0KREVTQ1JJUFRJT046MTI6MzggcC5tLlxuVGltZWxlc3MgVHJhZGl0aW9uYWwgRWxlZ2FuY2VcbldvbWVuIOKAlCBTaWxrIHNhcmUNCiBlc1xuTWVuIOKAlCBKb2RocHVyaSBzdWl0cw0KVVJMOmh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy9zZWFyY2gvP2FwaT0xJnF1ZXJ5PUJpcmxhJTIwTWFuZGlyJTJDJTIwTmENCiBzaGlrJTIwUm9hZCUyQyUyME5hc2hpayUyQyUyME1haGFyYXNodHJhJTJDJTIwSW5kaWENCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVINCg==","data:text/calendar;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1NNLy9OYXNoaWsgMjAyNy8vRU4NCkNBTFNDQUxFOkdSRUdPUklBTg0KQkVHSU46VkVWRU5UDQpVSUQ6c20tMjAyNy1oYWxkaUBpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KRFRTVEFSVDoyMDI3MDIwMVQwOTMwMDBaDQpTVU1NQVJZOuCkuOCljeCkteCkquCljeCkqOCkv+CksiDgpIbgpKPgpL8g4KSu4KWI4KSk4KWN4KSw4KWH4KSv4KWAIMK3IOCkuQ0KIOCks+CkpuClgOCkmuCkviDgpLjgpK7gpL7gpLDgpILgpK0NCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpKbgpYHgpKrgpL7gpLDgpYAg4KWpOuClpuClpiDgpLXgpL7gpJzgpLLgpY3gpK/gpL7gpKrgpL7gpLgNCiDgpYLgpKhcbuCkruCkvuCksOCkteCkvuCkoeClgCDgpKzgpL7gpILgpKfgpKPgpYBcbuCkruCkueCkv+CksuCkviDigJQg4KSuDQog4KS+4KSw4KS14KS+4KSh4KWAIOCkquCkpuCljeCkp+CkpOClgOCkqOClhyDgpKjgpYfgpLjgpLLgpYfgpLLgpYAg4KSs4KS+DQog4KSC4KSn4KSj4KWA4KSa4KWAIOCkuOCkvuCkoeClgFxu4KSq4KWB4KSw4KWB4KS3IOKAlCDgpJXgpYHgpLDgpY3gpKTgpL5cLA0KICDgpKfgpYvgpKTgpLAg4KSG4KSj4KS/IOCkrOCkvuCkguCkp+Cko+ClgOCkmuClgCDgpJPgpKLgpKPgpYANClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXNhbmdlZXRAaW52aXRhdGlvbi5pbnZhbGlkDQpEVFNUQU1QOjIwMjYxMjIzVDIwMDAwMFoNCkRUU1RBUlQ6MjAyNzAyMDFUMTMwMDAwWg0KU1VNTUFSWTrgpLjgpY3gpLXgpKrgpY3gpKjgpL/gpLIg4KSG4KSj4KS/IOCkruCliOCkpOCljeCksOClh+Ckr+ClgCDCtyDgpLgNCiDgpILgpJfgpYDgpKQg4KS44KSC4KSn4KWN4KSv4KS+DQpMT0NBVElPTjrgpKzgpL/gpLDgpY3gpLLgpL4g4KSu4KSC4KSm4KS/4KSwXCwg4KSo4KS+4KS24KS/4KSVIOCksOCli+CkoVwsIA0KIOCkruCkueCkvuCksOCkvuCkt+CljeCkn+CljeCksFwsIOCkreCkvuCksOCkpA0KREVTQ1JJUFRJT0464KS44KS+4KSv4KSC4KSV4KS+4KSz4KWAIOClrDrgpangpaYg4KS14KS+4KSc4KSy4KWN4KSv4KS+4KSqDQog4KS+4KS44KWC4KSoXG7gpJ3gpJfgpK7gpJfgpL7gpJ8g4KSG4KSj4KS/IOCkpeCkvuCkn+CkruCkvuCkn1xu4KSu4KS54KS/DQog4KSy4KS+IOKAlCDgpLLgpYfgpLngpYfgpILgpJfgpL5cbuCkquClgeCksOClgeCktyDigJQg4KSs4KWN4KSy4KWH4KSd4KSwIA0KIOCkleCkv+CkguCkteCkviDgpJ/gpJXgpY3gpLjgpL/gpKHgpYsNClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LXZhaWRpa0BpbnZpdGF0aW9uLmludmFsaWQNCkRUU1RBTVA6MjAyNjEyMjNUMjAwMDAwWg0KU0VRVUVOQ0U6MQ0KRFRTVEFSVDoyMDI3MDIwMlQwMTQ1MDBaDQpTVU1NQVJZOuCkuOCljeCkteCkquCljeCkqOCkv+CksiDgpIbgpKPgpL8g4KSu4KWI4KSk4KWN4KSw4KWH4KSv4KWAIMK3IOCktQ0KIOCliOCkpuCkv+CklSDgpLXgpL/gpLXgpL7gpLkNCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpLjgpJXgpL7gpLPgpYAg4KWtOuClp+ClqyDgpLXgpL7gpJzgpKTgpL5cbuCkquCkvuCksOCkguCkquCksA0KIOCkv+CklSDgpK7gpLDgpL7gpKDgpK7gpYvgpLPgpL4g4KSw4KS+4KSc4KWH4KS24KS+4KS54KWAIOCkpeCkvuCkn1xu4KSuDQog4KS54KS/4KSy4KS+IOKAlCDgpKrgpYjgpKDgpKPgpYAg4KS44KS+4KSh4KWAXG7gpKrgpYHgpLDgpYHgpLcg4oCUIOCksOClhw0KIOCktuCkruClgCDgpJXgpYHgpLDgpY3gpKTgpL4NClVSTDpodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CaXJsYSUyME1hbmRpciUyQyUyME5hDQogc2hpayUyMFJvYWQlMkMlMjBOYXNoaWslMkMlMjBNYWhhcmFzaHRyYSUyQyUyMEluZGlhDQpFTkQ6VkVWRU5UDQpCRUdJTjpWRVZFTlQNClVJRDpzbS0yMDI3LWxhZ25hQGludml0YXRpb24uaW52YWxpZA0KRFRTVEFNUDoyMDI2MTIyM1QyMDAwMDBaDQpTRVFVRU5DRToxDQpEVFNUQVJUOjIwMjcwMjAyVDA3MDgwMFoNClNVTU1BUlk64KS44KWN4KS14KSq4KWN4KSo4KS/4KSyIOCkhuCko+CkvyDgpK7gpYjgpKTgpY3gpLDgpYfgpK/gpYAgwrcg4KS2DQog4KWB4KSt4KS14KS/4KS14KS+4KS5IMK3IOCksuCkl+CljeCkqOCkvuCkmuCkviDgpK7gpYHgpLngpYLgpLDgpY3gpKQNCkxPQ0FUSU9OOuCkrOCkv+CksOCljeCksuCkviDgpK7gpILgpKbgpL/gpLBcLCDgpKjgpL7gpLbgpL/gpJUg4KSw4KWL4KShXCwgDQog4KSu4KS54KS+4KSw4KS+4KS34KWN4KSf4KWN4KSwXCwg4KSt4KS+4KSw4KSkDQpERVNDUklQVElPTjrgpKbgpYHgpKrgpL7gpLDgpYAg4KWn4KWoOuClqeClriDgpLXgpL7gpJzgpKTgpL5cbuCkquCkvuCksOCkgg0KIOCkquCksOCkv+CklSDgpLjgpL7gpJzgpLbgpYPgpILgpJfgpL7gpLBcbuCkruCkueCkv+CksuCkviDigJQg4KSw4KWH4KS2DQog4KSu4KWAIOCkuOCkvuCkoeClgFxu4KSq4KWB4KSw4KWB4KS3IOKAlCDgpJzgpYvgpKfgpKrgpYHgpLDgpYAg4KS44KWC4KSfDQpVUkw6aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9QmlybGElMjBNYW5kaXIlMkMlMjBOYQ0KIHNoaWslMjBSb2FkJTJDJTIwTmFzaGlrJTJDJTIwTWFoYXJhc2h0cmElMkMlMjBJbmRpYQ0KRU5EOlZFVkVOVA0KRU5EOlZDQUxFTkRBUg0K"]};
+<script>(function(){const data={"artwork":{"river":"media/river.webp?v=c8c0f373ce7c","relief":"media/relief.webp?v=9350d815790d","memory4":"media/memory4.webp?v=85537ccfe37f","memory0":"media/memory0.webp?v=66072511fe4b","memory5":"media/memory5.webp?v=8ffd31ffd2fb","memory1":"media/memory1.webp?v=208bbe9db6d8","memory7":"media/memory7.webp?v=be7e18db2d7b","panel0":"media/panel0.webp?v=403c7b0c26d9","panel1":"media/panel1.webp?v=f93315c71d9f","panel2":"media/panel2.webp?v=4cc3115a1ae7","panel3":"media/panel3.webp?v=608053ad649e","walk":"media/walk.webp?v=e1b21a6d5b4a","garden":"media/garden.webp?v=0ecae8bb29b5","courtyard":"media/courtyard.webp?v=8bb16f79f50b","monochrome":"media/monochrome.webp?v=851c122d1c78"},"photos":[["walk","Walking together in silver and ivory","रुपेरी लेहंग्यात मैत्रेयी आणि शुभ्र शेरवानीत स्वप्निल"],["memory4","Holding hands in the garden","बागेत हातात हात धरून"],["courtyard","Maitreyee in the courtyard with Swapnil looking on","अंगणातल्या मैत्रेयीकडे पाहताना स्वप्निल"],["memory7","Sharing a laugh under the garden arches","बागेतील कमानींपाशी मनमोकळं हसताना"],["monochrome","A close-up of our smiles in black and white","कृष्णधवल छायाचित्रात आमचं हसू"],["garden","Holding hands beside a garden urn","बागेतल्या मोठ्या रांजणाजवळ हातात हात धरून"],["memory0","A shared smile","एकमेकांकडे पाहून हसताना"],["memory5","A kiss on the forehead","कपाळावरचं चुंबन"],["memory1","Together by the brick arch","कमानीजवळ दोघं"]],"programme":[{"day":0,"start":"15:00","id":"haldi","name":["Haldi Ceremony","हळदीचा समारंभ"],"time":["3:00 p.m. onwards","दुपारी ३ वाजल्यापासून"],"style":["Marwadi Bandhani","मारवाडी बांधणीचे रंग"],"women":["Bandhani sarees in Marwadi style","मारवाडी पद्धतीने नेसलेली बांधणीची साडी"],"men":["Kurta-dhoti with a Bandhani odhani","कुर्ता, धोतर आणि बांधणीची ओढणी"]},{"day":0,"start":"18:30","id":"sangeet","name":["Grand Sangeet Night","संगीतसंध्या"],"time":["6:30 p.m. onwards","सायंकाळी ६:३० वाजल्यापासून"],"style":["Glamour & Grandeur","थाटात सजून या!"],"women":["Lehengas","लेहेंगा"],"men":["Blazers or tuxedos","ब्लेझर किंवा टक्सिडो"]},{"day":1,"start":"07:15","id":"vaidik","sequence":1,"name":["Vaidik Vivah","वैदिक विवाह"],"time":["7:15 a.m. · Early morning","सकाळी ७ वाजून १५ मिनिटांनी"],"style":["Traditional Maharashtrian Royalty","मराठमोळा राजेशाही थाट"],"women":["Paithani sarees","पैठणी"],"men":["Silk kurtas","रेशमी कुर्ता"]},{"day":1,"start":"12:38","id":"lagna","sequence":1,"name":["Lagna Ceremony","शुभविवाह"],"time":["12:38 p.m.","दुपारी १२ वाजून ३८ मिनिटांनी"],"main":["Main wedding","शुभमुहूर्त"],"style":["Timeless Traditional Elegance","पारंपरिक साज"],"women":["Silk sarees","रेशमी साडी"],"men":["Jodhpuri suits","जोधपुरी सूट"]}],"details":{"date":["1–2 February 2027","१–२ फेब्रुवारी २०२७"],"venue":["Birla Mandir, Nashik Road","बिर्ला मंदिर, नाशिक रोड"],"mapLabel":["Find Birla Mandir on Maps","नकाशावर बिर्ला मंदिर शोधा"],"mapUrl":"https://www.google.com/maps/search/?api=1&query=Birla%20Mandir%2C%20Nashik%20Road%2C%20Nashik%2C%20Maharashtra%2C%20India"},"google":[["https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=Swapnil+%26+Maitreyee+%C2%B7+Wedding&dates=20270201%2F20270203&location=Birla+Mandir%2C+Nashik+Road%2C+Maharashtra%2C+India&details=Nashik+time+%28IST%29%0A%0AMonday%2C+1+February+2027%0A15%3A00+%C2%B7+Haldi+Ceremony%0A18%3A30+%C2%B7+Grand+Sangeet+Night%0A%0ATuesday%2C+2+February+2027%0A07%3A15+%C2%B7+Vaidik+Vivah%0A12%3A38+%C2%B7+Lagna+Ceremony","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=Swapnil+%26+Maitreyee+%C2%B7+Haldi+Ceremony&dates=20270201T093000Z%2F20270201T103000Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=Birla+Mandir%2C+Nashik+Road%2C+Maharashtra%2C+India&details=3%3A00+p.m.+onwards+%28IST%29%0AMarwadi+Bandhani%0AWomen+%E2%80%94+Bandhani+sarees+in+Marwadi+style%0AMen+%E2%80%94+Kurta-dhoti+with+a+Bandhani+odhani","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=Swapnil+%26+Maitreyee+%C2%B7+Grand+Sangeet+Night&dates=20270201T130000Z%2F20270201T140000Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=Birla+Mandir%2C+Nashik+Road%2C+Maharashtra%2C+India&details=6%3A30+p.m.+onwards+%28IST%29%0AGlamour+%26+Grandeur%0AWomen+%E2%80%94+Lehengas%0AMen+%E2%80%94+Blazers+or+tuxedos","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=Swapnil+%26+Maitreyee+%C2%B7+Vaidik+Vivah&dates=20270202T014500Z%2F20270202T024500Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=Birla+Mandir%2C+Nashik+Road%2C+Maharashtra%2C+India&details=7%3A15+a.m.+%C2%B7+Early+morning+%28IST%29%0ATraditional+Maharashtrian+Royalty%0AWomen+%E2%80%94+Paithani+sarees%0AMen+%E2%80%94+Silk+kurtas","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=Swapnil+%26+Maitreyee+%C2%B7+Lagna+Ceremony+%C2%B7+Main+wedding&dates=20270202T070800Z%2F20270202T080800Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=Birla+Mandir%2C+Nashik+Road%2C+Maharashtra%2C+India&details=12%3A38+p.m.+%28IST%29%0ATimeless+Traditional+Elegance%0AWomen+%E2%80%94+Silk+sarees%0AMen+%E2%80%94+Jodhpuri+suits"],["https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%B2+%E0%A4%86%E0%A4%A3%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%80+%C2%B7+%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9+%E0%A4%B8%E0%A5%8B%E0%A4%B9%E0%A4%B3%E0%A4%BE&dates=20270201%2F20270203&location=%E0%A4%AC%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B2%E0%A4%BE+%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0%2C+%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%95+%E0%A4%B0%E0%A5%8B%E0%A4%A1%2C+%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%2C+%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4&details=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A4%B5%E0%A5%87%E0%A4%B3+%28IST%29%0A%0A%E0%A4%B8%E0%A5%8B%E0%A4%AE%E0%A4%B5%E0%A4%BE%E0%A4%B0%2C+%E0%A5%A7+%E0%A4%AB%E0%A5%87%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80+%E0%A5%A8%E0%A5%A6%E0%A5%A8%E0%A5%AD%0A15%3A00+%C2%B7+%E0%A4%B9%E0%A4%B3%E0%A4%A6%E0%A5%80%E0%A4%9A%E0%A4%BE+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD%0A18%3A30+%C2%B7+%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%0A%0A%E0%A4%AE%E0%A4%82%E0%A4%97%E0%A4%B3%E0%A4%B5%E0%A4%BE%E0%A4%B0%2C+%E0%A5%A8+%E0%A4%AB%E0%A5%87%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%80+%E0%A5%A8%E0%A5%A6%E0%A5%A8%E0%A5%AD%0A07%3A15+%C2%B7+%E0%A4%B5%E0%A5%88%E0%A4%A6%E0%A4%BF%E0%A4%95+%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9%0A12%3A38+%C2%B7+%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%B2+%E0%A4%86%E0%A4%A3%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%80+%C2%B7+%E0%A4%B9%E0%A4%B3%E0%A4%A6%E0%A5%80%E0%A4%9A%E0%A4%BE+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD&dates=20270201T093000Z%2F20270201T103000Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=%E0%A4%AC%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B2%E0%A4%BE+%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0%2C+%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%95+%E0%A4%B0%E0%A5%8B%E0%A4%A1%2C+%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%2C+%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4&details=%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80+%E0%A5%A9+%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B8%E0%A5%82%E0%A4%A8+%28IST%29%0A%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%A1%E0%A5%80+%E0%A4%AC%E0%A4%BE%E0%A4%82%E0%A4%A7%E0%A4%A3%E0%A5%80%E0%A4%9A%E0%A5%87+%E0%A4%B0%E0%A4%82%E0%A4%97%0A%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%B5%E0%A4%BE%E0%A4%A1%E0%A5%80+%E0%A4%AA%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%A4%E0%A5%80%E0%A4%A8%E0%A5%87+%E0%A4%A8%E0%A5%87%E0%A4%B8%E0%A4%B2%E0%A5%87%E0%A4%B2%E0%A5%80+%E0%A4%AC%E0%A4%BE%E0%A4%82%E0%A4%A7%E0%A4%A3%E0%A5%80%E0%A4%9A%E0%A5%80+%E0%A4%B8%E0%A4%BE%E0%A4%A1%E0%A5%80%0A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%2C+%E0%A4%A7%E0%A5%8B%E0%A4%A4%E0%A4%B0+%E0%A4%86%E0%A4%A3%E0%A4%BF+%E0%A4%AC%E0%A4%BE%E0%A4%82%E0%A4%A7%E0%A4%A3%E0%A5%80%E0%A4%9A%E0%A5%80+%E0%A4%93%E0%A4%A2%E0%A4%A3%E0%A5%80","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%B2+%E0%A4%86%E0%A4%A3%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%80+%C2%B7+%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%B8%E0%A4%82%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE&dates=20270201T130000Z%2F20270201T140000Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=%E0%A4%AC%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B2%E0%A4%BE+%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0%2C+%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%95+%E0%A4%B0%E0%A5%8B%E0%A4%A1%2C+%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%2C+%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4&details=%E0%A4%B8%E0%A4%BE%E0%A4%AF%E0%A4%82%E0%A4%95%E0%A4%BE%E0%A4%B3%E0%A5%80+%E0%A5%AC%3A%E0%A5%A9%E0%A5%A6+%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A4%B2%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B8%E0%A5%82%E0%A4%A8+%28IST%29%0A%E0%A4%A5%E0%A4%BE%E0%A4%9F%E0%A4%BE%E0%A4%A4+%E0%A4%B8%E0%A4%9C%E0%A5%82%E0%A4%A8+%E0%A4%AF%E0%A4%BE%21%0A%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%B2%E0%A5%87%E0%A4%B9%E0%A5%87%E0%A4%82%E0%A4%97%E0%A4%BE%0A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%AC%E0%A5%8D%E0%A4%B2%E0%A5%87%E0%A4%9D%E0%A4%B0+%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%B5%E0%A4%BE+%E0%A4%9F%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%A1%E0%A5%8B","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%B2+%E0%A4%86%E0%A4%A3%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%80+%C2%B7+%E0%A4%B5%E0%A5%88%E0%A4%A6%E0%A4%BF%E0%A4%95+%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9&dates=20270202T014500Z%2F20270202T024500Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=%E0%A4%AC%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B2%E0%A4%BE+%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0%2C+%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%95+%E0%A4%B0%E0%A5%8B%E0%A4%A1%2C+%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%2C+%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4&details=%E0%A4%B8%E0%A4%95%E0%A4%BE%E0%A4%B3%E0%A5%80+%E0%A5%AD+%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A5%82%E0%A4%A8+%E0%A5%A7%E0%A5%AB+%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%9F%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A5%80+%28IST%29%0A%E0%A4%AE%E0%A4%B0%E0%A4%BE%E0%A4%A0%E0%A4%AE%E0%A5%8B%E0%A4%B3%E0%A4%BE+%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%87%E0%A4%B6%E0%A4%BE%E0%A4%B9%E0%A5%80+%E0%A4%A5%E0%A4%BE%E0%A4%9F%0A%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%AA%E0%A5%88%E0%A4%A0%E0%A4%A3%E0%A5%80%0A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%AE%E0%A5%80+%E0%A4%95%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE","https://calendar.google.com/calendar/r/eventedit?action=TEMPLATE&text=%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%AA%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%B2+%E0%A4%86%E0%A4%A3%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%80+%C2%B7+%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%B5%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B9+%C2%B7+%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%AE%E0%A5%81%E0%A4%B9%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4&dates=20270202T070800Z%2F20270202T080800Z&stz=Asia%2FKolkata&etz=Asia%2FKolkata&location=%E0%A4%AC%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B2%E0%A4%BE+%E0%A4%AE%E0%A4%82%E0%A4%A6%E0%A4%BF%E0%A4%B0%2C+%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A4%BF%E0%A4%95+%E0%A4%B0%E0%A5%8B%E0%A4%A1%2C+%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%2C+%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4&details=%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A5%80+%E0%A5%A7%E0%A5%A8+%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A5%82%E0%A4%A8+%E0%A5%A9%E0%A5%AE+%E0%A4%AE%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%9F%E0%A4%BE%E0%A4%82%E0%A4%A8%E0%A5%80+%28IST%29%0A%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%95+%E0%A4%B8%E0%A4%BE%E0%A4%9C%0A%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%B0%E0%A5%87%E0%A4%B6%E0%A4%AE%E0%A5%80+%E0%A4%B8%E0%A4%BE%E0%A4%A1%E0%A5%80%0A%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%BE%E0%A4%82%E0%A4%B8%E0%A4%BE%E0%A4%A0%E0%A5%80+%E2%80%94+%E0%A4%9C%E0%A5%8B%E0%A4%A7%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%80+%E0%A4%B8%E0%A5%82%E0%A4%9F"]],"calendar":["Swapnil-Maitreyee-en.ics","Swapnil-Maitreyee-mr.ics"]};
 'use strict'
 const $=q=>document.querySelector(q), all=q=>Array.prototype.slice.call(document.querySelectorAll(q))
 const root=document.documentElement
@@ -1242,13 +1301,15 @@ const motionQuery=matchMedia('(prefers-reduced-motion: reduce)')
 let motion=!motionQuery.matches, mr=0, slide=0, shot=0
 const gate=$('.gate'), movie=$('#greeting'), home=$('#home'), album=$('#memories'), letter=$('#letter')
 const agenda=$('#agenda'), box=$('#lightbox'), paper=$('.paper'), moments=all('.moment'), dots=all('.dots button')
+const picker=$('#calendar-picker'), panels=[agenda,box,picker]
+const panelOpen=()=>agenda.open||box.open||picker.open
 const classic=!window.HTMLDialogElement
 if(classic){
- for(const panel of [agenda,box]){
+ for(const panel of panels){
   panel.showModal=()=>{panel.open=true;panel.setAttribute('open','');document.body.classList.add('underlay');panel.querySelector('.close').focus()}
   panel.close=()=>{panel.open=false;panel.removeAttribute('open');document.body.classList.remove('underlay');panel.dispatchEvent(new Event('close'))}
  }
- document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const panel of [agenda,box])if(panel.open)panel.close()})
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const panel of panels)if(panel.open){panel.close();break}})
 }
 const cards=all('.fn-content')
 const films=cards.map(card=>card.querySelector('.arch video'))
@@ -1456,7 +1517,7 @@ all('a[href^="#"]:not(.calendar)').forEach(link=>link.onclick=ev=>{
  jump(node)
 })
 function filmStart(direct=false){
- if(document.hidden||agenda.open||box.open||(!direct&&(!motion||(saving&&!root.classList.contains('touring')))))return
+ if(document.hidden||panelOpen()||(!direct&&(!motion||(saving&&!root.classList.contains('touring')))))return
  attach(movie)
  if(direct)manual=true
  if(!started||direct){
@@ -1496,7 +1557,7 @@ function showGate(t,visible){
    filmStart()
    if(motion)scatter(44,false)
  }
- if(!visible||!open||document.hidden||agenda.open||box.open){
+ if(!visible||!open||document.hidden||panelOpen()){
    if(!movie.paused)movie.pause()
    manual=false
    if(!open&&started){started=false;movie.classList.remove('ready')}
@@ -1617,7 +1678,7 @@ function showFarewell(y){
 }
 function showEvents(y,h,lookAhead){
  const touring=root.classList.contains('touring')
- const available=!document.hidden&&!agenda.open&&!box.open
+ const available=!document.hidden&&!panelOpen()
  const automatic=motion&&(!saving||touring)
  const threshold=touring ? .95 : .45
  let selected=-1,nearest=Infinity
@@ -1743,7 +1804,7 @@ function swipes(node,act){
 }
 swipes(box,dir=>showShot(shot+dir))
 swipes($('.album'),dir=>goPhoto(slide+dir))
-for(const dialog of [agenda,box]){
+for(const dialog of panels){
  dialog.querySelector('.close').onclick=()=>dialog.close()
  dialog.addEventListener('close',update)
  dialog.addEventListener('click',ev=>{
@@ -1753,6 +1814,50 @@ for(const dialog of [agenda,box]){
  })
 }
 
+// Keep a normal file link for guests using "open in new tab". A regular
+// tap opens the choices without starting a download or navigating away.
+let calendarOrigin
+all('.calendar').forEach(link=>link.onclick=ev=>{
+ if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return
+ ev.preventDefault()
+ stopTravel()
+ calendarOrigin=link
+ if(agenda.open)agenda.close()
+ picker.showModal()
+ picker.scrollTop=0
+ update()
+})
+picker.addEventListener('close',()=>{
+ if(!calendarOrigin)return
+ if(agenda.contains(calendarOrigin))agenda.showModal()
+ calendarOrigin.focus({preventScroll:true})
+ calendarOrigin=null
+})
+const appleMobile=/iPad|iPhone|iPod/.test(navigator.userAgent)||
+ (navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
+function calendarLinks(){
+ const name='Swapnil-Maitreyee-'+root.lang+'.ics'
+ let file=data.calendar[mr]
+ // The portable HTML has no companion files. Give it a real Blob download
+ // instead of asking the browser to navigate to a data URL.
+ if(file.indexOf('data:')===0&&window.Blob&&window.URL&&URL.createObjectURL){
+  const raw=atob(file.split(',')[1]),bytes=new Uint8Array(raw.length)
+  for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i)
+  file=data.calendar[mr]=URL.createObjectURL(new Blob([bytes],{type:'text/calendar;charset=utf-8'}))
+ }
+ all('.calendar,#cal-file,#cal-download').forEach(link=>link.href=file)
+ // iOS Safari can preview a regular HTTPS calendar link. Do not force it
+ // into Files. An explicit subscription is a separate, read-only fallback.
+ if(appleMobile&&/^https:/.test($('#cal-file').href)){
+  picker.classList.add('apple-mobile')
+  const subscribe=$('#cal-subscribe')
+  subscribe.href=$('#cal-file').href.replace(/^https:/,'webcal:')
+  picker.insertBefore($('.cal-option.google-event'),$('.cal-individual'))
+ }
+ if(file.indexOf('blob:')===0||file.indexOf('data:')===0)$('#cal-file').download=name
+ $('#cal-download').download=name
+ all('.google-event').forEach((link,i)=>link.href=data.google[mr][i])
+}
 
 // The flower shower is decorative and local to this page.
 const canvas=$('#petals'),ctx=canvas.getContext('2d')
@@ -1816,12 +1921,17 @@ function scatter(count,finale){
 $('.shower').onclick=()=>scatter(motion?110:32,true)
 const refreshReply=setupReply()
 function language(v){
+ // Marathi and English programme cards wrap to different heights. Keep the
+ // current chapter in place when earlier cards reflow, including during RSVP.
+ const middle=scrollY+innerHeight/2
+ const chapter=layout&&all('.function,#memories,#rsvp,#families,#venue').find(node=>{
+  const top=topOf(node)
+  return top<=middle&&middle<top+node.offsetHeight
+ })
+ const offset=chapter&&scrollY-topOf(chapter)
  mr=Number(!!v)
  root.lang=mr?'mr':'en'
- all('.calendar').forEach(el=>{
-  el.href=data.calendar[mr]
-  el.download='Swapnil-Maitreyee-'+root.lang+'.ics'
- })
+ calendarLinks()
  showSound()
  films.forEach((film,i)=>{
    if(film)film.setAttribute('aria-label',data.programme[i].name[mr])
@@ -1830,6 +1940,7 @@ function language(v){
  portraits.forEach((photo,i)=>photo.alt=data.photos[i][mr+1])
  if(box.open)showShot(shot)
  refreshReply()
+ if(chapter)seek(topOf(chapter)+offset)
  getLayout()
 }
 $('#language').onclick=()=>language(!mr)
@@ -2022,7 +2133,7 @@ function setupReply(){
   getLayout()
   // A long form can collapse to a short card while the guest is at its bottom.
   // Keep the receipt visible, without pulling someone back from another section.
-  if(!inView||agenda.open||box.open||document.hidden)return
+  if(!inView||panelOpen()||document.hidden)return
   stopTravel()
   $('#receipt-title').focus({preventScroll:true})
   const postcard=$('.postcard')
